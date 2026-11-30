@@ -4265,12 +4265,14 @@
       "hasLiveOdds": true,
       "maxEv": 1.03,
       "pivotType": "Dual-Pivot",
-      "investedYen": 0,
-      "returnYen": 0,
-      "actualRoi": 0.0,
-      "isHit": false,
-      "hitTickets": [],
-      "evalDone": false,
+      "investedYen": 10000,
+      "returnYen": 7920,
+      "actualRoi": 79.2,
+      "isHit": true,
+      "hitTickets": [
+        "ワイド 7-5 (◎-◯ Core) (7,920円)"
+      ],
+      "evalDone": true,
       "usedModel": "gemini-4-neon(MEDIUM)",
       "hitRate": 54.8,
       "breakEvenRate": 47.0,
@@ -4325,7 +4327,92 @@
         "15-18": 29.9
       },
       "weightsAnnounced": true,
-      "aiPredictedWithWeights": true
+      "aiPredictedWithWeights": true,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 3,
+          "num": 5,
+          "name": "レイピア",
+          "odds": "5.1"
+        },
+        {
+          "rank": "2",
+          "waku": 2,
+          "num": 3,
+          "name": "ヤブサメ",
+          "odds": "10.6"
+        },
+        {
+          "rank": "3",
+          "waku": 4,
+          "num": 7,
+          "name": "リリージョワ",
+          "odds": "3.2"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              5
+            ],
+            "pay": 510
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              3,
+              5
+            ],
+            "pay": 2580
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              3,
+              5
+            ],
+            "pay": 800
+          },
+          {
+            "nums": [
+              5,
+              7
+            ],
+            "pay": 360
+          },
+          {
+            "nums": [
+              3,
+              7
+            ],
+            "pay": 830
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              5,
+              3
+            ],
+            "pay": 5380
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              3,
+              5,
+              7
+            ],
+            "pay": 3540
+          }
+        ]
+      },
+      "resultStatus": "🎯 的中 払戻7,920円 (回収率79.2% / -2,080円)"
     },
     {
       "raceId": "202605050801",
@@ -9310,7 +9397,92 @@
       "breakEvenRate": 47.2,
       "expectedRoi": 108.6,
       "intradayBiasConsistentR": 0,
-      "avgCoreWide": 6.25
+      "avgCoreWide": 6.25,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 4,
+          "num": 8,
+          "name": "オンブズマン",
+          "odds": "4.0"
+        },
+        {
+          "rank": "2",
+          "waku": 5,
+          "num": 9,
+          "name": "カランダガン",
+          "odds": "4.6"
+        },
+        {
+          "rank": "3",
+          "waku": 8,
+          "num": 16,
+          "name": "ダノンデサイル",
+          "odds": "4.6"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              8
+            ],
+            "pay": 400
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              8,
+              9
+            ],
+            "pay": 830
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              8,
+              9
+            ],
+            "pay": 340
+          },
+          {
+            "nums": [
+              8,
+              16
+            ],
+            "pay": 380
+          },
+          {
+            "nums": [
+              9,
+              16
+            ],
+            "pay": 270
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              8,
+              9
+            ],
+            "pay": 1350
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              8,
+              9,
+              16
+            ],
+            "pay": 1020
+          }
+        ]
+      },
+      "resultStatus": "💤 見送りPass (◎オッズ5.1倍が上位軸適正帯(1.4-4.0)外)"
     }
   ],
   "multiLeg": {
@@ -9818,7 +9990,37 @@
             "odds": 23.2,
             "note": "ムーア騎乗で警戒もタフ馬場向き欧州牝馬で日本の高速芝は見送り。"
           }
-        ]
+        ],
+        "actualTop3": [
+          {
+            "rank": "1",
+            "waku": 4,
+            "num": 8,
+            "name": "オンブズマン",
+            "odds": "4.0"
+          },
+          {
+            "rank": "2",
+            "waku": 5,
+            "num": 9,
+            "name": "カランダガン",
+            "odds": "4.6"
+          },
+          {
+            "rank": "3",
+            "waku": 8,
+            "num": 16,
+            "name": "ダノンデサイル",
+            "odds": "4.6"
+          }
+        ],
+        "actualWinner": {
+          "rank": "1",
+          "waku": 4,
+          "num": 8,
+          "name": "オンブズマン",
+          "odds": "4.0"
+        }
       }
     ],
     "hedges": [
@@ -9837,23 +10039,23 @@
         "hedge100k": 14800
       }
     ],
-    "finishedLegs": 4
+    "finishedLegs": 5
   },
   "trackBiases": [
     {
       "venue": "京都",
       "surf": "Neon v12.0 (JRA:plan2_neon)",
-      "trend": "京都当日実測(10R一致検証済): 1着内枠1回/外枠7回 → 【外枠(6〜8枠)優勢】",
-      "consistentR": 10
+      "trend": "京都当日実測(11R一致検証済): 1着内枠2回/外枠7回 → 【外枠(6〜8枠)優勢】",
+      "consistentR": 11
     },
     {
       "venue": "東京",
       "surf": "Neon v12.0 (JRA:plan2_neon)",
-      "trend": "東京当日実測(11R一致検証済): 1着内枠4回/外枠4回 → 【内外フラット】",
-      "consistentR": 11
+      "trend": "東京当日実測(12R一致検証済): 1着内枠4回/外枠4回 → 【内外フラット】",
+      "consistentR": 12
     }
   ],
   "engineVer": "v12.0-neon",
-  "updatedAt": "2026-11-29 15:39 JST",
+  "updatedAt": "2026-11-30 23:09 JST",
   "aiPlan": "JRA:plan2_neon(Neon統一) / NAR:無料枠"
 }
