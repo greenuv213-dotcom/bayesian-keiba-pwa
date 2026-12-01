@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-01 06:26 JST",
+  "updatedAt": "2026-12-02 06:45 JST",
   "aiPlan": "JRA:Neon統一 / NAR:無料キー待機",
   "all": {
     "races": 38,
     "hits": 29,
     "invest": 380000,
     "ret": 314210,
-    "passCount": 293,
-    "passSaved": 2930000,
+    "passCount": 297,
+    "passSaved": 2970000,
     "byRank": {
       "S": {
         "races": 21,
@@ -102,8 +102,8 @@
     "hits": 0,
     "invest": 0,
     "ret": 0,
-    "passCount": 167,
-    "passSaved": 1670000,
+    "passCount": 171,
+    "passSaved": 1710000,
     "byRank": {
       "S": {
         "races": 0,
