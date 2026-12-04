@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-04 16:55 JST",
+  "updatedAt": "2026-12-04 23:10 JST",
   "aiPlan": "JRA:Neon統一 / NAR:無料キー待機",
   "all": {
-    "races": 38,
-    "hits": 29,
-    "invest": 380000,
-    "ret": 314210,
+    "races": 39,
+    "hits": 30,
+    "invest": 390000,
+    "ret": 333640,
     "passCount": 350,
     "passSaved": 3500000,
     "byRank": {
       "S": {
-        "races": 21,
-        "hits": 16,
-        "invest": 210000,
-        "ret": 166450
+        "races": 22,
+        "hits": 17,
+        "invest": 220000,
+        "ret": 185880
       },
       "A": {
         "races": 9,
@@ -42,10 +42,10 @@
         "ret": 87630
       },
       "baseline": {
-        "races": 30,
-        "hits": 21,
-        "invest": 300000,
-        "ret": 226580
+        "races": 31,
+        "hits": 22,
+        "invest": 310000,
+        "ret": 246010
       }
     }
   },
@@ -98,18 +98,18 @@
     }
   },
   "nar": {
-    "races": 0,
-    "hits": 0,
-    "invest": 0,
-    "ret": 0,
+    "races": 1,
+    "hits": 1,
+    "invest": 10000,
+    "ret": 19430,
     "passCount": 178,
     "passSaved": 1780000,
     "byRank": {
       "S": {
-        "races": 0,
-        "hits": 0,
-        "invest": 0,
-        "ret": 0
+        "races": 1,
+        "hits": 1,
+        "invest": 10000,
+        "ret": 19430
       },
       "A": {
         "races": 0,
@@ -138,14 +138,23 @@
         "ret": 0
       },
       "baseline": {
-        "races": 0,
-        "hits": 0,
-        "invest": 0,
-        "ret": 0
+        "races": 1,
+        "hits": 1,
+        "invest": 10000,
+        "ret": 19430
       }
     }
   },
   "dailyTrend": [
+    {
+      "date": "2026-12-04",
+      "mode": "nar",
+      "races": 1,
+      "hits": 1,
+      "invest": 10000,
+      "ret": 19430,
+      "roi": 194.3
+    },
     {
       "date": "2026-11-30",
       "mode": "jra",
@@ -202,6 +211,23 @@
     }
   ],
   "recentResults": [
+    {
+      "date": "2026-12-04",
+      "mode": "nar",
+      "rank": "S",
+      "isGraded": false,
+      "ai": false,
+      "race": "大井12R しながわウェルビー...(B3)",
+      "status": "🎯 的中 払戻19,430円 (回収率194.3% / +9,430円)",
+      "roi": 194.3,
+      "returnYen": 19430,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 13-3 (◎-☆ 2点Core) (18,240円)",
+        "3連複F (1,190円)"
+      ]
+    },
     {
       "date": "2026-11-30",
       "mode": "jra",

@@ -242,7 +242,92 @@
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
-      "evalDone": false
+      "evalDone": false,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 4,
+          "num": 4,
+          "name": "ガーベラフレイバー",
+          "odds": "1.5"
+        },
+        {
+          "rank": "2",
+          "waku": 7,
+          "num": 8,
+          "name": "ディアシンバ",
+          "odds": "4.7"
+        },
+        {
+          "rank": "3",
+          "waku": 8,
+          "num": 11,
+          "name": "ファーストフォルテ",
+          "odds": "10.5"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              4
+            ],
+            "pay": 150
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              4,
+              8
+            ],
+            "pay": 350
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              4,
+              8
+            ],
+            "pay": 180
+          },
+          {
+            "nums": [
+              4,
+              11
+            ],
+            "pay": 250
+          },
+          {
+            "nums": [
+              8,
+              11
+            ],
+            "pay": 350
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              4,
+              8
+            ],
+            "pay": 540
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              4,
+              8,
+              11
+            ],
+            "pay": 640
+          }
+        ]
+      },
+      "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関10-12R/重賞限定))"
     },
     {
       "raceId": "202644120410",
@@ -564,7 +649,92 @@
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
-      "evalDone": false
+      "evalDone": false,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 5,
+          "num": 10,
+          "name": "トップレジェンド",
+          "odds": "1.8"
+        },
+        {
+          "rank": "2",
+          "waku": 6,
+          "num": 11,
+          "name": "ピコピンク",
+          "odds": "3.3"
+        },
+        {
+          "rank": "3",
+          "waku": 5,
+          "num": 9,
+          "name": "ビーンスモークモカ",
+          "odds": "12.1"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              10
+            ],
+            "pay": 180
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              10,
+              11
+            ],
+            "pay": 230
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              10,
+              11
+            ],
+            "pay": 160
+          },
+          {
+            "nums": [
+              9,
+              10
+            ],
+            "pay": 270
+          },
+          {
+            "nums": [
+              9,
+              11
+            ],
+            "pay": 400
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              10,
+              11
+            ],
+            "pay": 400
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              9,
+              10,
+              11
+            ],
+            "pay": 500
+          }
+        ]
+      },
+      "resultStatus": "💤 見送りPass (Core低配当圧縮(合成0.65倍/平均W 2.8倍))"
     },
     {
       "raceId": "202644120411",
@@ -854,7 +1024,92 @@
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
-      "evalDone": false
+      "evalDone": false,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 8,
+          "num": 14,
+          "name": "シャンデリアソング",
+          "odds": "4.7"
+        },
+        {
+          "rank": "2",
+          "waku": 1,
+          "num": 1,
+          "name": "ルガルバンダ",
+          "odds": "2.4"
+        },
+        {
+          "rank": "3",
+          "waku": 6,
+          "num": 9,
+          "name": "ドライブミーホーム",
+          "odds": "29.0"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              14
+            ],
+            "pay": 470
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              1,
+              14
+            ],
+            "pay": 810
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              1,
+              14
+            ],
+            "pay": 400
+          },
+          {
+            "nums": [
+              9,
+              14
+            ],
+            "pay": 1760
+          },
+          {
+            "nums": [
+              1,
+              9
+            ],
+            "pay": 1100
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              14,
+              1
+            ],
+            "pay": 1890
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              1,
+              9,
+              14
+            ],
+            "pay": 4960
+          }
+        ]
+      },
+      "resultStatus": "💤 見送りPass (◎オッズ4.5倍が上位軸適正帯(1.4-4.0)外)"
     },
     {
       "raceId": "202644120412",
@@ -1144,7 +1399,101 @@
       "scenario": "大井12R(ダ1400m・良) 実測N_lead=7頭 / 2-Stage融合(wR=0.66, M3=63.4%)。3シナリオ混合(S1:25% / S2:35% / S3:40%)で全15頭を厳密演算。",
       "maxEv": 0.99,
       "coreSyntheticOdds": 1.62,
-      "avgCoreWide": 3.25
+      "avgCoreWide": 3.25,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 2,
+          "num": 3,
+          "name": "ジーティートレイン",
+          "odds": "36.2"
+        },
+        {
+          "rank": "2",
+          "waku": 8,
+          "num": 15,
+          "name": "ミクニサンシャイン",
+          "odds": "2.1"
+        },
+        {
+          "rank": "3",
+          "waku": 7,
+          "num": 13,
+          "name": "リコーヒューズ",
+          "odds": "1.8"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              3
+            ],
+            "pay": 3620
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              3,
+              15
+            ],
+            "pay": 1900
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              3,
+              15
+            ],
+            "pay": 520
+          },
+          {
+            "nums": [
+              3,
+              13
+            ],
+            "pay": 570
+          },
+          {
+            "nums": [
+              13,
+              15
+            ],
+            "pay": 150
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              3,
+              15
+            ],
+            "pay": 9360
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              3,
+              13,
+              15
+            ],
+            "pay": 1190
+          }
+        ]
+      },
+      "investedYen": 10000,
+      "returnYen": 19430,
+      "actualRoi": 194.3,
+      "isHit": true,
+      "hitTickets": [
+        "ワイド 13-3 (◎-☆ 2点Core) (18,240円)",
+        "3連複F (1,190円)"
+      ],
+      "evalDone": true,
+      "resultStatus": "🎯 的中 払戻19,430円 (回収率194.3% / +9,430円)"
     }
   ],
   "multiLeg": {
@@ -1228,7 +1577,37 @@
             "odds": 27.2,
             "note": "F:8枠・近走平均7.5着"
           }
-        ]
+        ],
+        "actualTop3": [
+          {
+            "rank": "1",
+            "waku": 5,
+            "num": 10,
+            "name": "トップレジェンド",
+            "odds": "1.8"
+          },
+          {
+            "rank": "2",
+            "waku": 6,
+            "num": 11,
+            "name": "ピコピンク",
+            "odds": "3.3"
+          },
+          {
+            "rank": "3",
+            "waku": 5,
+            "num": 9,
+            "name": "ビーンスモークモカ",
+            "odds": "12.1"
+          }
+        ],
+        "actualWinner": {
+          "rank": "1",
+          "waku": 5,
+          "num": 10,
+          "name": "トップレジェンド",
+          "odds": "1.8"
+        }
       },
       {
         "leg": 2,
@@ -1304,7 +1683,37 @@
             "odds": 14.6,
             "note": "F:6枠・近走平均7.5着"
           }
-        ]
+        ],
+        "actualTop3": [
+          {
+            "rank": "1",
+            "waku": 8,
+            "num": 14,
+            "name": "シャンデリアソング",
+            "odds": "4.7"
+          },
+          {
+            "rank": "2",
+            "waku": 1,
+            "num": 1,
+            "name": "ルガルバンダ",
+            "odds": "2.4"
+          },
+          {
+            "rank": "3",
+            "waku": 6,
+            "num": 9,
+            "name": "ドライブミーホーム",
+            "odds": "29.0"
+          }
+        ],
+        "actualWinner": {
+          "rank": "1",
+          "waku": 8,
+          "num": 14,
+          "name": "シャンデリアソング",
+          "odds": "4.7"
+        }
       },
       {
         "leg": 3,
@@ -1380,7 +1789,37 @@
             "odds": 40.3,
             "note": "F:父:キタサンブラック(H:血統適性)"
           }
-        ]
+        ],
+        "actualTop3": [
+          {
+            "rank": "1",
+            "waku": 2,
+            "num": 3,
+            "name": "ジーティートレイン",
+            "odds": "36.2"
+          },
+          {
+            "rank": "2",
+            "waku": 8,
+            "num": 15,
+            "name": "ミクニサンシャイン",
+            "odds": "2.1"
+          },
+          {
+            "rank": "3",
+            "waku": 7,
+            "num": 13,
+            "name": "リコーヒューズ",
+            "odds": "1.8"
+          }
+        ],
+        "actualWinner": {
+          "rank": "1",
+          "waku": 2,
+          "num": 3,
+          "name": "ジーティートレイン",
+          "odds": "36.2"
+        }
       }
     ],
     "hedges": [
@@ -1399,17 +1838,17 @@
         "hedge100k": 7900
       }
     ],
-    "finishedLegs": 0
+    "finishedLegs": 3
   },
   "trackBiases": [
     {
       "venue": "大井",
       "surf": "Neon v12.0 (NAR:baseline-only)",
-      "trend": "大井: 前半確定レースなし（標準バイアス・補正±5%上限）",
-      "consistentR": 0
+      "trend": "大井当日実測(4R一致検証済): 1着内枠1回/外枠1回 → 【内外フラット】",
+      "consistentR": 4
     }
   ],
   "engineVer": "v12.0-neon",
   "aiPlan": "JRA:plan2_neon(Neon統一) / NAR:無料枠",
-  "updatedAt": "2026-12-04 16:55 JST"
+  "updatedAt": "2026-12-04 23:10 JST"
 }
