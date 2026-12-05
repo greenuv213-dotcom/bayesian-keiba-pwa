@@ -6,7 +6,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Bayesian競馬AI" />
-  <title>Bayesian Keiba AI — JRA/NAR 階層ベイズ予想PWA (Neon v12.0)</title>
+  <title>Bayesian Keiba AI — JRA/NAR 階層ベイズ予想PWA (Neon v12.1)</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     body {
@@ -63,7 +63,7 @@
             未発走のみ
           </button>
           <button id="toggleAllRacesBtn" onclick="toggleShowAllRaces()" class="text-[11px] bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 px-2 py-1 rounded-lg font-medium whitespace-nowrap">
-            全R: ON
+            Pass表示: ON
           </button>
         </div>
       </div>
@@ -119,12 +119,19 @@
 
     <!-- ③ 成績・回収率ビュー -->
     <section id="view-stats" class="hidden space-y-3">
-      <div class="flex items-center justify-between gap-2">
+      <div class="flex items-center justify-between gap-2 flex-wrap">
         <div class="flex items-center bg-slate-900 border border-slate-800 rounded-lg p-0.5">
           <button id="statScopeAll" onclick="setStatsCircuit('all')" class="text-xs font-extrabold px-2.5 py-1 rounded-md bg-emerald-500 text-slate-950">全体</button>
           <button id="statScopeJra" onclick="setStatsCircuit('jra')" class="text-xs font-bold px-2.5 py-1 rounded-md text-slate-400">🏇 JRA</button>
           <button id="statScopeNar" onclick="setStatsCircuit('nar')" class="text-xs font-bold px-2.5 py-1 rounded-md text-slate-400">🌃 NAR</button>
         </div>
+        <div class="flex items-center bg-slate-900 border border-slate-800 rounded-lg p-0.5">
+          <button id="statPeriod7d" onclick="setStatsPeriod('7d')" class="text-[11px] font-bold px-2 py-1 rounded-md text-slate-400">直近7日</button>
+          <button id="statPeriod30d" onclick="setStatsPeriod('30d')" class="text-[11px] font-bold px-2 py-1 rounded-md text-slate-400">直近30日</button>
+          <button id="statPeriodAll" onclick="setStatsPeriod('all')" class="text-[11px] font-extrabold px-2 py-1 rounded-md bg-indigo-500 text-white">全期間</button>
+        </div>
+      </div>
+      <div class="flex items-center justify-end">
         <span id="statUpdatedAt" class="text-[10px] text-slate-400">1万円実配当照合</span>
       </div>
 
@@ -178,14 +185,14 @@
     <section id="view-skills" class="hidden space-y-3">
       <div class="bg-slate-900 border border-slate-800 rounded-xl p-3.5 space-y-2.5">
         <div class="flex items-center justify-between gap-2 flex-wrap">
-          <h2 class="text-sm font-bold text-white">🧬 Neon v12.0 厳密Benter融合エンジン</h2>
-          <span id="skillAiPlanBadge" class="text-[11px] bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 px-2 py-0.5 rounded font-bold">JRA:Neon統一 / NAR:無料枠</span>
+          <h2 class="text-sm font-bold text-white">🧬 Neon v12.1 厳密Benter融合エンジン</h2>
+          <span id="skillAiPlanBadge" class="text-[11px] bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 px-2 py-0.5 rounded font-bold">JRA:Neon統一 / NAR:無料枠稼働</span>
         </div>
         <ul class="text-xs text-slate-300 space-y-1.5 leading-relaxed list-disc pl-4">
-          <li><b>Python側でのStage 2 Benter融合強制実行</b>：AIの基礎評価 <code>fFund</code> と実オッズ <code>q</code> を数式で厳密融合。単勝4.5倍以下の1〜2人気全消しを禁止し、8倍以上の過大評価（18%上限）と50倍超の暴走（5.5%上限）を根絶。</li>
-          <li><b>逆選択バグ根絶（◎1.4〜4.0倍軸限定＆障害戦除外）</b>：赤字の7割を生んでいた◎4.1倍超の中穴軸・障害レースを完全 <code>Pass</code> 化し、<b>上位人気軸 × 相手妙味（平均W 3.0+ / 合成1.10+）× 集中度M3</b> で S / A を厳選。</li>
-          <li><b>Core 62% / Alpha 38% ＋ ◎単勝優先保護</b>：<code>◎-☆</code> 結線を復活させつつワイド2〜4点で62%防衛し、Alphaでは<b>◎単勝を必ず保護</b>（<code>O◎ &lt; 2.0</code> 時のみ◎◯2段単勝）＋馬連2点＋少点数3連複を配分。</li>
-          <li><b>JRA有料Neon統一 ＆ WIN5小数スケール自動補正</b>：WIN5・G1は安定した <code>gemini-4-neon (HIGH)</code> で統一し、小数出力バグ（<code>0.232</code> 等）を自動パーセント補正。NARは専用無料キーで完全分離。</li>
+          <li><b>点数別Pass校正 ＆ 芝ダ分離バイアス</b>：ワイド点数に応じた適正合成下限（2点<code>0.92</code>・3点<code>0.80</code>・4点<code>0.68</code>）と上位軸（<code>1.4〜5.5倍</code>）へ最適化。当日バイアスは芝・ダートを完全分離してAIへ連携。</li>
+          <li><b>スマートマネー急落自動検知</b>：朝オッズ比で <b>-25%以上急落</b> した馬を自動検出し、AI推論＋融合モデルへ反映（画面上にも <code>🔥急落</code> バッジ表示）。</li>
+          <li><b>Core 62% / Alpha 38% ＋ ◎単勝優先保護</b>：<code>◎-☆</code> 結線を維持したワイド2〜4点で防衛しつつ、Alphaでは <b>◎単勝を必ず保護</b>（<code>O◎ &lt; 2.0</code> 時のみ◎◯2段単勝）＋馬連2点＋少点数3連複を配分。</li>
+          <li><b>JRA有料Neon統一 ＆ NAR無料枠フル稼働</b>：JRAはWIN5・G1含め全面 <code>gemini-4-neon</code>、NARは南関9〜12R・交流重賞を専用無料キー（<code>GEMINI_FREE_API_KEY</code>）で最大5鞍/回自動予想。</li>
         </ul>
       </div>
 
@@ -248,7 +255,7 @@
 
         <div class="bg-slate-950 border border-slate-800 rounded-xl p-2.5 space-y-2">
           <div class="flex items-center justify-between text-[11px] gap-2">
-            <span class="text-emerald-400 font-bold">🧠 Neon v12.0 厳密2-Stage融合＆3シナリオ推論</span>
+            <span class="text-emerald-400 font-bold">🧠 Neon v12.1 厳密2-Stage融合＆3シナリオ推論</span>
             <span id="modalPivotInfo" class="text-slate-400 font-mono shrink-0"></span>
           </div>
           <div id="modalNeonMetaRow" class="flex flex-wrap gap-1 text-[10px]"></div>
@@ -264,8 +271,8 @@
         <div class="bg-gradient-to-br from-emerald-950/50 via-slate-900 to-slate-950 border border-emerald-500/40 rounded-xl p-3 space-y-2.5">
           <div class="flex items-center justify-between gap-2">
             <div class="min-w-0">
-              <div id="modalTicketHeaderTitle" class="text-xs text-emerald-300 font-bold">💰 Neon v12.0配分（Core62%・Alpha38%）</div>
-              <div id="modalOddsSourceLabel" class="text-[11px] text-slate-400">ワイド2-4点防衛（◎-☆復活）＋◎単勝優先保護・馬連2点・少点数3連複</div>
+              <div id="modalTicketHeaderTitle" class="text-xs text-emerald-300 font-bold">💰 Neon v12.1配分（Core62%・Alpha38%）</div>
+              <div id="modalOddsSourceLabel" class="text-[11px] text-slate-400">ワイド2-4点防衛（◎-☆維持）＋◎単勝優先保護・馬連2点・少点数3連複</div>
             </div>
             <span id="modalBudgetValue" class="shrink-0 text-lg font-extrabold text-amber-400 whitespace-nowrap">10,000円</span>
           </div>
@@ -319,6 +326,7 @@
 
   <script>
     const STORAGE_KEY = "bayesian_keiba_v11_state";
+    const RECENT_DATE_LIMIT = 4;
     const DB_JRA = {};
     const DB_NAR = {};
     let STATS_DATA = null;
@@ -328,11 +336,13 @@
     const state = {
       circuitMode: "jra",
       selectedDate: "",
+      showOlderDates: false,
       selectedVenue: "ALL",
       selectedRank: "ALL",
       showAllRaces: true,
       upcomingOnly: false,
       activeRace: null,
+      previewPassTickets: false,
       horseSort: "prob",
       scenarioMode: "mix",
       liveOverrides: {},
@@ -340,10 +350,34 @@
       win5Budget: 10000,
       checkedTickets: {},
       statsCircuit: "all",
+      statsPeriod: "all",
       statsRankFilter: "ALL"
     };
 
-    // Code Patch P12 クライアント側防御: 小数(0.232)データが残っていたら自動×100補正
+    function getTodayJstStr() {
+      return new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+    }
+
+    function getDateOffsetJstStr(daysAgo) {
+      return new Date(Date.now() + (9 * 3600 - daysAgo * 86400) * 1000).toISOString().slice(0, 10);
+    }
+
+    function pickDefaultDateKey(db) {
+      const keys = Object.keys(db).sort();
+      if (keys.length === 0) return "";
+      const today = getTodayJstStr();
+      const exactToday = keys.find(k => k.replace("_nar", "") === today);
+      if (exactToday) return exactToday;
+      const nextFuture = keys.find(k => k.replace("_nar", "") > today);
+      if (nextFuture) return nextFuture;
+      return keys[keys.length - 1];
+    }
+
+    function getMinSynthForLines(lines, isNew = false) {
+      if (isNew) return lines <= 2 ? 0.88 : (lines === 3 ? 0.76 : 0.64);
+      return lines <= 2 ? 0.92 : (lines === 3 ? 0.80 : 0.68);
+    }
+
     function normalizeProbScaleClient(horses) {
       if (!Array.isArray(horses) || horses.length === 0) return;
       const fVals = horses.map(h => Number(h.f) || 0);
@@ -515,8 +549,14 @@
       showToast("このレースの直前補正をリセットしました");
     }
 
+    function togglePassPreview() {
+      state.previewPassTickets = !state.previewPassTickets;
+      onModalBudgetChange(state.modalBudget);
+    }
+
     function switchCircuitMode(mode) {
       state.circuitMode = mode;
+      state.showOlderDates = false;
       const isNar = mode === "nar";
       document.getElementById("modeBtnJra").className = !isNar ? "text-xs font-extrabold px-2.5 py-1 rounded-md bg-emerald-500 text-slate-950 transition" : "text-xs font-bold px-2.5 py-1 rounded-md text-slate-400 transition";
       document.getElementById("modeBtnNar").className = isNar ? "text-xs font-extrabold px-2.5 py-1 rounded-md bg-amber-400 text-slate-950 transition" : "text-xs font-bold px-2.5 py-1 rounded-md text-slate-400 transition";
@@ -524,8 +564,7 @@
       document.getElementById("multiLegSkillBadge").textContent = isNar ? "app-bayesian-nar (v7.2 Neon)" : "app-bayesian-win5 (v11.3 Neon)";
       document.getElementById("multiLegTitle").innerHTML = isNar ? "南関 トリプル馬単（10R・11R・12R）最適化" : "JRA WIN5 2-Stage融合＆Plan C直交最適化";
 
-      const keys = Object.keys(getActiveDB()).sort();
-      state.selectedDate = keys[keys.length - 1] || "";
+      state.selectedDate = pickDefaultDateKey(getActiveDB());
       state.selectedVenue = "ALL";
       state.selectedRank = "ALL";
       renderDateTabs(); renderBiasBar(); renderVenueFilter(); renderRankFilter(); renderRaceList(); updateWin5Budget(state.win5Budget); renderAuditCounts();
@@ -544,23 +583,60 @@
     function renderAiPlanBadge() {
       const el = document.getElementById("skillAiPlanBadge");
       if (!el) return;
-      const plan = (STATS_DATA && STATS_DATA.aiPlan) || "JRA:Neon統一 / NAR:無料枠";
+      const plan = (STATS_DATA && STATS_DATA.aiPlan) || "JRA:Neon統一 / NAR:無料枠稼働";
       const labels = {
-        plan2_neon: "JRA:Neon統一 / NAR:無料枠",
+        plan2_neon: "JRA:Neon統一 / NAR:無料枠稼働",
         plan1_hydrogen: "plan1_hydrogen (Hydrogen上限解除)",
         free: "free (Hydrogen + 3.8 Flash)"
       };
       el.textContent = labels[plan] || plan;
     }
 
+    function toggleOlderDates() {
+      state.showOlderDates = !state.showOlderDates;
+      renderDateTabs();
+    }
+
     function renderDateTabs() {
       const db = getActiveDB();
-      document.getElementById("dateTabs").innerHTML = Object.keys(db).sort().map(d => {
+      const keys = Object.keys(db).sort();
+      const container = document.getElementById("dateTabs");
+      if (keys.length === 0) {
+        container.innerHTML = "";
+        return;
+      }
+
+      const recentKeys = keys.slice(-RECENT_DATE_LIMIT);
+      const olderKeys = keys.slice(0, Math.max(0, keys.length - RECENT_DATE_LIMIT));
+      const todayStr = getTodayJstStr();
+
+      const makeBtn = (d, isOlder = false) => {
         const active = d === state.selectedDate;
-        return `<button onclick="selectDate('${d}')" class="shrink-0 text-xs px-3 py-1.5 rounded-lg font-bold transition ${
-          active ? (state.circuitMode === "nar" ? "bg-amber-400 text-slate-950 shadow" : "bg-emerald-500 text-slate-950 shadow") : "bg-slate-900 text-slate-300 border border-slate-800"
-        }">${db[d].label}</button>`;
-      }).join("");
+        const isToday = d.replace("_nar", "") === todayStr;
+        const activeCls = state.circuitMode === "nar" ? "bg-amber-400 text-slate-950 shadow" : "bg-emerald-500 text-slate-950 shadow";
+        const idleCls = isOlder
+          ? "bg-slate-900/70 text-slate-400 border border-slate-800/80"
+          : (isToday ? "bg-slate-800 text-emerald-200 border border-emerald-500/50" : "bg-slate-900 text-slate-300 border border-slate-800");
+        return `<button onclick="selectDate('${d}')" class="shrink-0 text-xs px-3 py-1.5 rounded-lg font-bold transition ${active ? activeCls : idleCls}">${db[d].label}</button>`;
+      };
+
+      const parts = [];
+      if (olderKeys.length > 0) {
+        if (!state.showOlderDates) {
+          parts.push(`<button onclick="toggleOlderDates()" class="shrink-0 text-[11px] px-2.5 py-1.5 rounded-lg font-bold bg-slate-900/90 hover:bg-slate-800 text-slate-400 border border-slate-700/80 transition">📦 過去(${olderKeys.length}日)</button>`);
+          if (olderKeys.includes(state.selectedDate)) {
+            parts.push(makeBtn(state.selectedDate, true));
+          }
+          recentKeys.forEach(d => parts.push(makeBtn(d, false)));
+        } else {
+          parts.push(`<button onclick="toggleOlderDates()" class="shrink-0 text-[11px] px-2.5 py-1.5 rounded-lg font-bold bg-indigo-500/20 text-indigo-200 border border-indigo-400/50 transition">📦 過去を隠す</button>`);
+          olderKeys.forEach(d => parts.push(makeBtn(d, true)));
+          recentKeys.forEach(d => parts.push(makeBtn(d, false)));
+        }
+      } else {
+        keys.forEach(d => parts.push(makeBtn(d, false)));
+      }
+      container.innerHTML = parts.join("");
     }
 
     function selectDate(d) {
@@ -620,7 +696,11 @@
 
     function toggleShowAllRaces() {
       state.showAllRaces = !state.showAllRaces;
-      document.getElementById("toggleAllRacesBtn").textContent = `全R: ${state.showAllRaces ? "ON" : "OFF"}`;
+      const btn = document.getElementById("toggleAllRacesBtn");
+      btn.textContent = state.showAllRaces ? "Pass表示: ON" : "勝負Rのみ";
+      btn.className = state.showAllRaces
+        ? "text-[11px] bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 px-2 py-1 rounded-lg font-medium whitespace-nowrap"
+        : "text-[11px] bg-amber-400 text-slate-950 border border-amber-300 px-2 py-1 rounded-lg font-extrabold whitespace-nowrap";
       renderRaceList();
     }
 
@@ -680,13 +760,12 @@
       }
       if (state.selectedRank !== "ALL") {
         list = list.filter(r => (r.rank === "B" ? "Pass" : (r.rank || "Pass")) === state.selectedRank);
-      } else if (!state.showAllRaces && list.length > 4) {
-        const filtered = list.filter(r => ["S", "A", "New"].includes(r.rank) || r.isGraded || r.aiPredicted);
-        if (filtered.length > 0) list = filtered;
+      } else if (!state.showAllRaces) {
+        list = list.filter(r => ["S", "A", "New"].includes(r.rank));
       }
 
       if (list.length === 0) {
-        container.innerHTML = `<div class="bg-slate-900 border border-slate-800 rounded-xl p-4 text-xs text-slate-400">選択中の条件に一致するレースはありません。</div>`;
+        container.innerHTML = `<div class="bg-slate-900 border border-slate-800 rounded-xl p-4 text-xs text-slate-400">選択中の条件に一致するレースはありません（Pass表示をONにするか別ランクを選択してください）。</div>`;
         return;
       }
 
@@ -703,11 +782,17 @@
         const neonTag = r.m3 != null
           ? `<span class="text-[10px] bg-indigo-500/15 border border-indigo-400/30 text-indigo-300 px-1.5 py-0.5 rounded font-mono">M3:${Number(r.m3).toFixed(0)}%</span>`
           : "";
+        const lines = Number(r.portfolioRules?.coreLineCap) || 4;
+        const minSynth = getMinSynthForLines(lines, r.rank === "New");
         const synthTag = r.coreSyntheticOdds != null
-          ? `<span class="text-[10px] ${Number(r.coreSyntheticOdds) < 1.10 ? "bg-rose-500/15 border-rose-400/30 text-rose-300" : "bg-sky-500/15 border-sky-400/30 text-sky-300"} border px-1.5 py-0.5 rounded font-mono">合${Number(r.coreSyntheticOdds).toFixed(2)}</span>`
+          ? `<span class="text-[10px] ${Number(r.coreSyntheticOdds) < minSynth ? "bg-rose-500/15 border-rose-400/30 text-rose-300" : "bg-sky-500/15 border-sky-400/30 text-sky-300"} border px-1.5 py-0.5 rounded font-mono">合${Number(r.coreSyntheticOdds).toFixed(2)}</span>`
           : "";
         const avgWTag = r.avgCoreWide != null
-          ? `<span class="text-[10px] ${Number(r.avgCoreWide) >= 3.8 ? "bg-emerald-500/20 border-emerald-400/40 text-emerald-300" : "bg-slate-800 border-slate-700 text-slate-300"} border px-1.5 py-0.5 rounded font-mono">W平均${Number(r.avgCoreWide).toFixed(1)}</span>`
+          ? `<span class="text-[10px] ${Number(r.avgCoreWide) >= 3.4 ? "bg-emerald-500/20 border-emerald-400/40 text-emerald-300" : "bg-slate-800 border-slate-700 text-slate-300"} border px-1.5 py-0.5 rounded font-mono">W平均${Number(r.avgCoreWide).toFixed(1)}</span>`
+          : "";
+        const dropHorse = sortedH.find(h => Number(h.oddsDropPct) >= 25);
+        const dropTag = dropHorse
+          ? `<span class="text-[10px] bg-rose-500/20 border border-rose-400/50 text-rose-200 px-1.5 py-0.5 rounded font-bold">🔥急落(${dropHorse.num}番)</span>`
           : "";
         const hasResult = r.actualTop3 && r.actualTop3.length > 0;
         const evalResult = r.evalDone ? { isHit: r.isHit, ret: r.returnYen || 0, roi: r.actualRoi || 0, hits: r.hitTickets || [] } : null;
@@ -760,6 +845,7 @@
                 ${neonTag}
                 ${synthTag}
                 ${avgWTag}
+                ${dropTag}
               </div>
               <div class="shrink-0">${getRankBadgeHtml(r.rank)}</div>
             </div>
@@ -785,6 +871,7 @@
       const race = (day?.races || []).find(r => String(r.id) === String(raceId));
       if (!race) return;
       state.activeRace = race;
+      state.previewPassTickets = false;
       state.scenarioMode = "mix";
       setScenarioMode("mix");
 
@@ -802,20 +889,22 @@
 
       const mRow = document.getElementById("modalNeonMetaRow");
       const metaBadges = [];
+      const lines = Number(race.portfolioRules?.coreLineCap) || 4;
+      const minSynth = getMinSynthForLines(lines, race.rank === "New");
       metaBadges.push(`<span class="bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 px-1.5 py-0.5 rounded font-bold">💎 Core62/Alpha38</span>`);
       if (race.m3 != null) metaBadges.push(`<span class="bg-indigo-500/20 text-indigo-300 border border-indigo-400/30 px-1.5 py-0.5 rounded font-mono">M3 ${Number(race.m3).toFixed(1)}%</span>`);
       if (race.coreSyntheticOdds != null) {
-        const scCls = Number(race.coreSyntheticOdds) < 1.10 ? "bg-rose-500/20 text-rose-300 border-rose-400/40" : "bg-sky-500/20 text-sky-300 border-sky-400/30";
-        metaBadges.push(`<span class="${scCls} border px-1.5 py-0.5 rounded font-mono">Core合成 ${Number(race.coreSyntheticOdds).toFixed(2)}倍</span>`);
+        const scCls = Number(race.coreSyntheticOdds) < minSynth ? "bg-rose-500/20 text-rose-300 border-rose-400/40" : "bg-sky-500/20 text-sky-300 border-sky-400/30";
+        metaBadges.push(`<span class="${scCls} border px-1.5 py-0.5 rounded font-mono">${lines}点合成 ${Number(race.coreSyntheticOdds).toFixed(2)}倍</span>`);
       }
       if (race.avgCoreWide != null) {
-        const awCls = Number(race.avgCoreWide) >= 3.8 ? "bg-emerald-500/25 text-emerald-200 border-emerald-400/50" : (Number(race.avgCoreWide) >= 3.0 ? "bg-amber-500/20 text-amber-200 border-amber-400/40" : "bg-rose-500/20 text-rose-300 border-rose-400/40");
+        const awCls = Number(race.avgCoreWide) >= 3.4 ? "bg-emerald-500/25 text-emerald-200 border-emerald-400/50" : (Number(race.avgCoreWide) >= 2.5 ? "bg-amber-500/20 text-amber-200 border-amber-400/40" : "bg-rose-500/20 text-rose-300 border-rose-400/40");
         metaBadges.push(`<span class="${awCls} border px-1.5 py-0.5 rounded font-mono font-bold">平均W ${Number(race.avgCoreWide).toFixed(1)}倍</span>`);
       }
       if (race.wR != null) metaBadges.push(`<span class="bg-slate-800 text-slate-300 border border-slate-700 px-1.5 py-0.5 rounded font-mono">融合wR ${Number(race.wR).toFixed(2)}</span>`);
       if (race.intradayBiasConsistentR != null) {
         const cls = race.intradayBiasConsistentR >= 3 ? "bg-amber-500/20 text-amber-300 border-amber-400/30" : "bg-slate-800 text-slate-400 border-slate-700";
-        metaBadges.push(`<span class="${cls} border px-1.5 py-0.5 rounded">当日バイアス ${race.intradayBiasConsistentR}R一致</span>`);
+        metaBadges.push(`<span class="${cls} border px-1.5 py-0.5 rounded">同馬場バイアス ${race.intradayBiasConsistentR}R一致</span>`);
       }
       mRow.innerHTML = metaBadges.join("");
 
@@ -875,6 +964,9 @@
         const finBadge = actualMap[h.num] ? `<span class="text-[10px] bg-amber-400 text-slate-950 font-extrabold px-1.5 py-0.5 rounded">🏁 ${actualMap[h.num]}</span>` : "";
         const fundSpan = h.fFund != null ? `<span class="text-slate-400 text-[10px]">[基礎${h.fFund}%]</span>` : "";
         const wtSpan = h.weight ? `<span class="text-[10px] text-slate-400 font-mono">${h.weight}</span>` : "";
+        const dropBadge = (Number(h.oddsDropPct) >= 25)
+          ? `<span class="text-[10px] bg-rose-500/25 border border-rose-400/60 text-rose-200 font-extrabold px-1.5 py-0.5 rounded whitespace-nowrap">🔥急落 -${Math.round(Number(h.oddsDropPct))}% (${h.morningOdds}→${h.odds})</span>`
+          : "";
         const evVal = ((Number(h.f) || 0) / 100.0) * (Number(h.odds) || 0);
         const evSpan = (Number(h.odds) > 1.0 && Number(h.odds) < 50.0)
           ? `<span class="text-[10px] font-mono ${evVal >= 1.00 ? "text-emerald-300 font-bold" : (evVal >= 0.88 ? "text-amber-300" : "text-slate-500")}">EV:${evVal.toFixed(2)}</span>`
@@ -891,6 +983,7 @@
                 <span class="text-xs font-bold text-white break-words">${h.num}番 ${h.name}</span>
                 <span class="text-[11px] text-slate-400 whitespace-nowrap">(${h.style || "先"}・${h.role || "評価"})</span>
                 ${wtSpan}
+                ${dropBadge}
                 ${clampBadge}
                 ${finBadge}
               </div>
@@ -968,7 +1061,7 @@
       return { val: fallback, isLive: false };
     }
 
-    // auto_predict.py (v12.0-neon) と100%同期: Core 62% (◎-☆結線復活・2〜4点) + Alpha 38% (◎単勝優先保護・馬連2点・少点数3連複)
+    // auto_predict.py (v12.1-neon) と100%同期: Core 62% (◎-☆維持・2〜4点) + Alpha 38% (◎単勝優先保護・馬連2点・少点数3連複)
     function buildFullSkillTickets(race, B = 10000) {
       const effHorses = getEffectiveHorses(race);
       const sorted = [...effHorses].sort((a, b) => ((Number(b.f) || 0) * 0.55 + (Number(b.top3) || 0) * 0.45) - ((Number(a.f) || 0) * 0.55 + (Number(a.top3) || 0) * 0.45));
@@ -1004,7 +1097,7 @@
       const maxLongshot = Math.floor(B * 0.30);
 
       let coreDefs = [];
-      let coreModeLabel = "4点Core(◎-☆復活)";
+      let coreModeLabel = "4点Core(◎-☆維持)";
       if (o1 <= 1.8) {
         coreModeLabel = "O◎≤1.8 2点圧縮Core";
         const candPartners = [
@@ -1045,10 +1138,10 @@
       const coreSynthOdds = Number((1.0 / Math.max(0.05, invSum)).toFixed(2));
       const avgCoreWide = Number((coreDefs.reduce((s, d) => s + d.baseOdds, 0) / Math.max(1, coreDefs.length)).toFixed(1));
 
-      document.getElementById("modalTicketHeaderTitle").textContent = `💰 Neon v12.0配分（${coreModeLabel} 62% ＋ Alpha 38%）`;
+      document.getElementById("modalTicketHeaderTitle").textContent = `💰 Neon v12.1配分（${coreModeLabel} 62% ＋ Alpha 38%）`;
       document.getElementById("modalOddsSourceLabel").textContent = liveWideUsed
-        ? `✅ 実ワイドオッズ連動（合成 ${coreSynthOdds}倍 / 平均W ${avgCoreWide}倍）＋◎単勝優先保護`
-        : `Core 62%（合成 ${coreSynthOdds}倍 / 平均W ${avgCoreWide}倍）＋ Alpha 38%（◎単勝保護・馬連2点・3連複）`;
+        ? `✅ 実ワイドオッズ連動（${coreDefs.length}点合成 ${coreSynthOdds}倍 / 平均W ${avgCoreWide}倍）＋◎単勝保護`
+        : `Core 62%（${coreDefs.length}点合成 ${coreSynthOdds}倍 / 平均W ${avgCoreWide}倍）＋ Alpha 38%`;
 
       const rawW = coreDefs.map(d => 1.0 / Math.max(1.1, d.baseOdds));
       const sumRw = Math.max(1e-6, rawW.reduce((s, x) => s + x, 0));
@@ -1063,7 +1156,6 @@
         coreRows[0].amt += (coreBudget - usedCore);
       }
 
-      // Alpha 38%: ◎単勝優先保護 + 馬連2点 + 少点数3連複
       const row1 = [h1.num, h2.num];
       const row2 = [...new Set([h2.num, h3.num])].sort((a,b)=>a-b);
       const row3 = [...new Set([h3.num, h4.num, ...himos.map(x => x.num)])].sort((a,b)=>a-b);
@@ -1097,14 +1189,14 @@
         { poolKey: "umaren", nums: [h1.num, u2Partner.num], zone: "Alpha (高回収 38%)", type: "馬連", comb: `${h1.num} － ${u2Partner.num} (◎－${u2Tag})`, points: 1, amt: u13, hitProb: Math.max(5.5, pl.probQuinella(h1.num, u2Partner.num)), baseOdds: Number((u2Wide * 2.5).toFixed(1)), isSynthetic: false },
         { poolKey: "sanrenpuku", row1, row2, row3, zone: "Alpha (高回収 38%)", type: "3連複F", comb: `(${row1.join(",")}) － (${row2.join(",")}) － (${row3.join(",")})`, points: trio.points, amt: trioAmt, hitProb: trio.hitProb, baseOdds: Number((240.0 / trio.hitProb).toFixed(1)), isSynthetic: true }
       ];
-      return { rows: allRows, coreRows, coreAnyHit, coreSynthOdds, avgCoreWide };
+      return { rows: allRows, coreRows, coreAnyHit, coreSynthOdds, avgCoreWide, coreLines: coreDefs.length };
     }
 
     function copyActiveRaceTickets() {
       const race = state.activeRace;
       if (!race || !LAST_MODAL_TICKETS.length) return;
       const lines = [
-        `【${race.venue}${race.r}R ${race.name}】予算 ${state.modalBudget.toLocaleString()}円 (Neon v12.0 Core62/Alpha38)`,
+        `【${race.venue}${race.r}R ${race.name}】予算 ${state.modalBudget.toLocaleString()}円 (Neon v12.1 Core62/Alpha38${race.rank === "Pass" ? "・参考" : ""})`,
         ...LAST_MODAL_TICKETS.map(t => {
           const perPt = Math.max(100, Math.round((t.amt / t.points) / 100) * 100);
           const ptStr = t.points > 1 ? ` (${t.points}点×${perPt}円=計${t.amt.toLocaleString()}円)` : ` ${t.amt.toLocaleString()}円`;
@@ -1130,10 +1222,24 @@
         document.getElementById("modalTicketsList").innerHTML = `<div class="text-xs text-slate-400 p-2">出馬表確定後に買い目が自動算出されます。</div>`;
         return;
       }
-      if (race.rank === "Pass" || race.rank === "B") {
+
+      const isPass = (race.rank === "Pass" || race.rank === "B");
+      const passNoticeHtml = isPass ? `
+        <div class="bg-slate-950 border border-slate-700 rounded-xl p-3 text-xs text-slate-300 space-y-2">
+          <div class="flex items-center justify-between gap-2 flex-wrap">
+            <b>💤 自動見送り（Pass / 推奨購入額 0円）</b>
+            <button type="button" onclick="togglePassPreview()" class="text-[11px] bg-slate-800 hover:bg-slate-700 border border-slate-600 text-sky-300 font-bold px-2.5 py-1 rounded-lg">
+              ${state.previewPassTickets ? "🙈 参考買い目を隠す" : "👁️ 参考買い目を見る"}
+            </button>
+          </div>
+          ${race.passReason ? `<div class="text-[11px] text-amber-300">見送り理由: ${race.passReason}</div>` : ""}
+          <div class="text-[10px] text-slate-400">※回収率100%超を守るため自動集計では0円見送り扱いですが、参考配分をプレビュー確認できます。</div>
+        </div>
+      ` : "";
+
+      if (isPass && !state.previewPassTickets) {
         LAST_MODAL_TICKETS = [];
-        const reasonTxt = race.passReason ? `<div class="text-[11px] text-amber-300 mt-1">見送り理由: ${race.passReason}</div>` : "";
-        document.getElementById("modalTicketsList").innerHTML = `<div class="bg-slate-950 border border-slate-700 rounded-xl p-3 text-xs text-slate-300"><b>💤 自動見送り（Pass / 推奨購入額 0円）</b>${reasonTxt}<div class="text-[10px] text-slate-400 mt-1">回収率100%超を守るため、◎4.1倍超の中穴混戦・低配当圧縮・障害戦・NAR下級平場は購入を見送ります。</div></div>`;
+        document.getElementById("modalTicketsList").innerHTML = passNoticeHtml;
         document.getElementById("modalPortfolioMetrics").innerHTML = `<div class="text-[11px] text-sky-300 font-bold">🛡️ Pass見送りによる防衛額: +10,000円</div>`;
         return;
       }
@@ -1151,7 +1257,7 @@
         : 0;
       const minCorePct = Math.round((minCoreReturn / Math.max(1, totalInvest)) * 100);
 
-      document.getElementById("modalTicketsList").innerHTML = allScaled.map((t, idx) => {
+      const ticketCardsHtml = allScaled.map((t, idx) => {
         const key = `${race.id}-row-${idx}`;
         const checked = !!state.checkedTickets[key];
         const isCore = t.zone.startsWith("Core");
@@ -1203,6 +1309,8 @@
         `;
       }).join("");
 
+      document.getElementById("modalTicketsList").innerHTML = passNoticeHtml + ticketCardsHtml;
+
       if (hasResult) {
         const actRoi = ((totalActualReturn / Math.max(1, totalInvest)) * 100).toFixed(1);
         const actProf = totalActualReturn - totalInvest;
@@ -1211,7 +1319,7 @@
         bannerEl.className = `rounded-xl p-3 space-y-2 border ${isPlus ? "bg-emerald-950/60 border-emerald-400/60" : (hitCount > 0 ? "bg-amber-950/50 border-amber-400/50" : "bg-rose-950/40 border-rose-500/40")}`;
         bannerEl.innerHTML = `
           <div class="flex items-center justify-between flex-wrap gap-1">
-            <span class="text-xs font-extrabold text-white">🏁 レース結果確定 ＆ 実配当照合（購入 ${totalInvest.toLocaleString()}円）</span>
+            <span class="text-xs font-extrabold text-white">🏁 レース結果確定 ＆ ${isPass ? "参考" : ""}実配当照合（購入 ${totalInvest.toLocaleString()}円）</span>
             <span class="text-base font-extrabold ${isPlus ? "text-emerald-300" : (hitCount > 0 ? "text-amber-300" : "text-rose-300")}">確定回収率 ${actRoi}%</span>
           </div>
           <div class="flex items-center gap-1.5 flex-wrap text-xs text-slate-200">${top3Html}</div>
@@ -1223,9 +1331,10 @@
       }
 
       const overallRoi = ((totalExpectedReturn / Math.max(1, totalInvest)) * 100).toFixed(1);
-      const synthWarn = built.coreSynthOdds < 1.10
-        ? `<span class="text-rose-300 font-bold">⚠️ Core合成${built.coreSynthOdds}倍(&lt;1.10) 見送り推奨</span>`
-        : `<span class="text-sky-300">🛡️ Core合成${built.coreSynthOdds}倍 / ワイド単発目安 ${minCoreReturn.toLocaleString()}円 (${minCorePct}%)</span>`;
+      const minSynth = getMinSynthForLines(built.coreLines, race.rank === "New");
+      const synthWarn = built.coreSynthOdds < minSynth
+        ? `<span class="text-rose-300 font-bold">⚠️ ${built.coreLines}点合成${built.coreSynthOdds}倍(&lt;${minSynth}) 低配当圧縮</span>`
+        : `<span class="text-sky-300">🛡️ ${built.coreLines}点合成${built.coreSynthOdds}倍 / ワイド単発目安 ${minCoreReturn.toLocaleString()}円 (${minCorePct}%)</span>`;
 
       document.getElementById("modalPortfolioMetrics").innerHTML = `
         <div class="flex items-center justify-between flex-wrap gap-1">
@@ -1234,7 +1343,7 @@
         </div>
         <div class="pt-1 border-t border-slate-800/80 flex items-center justify-between flex-wrap gap-1 text-[10px]">
           ${synthWarn}
-          <span class="text-slate-400">◎単勝優先保護・◎-☆結線済</span>
+          <span class="text-slate-400">◎単勝優先保護・◎-☆維持</span>
         </div>
       `;
     }
@@ -1246,7 +1355,7 @@
       onModalBudgetChange(state.modalBudget);
     }
 
-    // ===== WIN5 / トリプル馬単（v12.0 土・日・月全日程対応 ＋ 小数スケール自動補正 ＋ 完全直交3枚Plan C） =====
+    // ===== WIN5 / トリプル馬単 =====
     function computeOptimalCounts(legs, maxPoints, weightFn, initCounts) {
       const nLegs = legs.length, counts = initCounts.slice(0, nLegs);
       while (true) {
@@ -1417,7 +1526,7 @@
       aiBadge.className = dataObj.aiPredicted
         ? "text-[10px] bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 px-2 py-0.5 rounded font-bold"
         : "text-[10px] bg-slate-800 border border-slate-700 text-slate-300 px-2 py-0.5 rounded font-bold";
-      aiBadge.textContent = dataObj.aiPredicted ? `🧠 AI本推論済 (${dataObj.usedModel || "Neon"})` : "📊 Neon 2-Stage融合算出";
+      aiBadge.textContent = dataObj.aiPredicted ? `🧠 AI本推論済 (${dataObj.usedModel || (isNar ? "無料AI" : "Neon")})` : "📊 Neon 2-Stage融合算出";
 
       const unitYen = isNar ? 50 : 100;
       const dateLbl = dayRef.label || dataObj.date || "";
@@ -1425,7 +1534,7 @@
         ? `${dateLbl} 南関 トリプル馬単（10R・11R・12R）`
         : `${dateLbl} JRA WIN5 2-Stage融合＆Plan C直交最適化`;
       const fbNote = found.isFallback
-        ? `※ 選択中の ${state.selectedDate.replace("_nar", "")} にはWIN5データがないため、${dateLbl} を表示中です。\n`
+        ? `※ 選択中の ${state.selectedDate.replace("_nar", "")} にはデータがないため、${dateLbl} を表示中です。\n`
         : "";
       document.getElementById("win5SummaryText").textContent = fbNote + (dataObj.summary || "");
 
@@ -1597,16 +1706,22 @@
       `).join("");
     }
 
-    // ===== 成績・回収率 =====
-    function buildClientStatsFallback() {
+    // ===== 成績・回収率（期間フィルタ対応：直近7日 / 直近30日 / 全期間） =====
+    function buildClientStats(periodMode = "all") {
       const mk = () => ({
         races: 0, hits: 0, invest: 0, ret: 0, passCount: 0, passSaved: 0,
         byRank: { S: {races:0,hits:0,invest:0,ret:0}, A: {races:0,hits:0,invest:0,ret:0}, New: {races:0,hits:0,invest:0,ret:0}, B: {races:0,hits:0,invest:0,ret:0} },
         bySource: { ai: {races:0,hits:0,invest:0,ret:0}, baseline: {races:0,hits:0,invest:0,ret:0} }
       });
-      const res = { updatedAt: "アプリ内集計", all: mk(), jra: mk(), nar: mk(), dailyTrend: [], recentResults: [] };
+      const cutoff = periodMode === "7d" ? getDateOffsetJstStr(7) : (periodMode === "30d" ? getDateOffsetJstStr(30) : "");
+      const res = {
+        updatedAt: (STATS_DATA && STATS_DATA.updatedAt) || "アプリ内集計",
+        all: mk(), jra: mk(), nar: mk(), dailyTrend: [], recentResults: []
+      };
       const feed = (db, modeKey) => {
         Object.keys(db).sort().reverse().forEach(dk => {
+          const cleanDate = dk.replace("_nar", "");
+          if (cutoff && cleanDate < cutoff) return;
           let dr = 0, dh = 0, di = 0, dret = 0;
           (db[dk].races || []).forEach(r => {
             if (r.rank === "Pass" || r.rank === "B") {
@@ -1621,15 +1736,17 @@
                 const rb = b.byRank[rk]; rb.races++; rb.invest += inv; rb.ret += ret; if (hit) rb.hits++;
                 const sb = b.bySource[srcK]; sb.races++; sb.invest += inv; sb.ret += ret; if (hit) sb.hits++;
               });
-              res.recentResults.push({ date: dk.replace("_nar",""), mode: modeKey, rank: rk, isGraded: !!r.isGraded, ai: !!r.aiPredicted, race: `${r.venue}${r.r}R ${r.name}`, status: r.status, roi: Number(r.actualRoi)||0, returnYen: ret, investedYen: inv, isHit: hit, hits: r.hitTickets || [] });
+              res.recentResults.push({ date: cleanDate, mode: modeKey, rank: rk, isGraded: !!r.isGraded, ai: !!r.aiPredicted, race: `${r.venue}${r.r}R ${r.name}`, status: r.status, roi: Number(r.actualRoi)||0, returnYen: ret, investedYen: inv, isHit: hit, hits: r.hitTickets || [] });
             }
           });
           if (dr > 0) {
-            res.dailyTrend.push({ date: dk.replace("_nar",""), mode: modeKey, races: dr, hits: dh, invest: di, ret: dret, roi: Number((dret * 100 / Math.max(1, di)).toFixed(1)) });
+            res.dailyTrend.push({ date: cleanDate, mode: modeKey, races: dr, hits: dh, invest: di, ret: dret, roi: Number((dret * 100 / Math.max(1, di)).toFixed(1)) });
           }
         });
       };
       feed(DB_JRA, "jra"); feed(DB_NAR, "nar");
+      res.dailyTrend.sort((a, b) => b.date.localeCompare(a.date));
+      res.recentResults.sort((a, b) => b.date.localeCompare(a.date));
       return res;
     }
 
@@ -1644,25 +1761,37 @@
       renderStats();
     }
 
+    function setStatsPeriod(period) {
+      state.statsPeriod = period;
+      [["7d", "7d"], ["30d", "30d"], ["all", "All"]].forEach(([val, idSuffix]) => {
+        const el = document.getElementById(`statPeriod${idSuffix}`);
+        if (el) el.className = (period === val)
+          ? "text-[11px] font-extrabold px-2 py-1 rounded-md bg-indigo-500 text-white"
+          : "text-[11px] font-bold px-2 py-1 rounded-md text-slate-400";
+      });
+      renderStats();
+    }
+
     function setStatsRankFilter(rk) { state.statsRankFilter = rk; renderStats(); }
 
     function renderStats() {
-      const fallback = buildClientStatsFallback();
-      const src = (STATS_DATA && STATS_DATA.all && STATS_DATA.all.byRank) ? STATS_DATA : fallback;
+      const clientComputed = buildClientStats(state.statsPeriod);
+      const useStaticAll = (state.statsPeriod === "all") && (Object.keys(DB_JRA).length === 0 && Object.keys(DB_NAR).length === 0) && STATS_DATA && STATS_DATA.all;
+      const src = useStaticAll ? STATS_DATA : clientComputed;
       const sc = src[state.statsCircuit] || src.all;
-      const scFallback = fallback[state.statsCircuit] || fallback.all;
       const roi = sc.invest > 0 ? ((sc.ret / sc.invest) * 100).toFixed(1) : "--";
       const hitRate = sc.races > 0 ? ((sc.hits / sc.races) * 100).toFixed(1) : "--";
       const prof = (sc.ret || 0) - (sc.invest || 0);
+      const pLbl = state.statsPeriod === "7d" ? "直近7日" : (state.statsPeriod === "30d" ? "直近30日" : "全期間");
 
       document.getElementById("statTotalRoi").textContent = `${roi}%`;
       document.getElementById("statTotalRoi").className = `text-2xl font-extrabold mt-0.5 ${Number(roi) >= 100 ? "text-emerald-400" : "text-amber-400"}`;
       document.getElementById("statTotalProfit").innerHTML = `収支 <b class="${prof >= 0 ? "text-emerald-300" : "text-rose-300"}">${prof >= 0 ? "+" : ""}${prof.toLocaleString()}円</b> (${(sc.invest||0).toLocaleString()}→${(sc.ret||0).toLocaleString()}円)`;
       document.getElementById("statTotalHit").textContent = `${hitRate}%`;
       document.getElementById("statPassSaved").innerHTML = `${sc.hits||0}/${sc.races||0}R的中 ｜ Pass防衛 <b class="text-sky-300">${(sc.passSaved||0).toLocaleString()}円</b>`;
-      document.getElementById("statUpdatedAt").textContent = `更新: ${src.updatedAt || "最新"}`;
+      document.getElementById("statUpdatedAt").textContent = `表示: ${pLbl} ｜ 更新: ${src.updatedAt || "最新"}`;
 
-      const bs = sc.bySource || scFallback.bySource;
+      const bs = sc.bySource;
       document.getElementById("statSourceCompare").innerHTML = [
         { k: "ai", title: "🧠 AI本推論", cls: "text-emerald-300" },
         { k: "baseline", title: "📊 事前算出", cls: "text-slate-300" }
@@ -1679,9 +1808,9 @@
         `;
       }).join("");
 
-      const trendList = (Array.isArray(src.dailyTrend) && src.dailyTrend.length > 0 ? src.dailyTrend : fallback.dailyTrend)
+      const trendList = (src.dailyTrend || [])
         .filter(t => state.statsCircuit === "all" || t.mode === state.statsCircuit)
-        .slice(0, 8);
+        .slice(0, 10);
       const trendBox = document.getElementById("statDailyTrendBox");
       if (trendList.length > 0) {
         trendBox.classList.remove("hidden");
@@ -1707,9 +1836,9 @@
 
       const br = sc.byRank || {};
       const rankDefs = [
-        { k: "S", label: "🔥 S：最優先勝負（◎1.5-4.0 / 平均W 3.8+ / M3 44%+）", cls: "text-rose-300" },
-        { k: "A", label: "✨ A：厳選好機（◎1.4-4.0 / 合1.10+ / 平均W 3.0+）", cls: "text-amber-300" },
-        { k: "New", label: "🔰 新馬戦（Make Debut・◎1.2-4.5 / 合1.08+）", cls: "text-sky-300" }
+        { k: "S", label: "🔥 S：最優先勝負（◎1.4-5.0 / 平均W 3.4+ / M3 38%+）", cls: "text-rose-300" },
+        { k: "A", label: "✨ A：厳選好機（◎1.4-5.5 / 点数別合成＆平均W基準済）", cls: "text-amber-300" },
+        { k: "New", label: "🔰 新馬戦（Make Debut・◎1.2-5.5）", cls: "text-sky-300" }
       ];
       document.getElementById("statRankBreakdown").innerHTML = rankDefs.map(rd => {
         const d = br[rd.k] || { races: 0, hits: 0, invest: 0, ret: 0 };
@@ -1742,7 +1871,7 @@
         if (state.statsCircuit !== "all" && l.mode && l.mode !== state.statsCircuit) return false;
         if (state.statsRankFilter !== "ALL" && (l.rank || "A") !== state.statsRankFilter) return false;
         return true;
-      });
+      }).slice(0, 60);
       document.getElementById("statRecentLogs").innerHTML = logs.length > 0 ? logs.map(l => {
         const roiNum = parseFloat(String(l.roi).replace("%", "")) || 0;
         const gTag = l.isGraded ? `<span class="text-[9px] bg-amber-500/20 border border-amber-400/50 text-amber-200 px-1 py-0.5 rounded font-bold">🏆重賞</span>` : "";
@@ -1761,7 +1890,7 @@
             ${l.hits && l.hits.length ? `<div class="flex gap-1 flex-wrap">${l.hits.map(h=>`<span class="text-[10px] bg-emerald-500/20 text-emerald-300 px-1.5 py-0.5 rounded">🎯 ${h}</span>`).join("")}</div>` : ""}
           </div>
         `;
-      }).join("") : `<div class="text-slate-400 p-2">該当する確定レースログはまだありません。</div>`;
+      }).join("") : `<div class="text-slate-400 p-2">選択期間・条件に該当する確定レースログはありません。</div>`;
     }
 
     // ===== 事後検証プロンプト生成（JRA/NAR全期間一括 ＋ 選択日） =====
@@ -1967,7 +2096,7 @@
             status: "live",
             biases: Array.isArray(liveDay.trackBiases) && liveDay.trackBiases.length > 0
               ? liveDay.trackBiases
-              : venues.map(v => ({ venue: v, surf: "Neon v12.0・厳密Benter融合", trend: "3シナリオ混合推論" })),
+              : venues.map(v => ({ venue: v, surf: "Neon v12.1・芝ダ分離バイアス", trend: "3シナリオ混合推論" })),
             multiLeg: isWin5Day || isNar ? (liveDay.multiLeg || null) : null,
             races: liveDay.races.map((r, i) => {
               const hs = Array.isArray(r.horses) ? r.horses : [];
@@ -1981,6 +2110,7 @@
                 coreSyntheticOdds: r.coreSyntheticOdds ?? null,
                 avgCoreWide: r.avgCoreWide ?? null,
                 maxEv: r.maxEv ?? null,
+                portfolioRules: r.portfolioRules || null,
                 skill: r.skill || (isNar ? "app-bayesian-nar" : "app-bayesian-horse-racing-text"),
                 usedModel: r.usedModel || "", aiPredicted: !!r.aiPredicted,
                 weightsAnnounced: !!r.weightsAnnounced,
@@ -2008,9 +2138,8 @@
           };
         }
 
-        const keys = Object.keys(getActiveDB()).sort();
         if (!state.selectedDate || !getActiveDB()[state.selectedDate]) {
-          if (keys.length > 0) state.selectedDate = keys[keys.length - 1];
+          state.selectedDate = pickDefaultDateKey(getActiveDB());
         }
         renderDateTabs(); renderBiasBar(); renderVenueFilter(); renderRankFilter(); renderRaceList(); updateWin5Budget(state.win5Budget); renderStats(); renderAuditCounts(); renderAiPlanBadge();
         if (manual) showToast("✅ 最新データへ同期しました");
