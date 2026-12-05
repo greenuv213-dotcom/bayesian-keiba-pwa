@@ -236,7 +236,7 @@
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 2.7
     },
     {
@@ -441,7 +441,7 @@
         "coreLineCap": 4,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 2.75
     },
     {
@@ -694,7 +694,7 @@
         "coreLineCap": 4,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 3.27
     },
     {
@@ -999,7 +999,7 @@
         "coreLineCap": 4,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 3.2
     },
     {
@@ -1226,7 +1226,7 @@
         "coreLineCap": 4,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 3.0
     },
     {
@@ -1531,7 +1531,7 @@
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 2.83
     },
     {
@@ -1758,7 +1758,7 @@
         "coreLineCap": 4,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 2.88
     },
     {
@@ -1980,7 +1980,7 @@
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "actualRoi": 0.0,
@@ -2276,7 +2276,7 @@
         "coreLineCap": 4,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 3.05
     },
     {
@@ -2473,7 +2473,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.64 < 0.95))",
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.64 < 0.85))",
       "trackCond": "良",
       "scenarioWeights": {
         "s1": 35,
@@ -2507,9 +2507,9 @@
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 2.83,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.64 < 0.95)"
+      "passReason": "期待値(EV)不足Pass (◎EV 0.64 < 0.85)"
     },
     {
       "raceId": "202644111811",
@@ -2711,7 +2711,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.63 < 0.95))",
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.63 < 0.85))",
       "nLead": 5,
       "trackCond": "良",
       "scenarioWeights": {
@@ -2737,7 +2737,7 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.63 < 0.95)",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.63 < 0.85)",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
@@ -2748,7 +2748,7 @@
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 2.47
     },
     {
@@ -2964,7 +2964,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.57 < 0.95))",
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.57 < 0.85))",
       "nLead": 6,
       "trackCond": "良",
       "scenarioWeights": {
@@ -2992,13 +2992,13 @@
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "pivotType": "Pass",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
       "avgCoreWide": 3.15,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.57 < 0.95)"
+      "passReason": "期待値(EV)不足Pass (◎EV 0.57 < 0.85)"
     },
     {
       "raceId": "202647111810",
@@ -3206,7 +3206,7 @@
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "actualRoi": 0.0,
@@ -3416,7 +3416,7 @@
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "actualRoi": 0.0,
@@ -3665,7 +3665,7 @@
         "coreLineCap": 4,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 3.15
     },
     {
@@ -3918,7 +3918,7 @@
         "coreLineCap": 4,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 3.22
     },
     {
@@ -4149,7 +4149,7 @@
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "actualRoi": 0.0,
@@ -4390,7 +4390,7 @@
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 2.7
     }
   ],
@@ -4412,5 +4412,5 @@
       "trend": "笠松当日実測(3R集計): 1着内枠0回/外枠2回 → 【外枠(6〜8枠)スムーズ先行・外差し優勢】"
     }
   ],
-  "engineVer": "v12.2-neon"
+  "engineVer": "v12.3-neon"
 }

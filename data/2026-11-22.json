@@ -324,7 +324,7 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.66 < 0.95))",
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.66 < 0.85))",
       "isGraded": false,
       "m3": 64.1,
       "coreSyntheticOdds": 1.41,
@@ -345,10 +345,10 @@
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "pivotType": "Pass",
       "avgCoreWide": 3.05,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.66 < 0.95)"
+      "passReason": "期待値(EV)不足Pass (◎EV 0.66 < 0.85)"
     },
     {
       "raceId": "202605050502",
@@ -632,7 +632,7 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.62 < 0.95))",
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.62 < 0.85))",
       "isGraded": false,
       "m3": 66.7,
       "coreSyntheticOdds": 1.33,
@@ -654,9 +654,9 @@
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 3.0,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.62 < 0.95)"
+      "passReason": "期待値(EV)不足Pass (◎EV 0.62 < 0.85)"
     },
     {
       "raceId": "202605050503",
@@ -1005,7 +1005,7 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.71 < 0.95))",
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.71 < 0.85))",
       "isGraded": false,
       "m3": 47.9,
       "coreSyntheticOdds": 0.9,
@@ -1035,9 +1035,9 @@
         "coreLineCap": 4,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 3.9,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.71 < 0.95)"
+      "passReason": "期待値(EV)不足Pass (◎EV 0.71 < 0.85)"
     },
     {
       "raceId": "202605050504",
@@ -1308,7 +1308,7 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値不足新馬 (◎EV 0.6 < 0.90))",
+      "resultStatus": "💤 見送りPass (期待値不足新馬 (◎EV 0.6 < 0.85))",
       "isGraded": false,
       "m3": 46.7,
       "coreSyntheticOdds": 0.83,
@@ -1338,9 +1338,9 @@
         "coreLineCap": 4,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 3.43,
-      "passReason": "期待値不足新馬 (◎EV 0.6 < 0.90)"
+      "passReason": "期待値不足新馬 (◎EV 0.6 < 0.85)"
     },
     {
       "raceId": "202605050505",
@@ -1550,7 +1550,7 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値不足新馬 (◎EV 0.63 < 0.90))",
+      "resultStatus": "💤 見送りPass (期待値不足新馬 (◎EV 0.63 < 0.85))",
       "isGraded": false,
       "m3": 60.9,
       "coreSyntheticOdds": 0.83,
@@ -1576,9 +1576,9 @@
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 2.7,
-      "passReason": "期待値不足新馬 (◎EV 0.63 < 0.90)"
+      "passReason": "期待値不足新馬 (◎EV 0.63 < 0.85)"
     },
     {
       "raceId": "202605050506",
@@ -1932,7 +1932,7 @@
         "coreLineCap": 4,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 5.58
     },
     {
@@ -2256,7 +2256,7 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.73 < 0.95))",
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.73 < 0.85))",
       "isGraded": false,
       "m3": 45.1,
       "coreSyntheticOdds": 0.94,
@@ -2286,9 +2286,9 @@
         "coreLineCap": 4,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 3.88,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.73 < 0.95)"
+      "passReason": "期待値(EV)不足Pass (◎EV 0.73 < 0.85)"
     },
     {
       "raceId": "202605050508",
@@ -2299,7 +2299,7 @@
       "name": "3歳以上2勝クラス",
       "surfaceDist": "ダ1600m",
       "postTime": "13:40",
-      "rank": "Pass",
+      "rank": "A",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -2605,13 +2605,15 @@
           }
         ]
       },
-      "investedYen": 0,
-      "returnYen": 0,
-      "actualRoi": 0.0,
-      "isHit": false,
-      "hitTickets": [],
-      "evalDone": false,
-      "resultStatus": "💤 見送りPass (◎オッズ5.8倍(3人気)が上位軸適正帯外)",
+      "investedYen": 10000,
+      "returnYen": 11130,
+      "actualRoi": 111.3,
+      "isHit": true,
+      "hitTickets": [
+        "ワイド 4-12 (◎-◯ Core) (11,130円)"
+      ],
+      "evalDone": true,
+      "resultStatus": "🎯 的中 払戻11,130円 (回収率111.3% / +1,130円)",
       "isGraded": false,
       "m3": 46.1,
       "coreSyntheticOdds": 0.91,
@@ -2641,9 +2643,8 @@
         "coreLineCap": 4,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
-      "avgCoreWide": 3.77,
-      "passReason": "◎オッズ5.8倍(3人気)が上位軸適正帯外"
+      "strategyProfile": "v12.3_roi_maximized",
+      "avgCoreWide": 3.77
     },
     {
       "raceId": "202605050509",
@@ -2654,7 +2655,7 @@
       "name": "赤松賞",
       "surfaceDist": "芝1600m",
       "postTime": "14:10",
-      "rank": "A",
+      "rank": "S",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": true,
@@ -2909,7 +2910,7 @@
         "coreLineCap": 4,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 3.07
     },
     {
@@ -3273,7 +3274,7 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.61 < 0.95))",
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.61 < 0.85))",
       "isGraded": false,
       "m3": 50.4,
       "coreSyntheticOdds": 1.03,
@@ -3303,9 +3304,9 @@
         "coreLineCap": 4,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 4.9,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.61 < 0.95)"
+      "passReason": "期待値(EV)不足Pass (◎EV 0.61 < 0.85)"
     },
     {
       "raceId": "202605050511",
@@ -3682,7 +3683,7 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.6 < 0.95))",
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.6 < 0.85))",
       "isGraded": false,
       "m3": 43.9,
       "coreSyntheticOdds": 1.85,
@@ -3711,10 +3712,10 @@
         "coreLineCap": 4,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 11.15,
       "pivotType": "Pass",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.6 < 0.95)"
+      "passReason": "期待値(EV)不足Pass (◎EV 0.6 < 0.85)"
     },
     {
       "raceId": "202605050512",
@@ -4093,7 +4094,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎7番破綻時は◯12-▲13のCore結線で元返し防衛。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "actualTop3": [
         {
           "rank": "1",
@@ -4198,13 +4199,13 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.54 < 0.95))",
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.54 < 0.85))",
       "isGraded": false,
       "coreSyntheticOdds": 1.03,
       "pivotType": "Pass",
       "maxEv": 0.64,
       "avgCoreWide": 4.2,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.54 < 0.95)"
+      "passReason": "期待値(EV)不足Pass (◎EV 0.54 < 0.85)"
     },
     {
       "raceId": "202608050601",
@@ -4475,7 +4476,7 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.65 < 0.95))",
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.65 < 0.85))",
       "isGraded": false,
       "m3": 64.6,
       "coreSyntheticOdds": 0.61,
@@ -4498,7 +4499,7 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.65 < 0.95)",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.65 < 0.85)",
       "maxEv": 0.79,
       "portfolioRules": {
         "coreRatio": 0.7,
@@ -4506,7 +4507,7 @@
         "coreLineCap": 4,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 2.55
     },
     {
@@ -4791,7 +4792,7 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.69 < 0.95))",
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.69 < 0.85))",
       "isGraded": false,
       "m3": 58.2,
       "coreSyntheticOdds": 1.42,
@@ -4812,10 +4813,10 @@
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "pivotType": "Pass",
       "avgCoreWide": 2.85,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.69 < 0.95)"
+      "passReason": "期待値(EV)不足Pass (◎EV 0.69 < 0.85)"
     },
     {
       "raceId": "202608050603",
@@ -5047,7 +5048,7 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.72 < 0.95))",
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.72 < 0.85))",
       "isGraded": false,
       "m3": 70.1,
       "coreSyntheticOdds": 1.41,
@@ -5068,10 +5069,10 @@
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "pivotType": "Pass",
       "avgCoreWide": 3.05,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.72 < 0.95)"
+      "passReason": "期待値(EV)不足Pass (◎EV 0.72 < 0.85)"
     },
     {
       "raceId": "202608050604",
@@ -5316,7 +5317,7 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値不足新馬 (◎EV 0.77 < 0.90))",
+      "resultStatus": "💤 見送りPass (期待値不足新馬 (◎EV 0.77 < 0.85))",
       "isGraded": false,
       "m3": 49.1,
       "coreSyntheticOdds": 0.8,
@@ -5346,9 +5347,9 @@
         "coreLineCap": 4,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 3.25,
-      "passReason": "期待値不足新馬 (◎EV 0.77 < 0.90)"
+      "passReason": "期待値不足新馬 (◎EV 0.77 < 0.85)"
     },
     {
       "raceId": "202608050605",
@@ -5619,7 +5620,7 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値不足新馬 (◎EV 0.58 < 0.90))",
+      "resultStatus": "💤 見送りPass (期待値不足新馬 (◎EV 0.58 < 0.85))",
       "isGraded": false,
       "m3": 65.5,
       "coreSyntheticOdds": 1.75,
@@ -5640,10 +5641,10 @@
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 3.5,
       "pivotType": "Pass",
-      "passReason": "期待値不足新馬 (◎EV 0.58 < 0.90)"
+      "passReason": "期待値不足新馬 (◎EV 0.58 < 0.85)"
     },
     {
       "raceId": "202608050606",
@@ -5966,7 +5967,7 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.77 < 0.95))",
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.77 < 0.85))",
       "isGraded": false,
       "m3": 42.7,
       "coreSyntheticOdds": 0.87,
@@ -5996,9 +5997,9 @@
         "coreLineCap": 4,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 3.5,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.77 < 0.95)"
+      "passReason": "期待値(EV)不足Pass (◎EV 0.77 < 0.85)"
     },
     {
       "raceId": "202608050607",
@@ -6347,7 +6348,7 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.71 < 0.95))",
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.71 < 0.85))",
       "isGraded": false,
       "m3": 31.2,
       "coreSyntheticOdds": 1.31,
@@ -6370,7 +6371,7 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.71 < 0.95)",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.71 < 0.85)",
       "maxEv": 0.96,
       "portfolioRules": {
         "coreRatio": 0.7,
@@ -6378,7 +6379,7 @@
         "coreLineCap": 4,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 5.38
     },
     {
@@ -6624,7 +6625,7 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.59 < 0.95))",
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.59 < 0.85))",
       "isGraded": false,
       "m3": 59.6,
       "coreSyntheticOdds": 0.83,
@@ -6649,10 +6650,10 @@
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "pivotType": "Pass",
       "avgCoreWide": 2.53,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.59 < 0.95)"
+      "passReason": "期待値(EV)不足Pass (◎EV 0.59 < 0.85)"
     },
     {
       "raceId": "202608050609",
@@ -6663,7 +6664,7 @@
       "name": "花見小路特別",
       "surfaceDist": "芝1600m",
       "postTime": "14:25",
-      "rank": "Pass",
+      "rank": "S",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": true,
@@ -6944,13 +6945,17 @@
           }
         ]
       },
-      "investedYen": 0,
-      "returnYen": 0,
-      "actualRoi": 0.0,
-      "isHit": false,
-      "hitTickets": [],
-      "evalDone": false,
-      "resultStatus": "💤 見送りPass (◎オッズ6.8倍(3人気)が上位軸適正帯外)",
+      "investedYen": 10000,
+      "returnYen": 16960,
+      "actualRoi": 169.6,
+      "isHit": true,
+      "hitTickets": [
+        "ワイド 12-11 (◎-◯ Core) (8,400円)",
+        "ワイド 12-14 (◎-☆ 強制Core) (7,200円)",
+        "3連複F (1,360円)"
+      ],
+      "evalDone": true,
+      "resultStatus": "🎯 的中 払戻16,960円 (回収率169.6% / +6,960円)",
       "isGraded": false,
       "m3": 48.6,
       "coreSyntheticOdds": 0.88,
@@ -6973,7 +6978,6 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "◎オッズ6.8倍(3人気)が上位軸適正帯外",
       "maxEv": 1.28,
       "portfolioRules": {
         "coreRatio": 0.7,
@@ -6981,7 +6985,7 @@
         "coreLineCap": 4,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 3.92
     },
     {
@@ -6993,7 +6997,7 @@
       "name": "西陣S",
       "surfaceDist": "ダ1400m",
       "postTime": "15:01",
-      "rank": "Pass",
+      "rank": "S",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": true,
@@ -7305,13 +7309,13 @@
           }
         ]
       },
-      "investedYen": 0,
+      "investedYen": 10000,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
-      "evalDone": false,
-      "resultStatus": "💤 見送りPass (◎オッズ8.1倍(3人気)が上位軸適正帯外)",
+      "evalDone": true,
+      "resultStatus": "❌ 不不的中 回収率0.0%",
       "isGraded": false,
       "m3": 45.6,
       "coreSyntheticOdds": 2.42,
@@ -7340,10 +7344,9 @@
         "coreLineCap": 4,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 11.95,
-      "pivotType": "Pass",
-      "passReason": "◎オッズ8.1倍(3人気)が上位軸適正帯外"
+      "pivotType": "Pass"
     },
     {
       "raceId": "202608050611",
@@ -7354,7 +7357,7 @@
       "name": "マイルCS",
       "surfaceDist": "芝1600m",
       "postTime": "15:40",
-      "rank": "Pass",
+      "rank": "S",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": true,
@@ -7752,13 +7755,15 @@
           }
         ]
       },
-      "investedYen": 0,
-      "returnYen": 0,
-      "actualRoi": 0.0,
-      "isHit": false,
-      "hitTickets": [],
-      "evalDone": false,
-      "resultStatus": "💤 見送りPass (◎オッズ5.7倍(3人気)が上位軸適正帯外)",
+      "investedYen": 10000,
+      "returnYen": 11520,
+      "actualRoi": 115.2,
+      "isHit": true,
+      "hitTickets": [
+        "ワイド 2-14 (◎-▲ Core) (11,520円)"
+      ],
+      "evalDone": true,
+      "resultStatus": "🎯 的中 払戻11,520円 (回収率115.2% / +1,520円)",
       "isGraded": false,
       "m3": 45.8,
       "coreSyntheticOdds": 1.6,
@@ -7787,10 +7792,9 @@
         "coreLineCap": 4,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 6.8,
-      "pivotType": "Pass",
-      "passReason": "◎オッズ5.7倍(3人気)が上位軸適正帯外"
+      "pivotType": "Pass"
     },
     {
       "raceId": "202608050612",
@@ -8137,7 +8141,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎11番破綻時は◯13-▲12のCore結線で元返し防衛。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "actualTop3": [
         {
           "rank": "1",
@@ -8228,13 +8232,13 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.26 < 0.95))",
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.26 < 0.85))",
       "isGraded": false,
       "coreSyntheticOdds": 1.77,
       "maxEv": 0.98,
       "pivotType": "Pass",
       "avgCoreWide": 3.55,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.26 < 0.95)"
+      "passReason": "期待値(EV)不足Pass (◎EV 0.26 < 0.85)"
     }
   ],
   "trackBiases": [
@@ -8736,5 +8740,5 @@
     "finishedLegs": 5
   },
   "updatedAt": "2026-11-23 22:26 JST",
-  "engineVer": "v12.2-neon"
+  "engineVer": "v12.3-neon"
 }

@@ -288,7 +288,7 @@
         "coreLineCap": 4,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "avgCoreWide": 66.9
@@ -567,7 +567,7 @@
         "coreLineCap": 4,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 8.3
     },
     {
@@ -851,7 +851,7 @@
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "avgCoreWide": 5.0
@@ -1156,7 +1156,7 @@
         "coreLineCap": 4,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 5.47
     },
     {
@@ -1425,7 +1425,7 @@
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 9.35
     },
     {
@@ -1700,7 +1700,7 @@
         "coreLineCap": 4,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "avgCoreWide": 27.9
@@ -2031,7 +2031,7 @@
         "coreLineCap": 4,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "avgCoreWide": 4.45
     }
   ],
@@ -2053,5 +2053,5 @@
     }
   ],
   "updatedAt": "2026-11-21 23:13 JST",
-  "engineVer": "v12.2-neon"
+  "engineVer": "v12.3-neon"
 }

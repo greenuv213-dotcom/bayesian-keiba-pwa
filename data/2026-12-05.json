@@ -307,7 +307,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎11番破綻時は◯6-▲15の防衛線カバー。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "中京1R(ダ1400m・良) 実測N_lead=5頭 / 2-Stage融合(wR=0.65, M3=65.4%)。3シナリオ混合(S1:25% / S2:35% / S3:40%)で全15頭を厳密演算。",
       "maxEv": 0.96,
       "coreSyntheticOdds": 0.96,
@@ -451,8 +451,8 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.64 < 0.95))",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.64 < 0.95)"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.64 < 0.85))",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.64 < 0.85)"
     },
     {
       "raceId": "202607040102",
@@ -742,7 +742,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎13番破綻時は◯12-▲11の防衛線カバー。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "中京2R(ダ1800m・良) 実測N_lead=5頭 / 2-Stage融合(wR=0.65, M3=58.0%)。3シナリオ混合(S1:25% / S2:35% / S3:40%)で全14頭を厳密演算。",
       "maxEv": 0.97,
       "coreSyntheticOdds": 1.35,
@@ -886,8 +886,8 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.6 < 0.95))",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.6 < 0.95)"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.6 < 0.85))",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.6 < 0.85)"
     },
     {
       "raceId": "202607040103",
@@ -1216,7 +1216,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎11番破綻時は◯10-▲1の防衛線カバー。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "中京3R(ダ1400m・良) 実測N_lead=4頭 / 2-Stage融合(wR=0.65, M3=43.3%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全16頭を厳密演算。",
       "maxEv": 0.81,
       "coreSyntheticOdds": 1.44,
@@ -1360,8 +1360,8 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.72 < 0.95))",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.72 < 0.95)"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.72 < 0.85))",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.72 < 0.85)"
     },
     {
       "raceId": "202607040104",
@@ -1616,7 +1616,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎12番破綻時は◯5-▲11の防衛線カバー。 危険視9番は単騎楽逃げ時のみ復活。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "中京4R(芝1600m・良) 実測N_lead=3頭 / 2-Stage融合(wR=0.65, M3=62.3%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全12頭を厳密演算。",
       "maxEv": 1.01,
       "coreSyntheticOdds": 0.99,
@@ -1760,8 +1760,8 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.67 < 0.95))",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.67 < 0.95)"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.67 < 0.85))",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.67 < 0.85)"
     },
     {
       "raceId": "202607040105",
@@ -2124,7 +2124,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎15番破綻時は◯7-▲1の防衛線カバー。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "中京5R(芝2000m・良) 実測N_lead=2頭 / 2-Stage融合(wR=0.65, M3=47.7%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全18頭を厳密演算。",
       "maxEv": 0.92,
       "coreSyntheticOdds": 1.27,
@@ -2268,8 +2268,8 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.67 < 0.95))",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.67 < 0.95)"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.67 < 0.85))",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.67 < 0.85)"
     },
     {
       "raceId": "202607040106",
@@ -2563,7 +2563,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎10番破綻時は◯2-▲13の防衛線カバー。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "中京6R(ダ1900m・良) 実測N_lead=2頭 / 2-Stage融合(wR=0.65, M3=49.8%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全14頭を厳密演算。",
       "maxEv": 0.82,
       "coreSyntheticOdds": 0.93,
@@ -2707,8 +2707,8 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.82 < 0.95))",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.82 < 0.95)"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.82 < 0.85))",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.82 < 0.85)"
     },
     {
       "raceId": "202607040107",
@@ -3002,7 +3002,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎14番破綻時は◯6-▲4の防衛線カバー。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "中京7R(ダ1200m・良) 実測N_lead=5頭 / 2-Stage融合(wR=0.65, M3=41.4%)。3シナリオ混合(S1:25% / S2:35% / S3:40%)で全14頭を厳密演算。",
       "maxEv": 0.89,
       "coreSyntheticOdds": 1.32,
@@ -3146,8 +3146,8 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.6 < 0.95))",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.6 < 0.95)"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.6 < 0.85))",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.6 < 0.85)"
     },
     {
       "raceId": "202607040108",
@@ -3509,7 +3509,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎15番破綻時は◯17-▲9の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "中京8R(芝2000m・良) 3シナリオ混合(S1:25% / S3:40%)で全頭を厳密期待値演算。v12.2 ROI特化(足切り EV 0.95+)",
       "maxEv": 0.84,
       "coreSyntheticOdds": 0.99,
@@ -3653,8 +3653,8 @@
           }
         ]
       },
-      "passReason": "期待値(EV)不足Pass (◎EV 0.57 < 0.95)",
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.57 < 0.95))"
+      "passReason": "期待値(EV)不足Pass (◎EV 0.57 < 0.85)",
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.57 < 0.85))"
     },
     {
       "raceId": "202607040109",
@@ -3845,13 +3845,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯8-▲7の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "中京9R(芝1600m・良) 3シナリオ混合(S1:50% / S3:15%)で全頭を厳密期待値演算。v12.2 ROI特化(足切り EV 0.95+)",
       "maxEv": 0.92,
       "coreSyntheticOdds": 0.64,
       "avgCoreWide": 2.68,
       "pivotType": "Pass",
-      "passReason": "少頭数(8頭)・低配当圧縮(平均W 2.68倍)",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.62 < 0.85)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -3973,7 +3973,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (少頭数(8頭)・低配当圧縮(平均W 2.68倍))"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.62 < 0.85))"
     },
     {
       "raceId": "202607040110",
@@ -4306,13 +4306,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎8番破綻時は◯14-▲12の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "中京10R(ダ1800m・良) 3シナリオ混合(S1:35% / S3:25%)で全頭を厳密期待値演算。v12.2 ROI特化(足切り EV 0.95+)",
       "maxEv": 0.8,
       "coreSyntheticOdds": 1.85,
       "avgCoreWide": 8.15,
       "pivotType": "Pass",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.65 < 0.95)",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.65 < 0.85)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -4451,7 +4451,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.65 < 0.95))"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.65 < 0.85))"
     },
     {
       "raceId": "202607040111",
@@ -4711,7 +4711,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎8番破綻時は◯1-▲9の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "中京11R(芝1600m・良) 3シナリオ混合(S1:50% / S3:15%)で全頭を厳密期待値演算。v12.2 ROI特化(足切り EV 0.95+)",
       "maxEv": 0.76,
       "coreSyntheticOdds": 1.35,
@@ -4770,7 +4770,7 @@
         "9-12": 21.2,
         "10-12": 37.5
       },
-      "passReason": "期待値(EV)不足Pass (◎EV 0.74 < 0.95)",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.74 < 0.85)",
       "actualTop3": [
         {
           "rank": "1",
@@ -4855,7 +4855,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.74 < 0.95))"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.74 < 0.85))"
     },
     {
       "raceId": "202607040112",
@@ -5218,13 +5218,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎3番破綻時は◯10-▲11の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "中京12R(芝1400m・良) 3シナリオ混合(S1:35% / S3:25%)で全頭を厳密期待値演算。v12.2 ROI特化(足切り EV 0.95+)",
       "maxEv": 0.75,
       "coreSyntheticOdds": 2.41,
       "avgCoreWide": 10.3,
       "pivotType": "Pass",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.72 < 0.95)",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.72 < 0.85)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -5362,7 +5362,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.72 < 0.95))"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.72 < 0.85))"
     },
     {
       "raceId": "202606050101",
@@ -5629,13 +5629,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎7番破綻時は◯9-▲10の防衛線カバー。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "中山1R(ダ1200m・良) 実測N_lead=1頭 / 2-Stage融合(wR=0.65, M3=76.6%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全13頭を厳密演算。",
       "maxEv": 1.29,
       "coreSyntheticOdds": 1.08,
       "avgCoreWide": 2.25,
       "pivotType": "Pass",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.63 < 0.95)",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.63 < 0.85)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -5774,7 +5774,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.63 < 0.95))"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.63 < 0.85))"
     },
     {
       "raceId": "202606050102",
@@ -6018,13 +6018,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎11番破綻時は◯8-▲7の防衛線カバー。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "中山2R(ダ1800m・良) 実測N_lead=3頭 / 2-Stage融合(wR=0.65, M3=57.8%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全11頭を厳密演算。",
       "maxEv": 0.86,
       "coreSyntheticOdds": 0.66,
       "avgCoreWide": 3.02,
       "pivotType": "Pass",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.72 < 0.95)",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.72 < 0.85)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -6163,7 +6163,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.72 < 0.95))"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.72 < 0.85))"
     },
     {
       "raceId": "202606050103",
@@ -6491,7 +6491,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎2番破綻時は◯9-▲3の防衛線カバー。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "中山3R(芝1600m・良) 実測N_lead=5頭 / 2-Stage融合(wR=0.65, M3=52.4%)。3シナリオ混合(S1:30% / S2:35% / S3:35%)で全16頭を厳密演算。",
       "maxEv": 0.91,
       "coreSyntheticOdds": 0.97,
@@ -6635,8 +6635,8 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.61 < 0.95))",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.61 < 0.95)"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.61 < 0.85))",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.61 < 0.85)"
     },
     {
       "raceId": "202606050104",
@@ -6870,7 +6870,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯9-▲6の防衛線カバー。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "中山4R(ダ1800m・良) 実測N_lead=2頭 / 2-Stage融合(wR=0.65, M3=70.4%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全11頭を厳密演算。",
       "maxEv": 1.13,
       "coreSyntheticOdds": 1.38,
@@ -7014,8 +7014,8 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.73 < 0.95))",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.73 < 0.95)"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.73 < 0.85))",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.73 < 0.85)"
     },
     {
       "raceId": "202606050105",
@@ -7238,13 +7238,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎9番破綻時は◯4-▲6の防衛線カバー。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "中山5R(芝2000m・良) 実測N_lead=1頭 / 2-Stage融合(wR=0.72, M3=67.6%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全10頭を厳密演算。",
       "maxEv": 0.92,
       "coreSyntheticOdds": 0.72,
       "avgCoreWide": 2.23,
       "pivotType": "Pass",
-      "passReason": "期待値不足新馬 (◎EV 0.7 < 0.90)",
+      "passReason": "期待値不足新馬 (◎EV 0.7 < 0.85)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -7383,7 +7383,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値不足新馬 (◎EV 0.7 < 0.90))"
+      "resultStatus": "💤 見送りPass (期待値不足新馬 (◎EV 0.7 < 0.85))"
     },
     {
       "raceId": "202606050106",
@@ -7639,7 +7639,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎6番破綻時は◯12-▲11の防衛線カバー。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "中山6R(ダ1800m・良) 実測N_lead=1頭 / 2-Stage融合(wR=0.72, M3=65.0%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全12頭を厳密演算。",
       "maxEv": 0.79,
       "coreSyntheticOdds": 0.93,
@@ -7783,8 +7783,8 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値不足新馬 (◎EV 0.65 < 0.90))",
-      "passReason": "期待値不足新馬 (◎EV 0.65 < 0.90)"
+      "resultStatus": "💤 見送りPass (期待値不足新馬 (◎EV 0.65 < 0.85))",
+      "passReason": "期待値不足新馬 (◎EV 0.65 < 0.85)"
     },
     {
       "raceId": "202606050107",
@@ -8111,7 +8111,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎8番破綻時は◯13-▲14の防衛線カバー。 期待値(EV)重視設計。 妙味の薄い危険視7番は割引。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "中山7R(ダ1200m・良) 3シナリオ混合(S1:30% / S3:35%)で全頭を厳密期待値演算。v12.2 ROI特化(足切り EV 0.95+)",
       "maxEv": 1.34,
       "coreSyntheticOdds": 1.69,
@@ -8255,8 +8255,8 @@
           }
         ]
       },
-      "passReason": "期待値(EV)不足Pass (◎EV 0.8 < 0.95)",
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.8 < 0.95))"
+      "passReason": "期待値(EV)不足Pass (◎EV 0.8 < 0.85)",
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.8 < 0.85))"
     },
     {
       "raceId": "202606050109",
@@ -8462,7 +8462,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎8が外枠や馬体減で失速しても◯3-▲6結線で防衛。1番人気8をwR=0.50で保護しつつ上位3頭で厚く網羅。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "開幕週Aコース良・芝2R参考(±5%上限)。3・8・9・4先行で平均ペース想定。前残り45%/好位差し40%/外差し15%。",
       "maxEv": 0.95,
       "coreSyntheticOdds": 1.04,
@@ -8518,7 +8518,7 @@
       "expectedRoi": 112.4,
       "intradayBiasConsistentR": 2,
       "weightsAnnounced": true,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.71 < 0.95)",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.71 < 0.85)",
       "actualTop3": [
         {
           "rank": "1",
@@ -8603,7 +8603,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.71 < 0.95))"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.71 < 0.85))"
     },
     {
       "raceId": "202606050110",
@@ -8838,7 +8838,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯1-▲11の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "中山10R(ダ1800m・良) 3シナリオ混合(S1:50% / S3:15%)で全頭を厳密期待値演算。v12.2 ROI特化(足切り EV 0.95+)",
       "maxEv": 0.97,
       "coreSyntheticOdds": 1.66,
@@ -8897,7 +8897,7 @@
         "8-11": 13.1,
         "10-11": 18.1
       },
-      "passReason": "期待値(EV)不足Pass (◎EV 0.72 < 0.95)",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.72 < 0.85)",
       "actualTop3": [
         {
           "rank": "1",
@@ -8982,7 +8982,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.72 < 0.95))"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.72 < 0.85))"
     },
     {
       "raceId": "202606050111",
@@ -9276,7 +9276,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎13崩れ時は◯9-▲11結線でCore防衛。1番人気13(2.5倍)保護・50倍超上限・◎単勝保護を充足。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "先行1頭のスロー濃厚。標準バイアス下で好位持続(50%)・捲り消耗(30%)・内枠差し(20%)の3シナリオで13番軸が最安定。",
       "maxEv": 0.84,
       "coreSyntheticOdds": 0.76,
@@ -9293,7 +9293,7 @@
       "breakEvenRate": 53.8,
       "expectedRoi": 112.4,
       "intradayBiasConsistentR": 0,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.76 < 0.95)",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.76 < 0.85)",
       "actualTop3": [
         {
           "rank": "1",
@@ -9378,7 +9378,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.76 < 0.95))"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.76 < 0.85))"
     },
     {
       "raceId": "202606050112",
@@ -9706,7 +9706,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯3-▲7の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "中山12R(芝1200m・良) 3シナリオ混合(S1:50% / S3:15%)で全頭を厳密期待値演算。v12.2 ROI特化(足切り EV 0.95+)",
       "maxEv": 0.9,
       "coreSyntheticOdds": 1.37,
@@ -9765,7 +9765,7 @@
         "9-16": 32.0,
         "15-16": 16.0
       },
-      "passReason": "期待値(EV)不足Pass (◎EV 0.64 < 0.95)",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.64 < 0.85)",
       "weightsAnnounced": true,
       "actualTop3": [
         {
@@ -9851,7 +9851,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.64 < 0.95))"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.64 < 0.85))"
     },
     {
       "raceId": "202609050101",
@@ -10086,7 +10086,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎10番破綻時は◯4-▲8の防衛線カバー。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "阪神1R(ダ1400m・良) 実測N_lead=2頭 / 2-Stage融合(wR=0.65, M3=69.3%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全11頭を厳密演算。",
       "maxEv": 1.04,
       "coreSyntheticOdds": 1.42,
@@ -10230,8 +10230,8 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.67 < 0.95))",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.67 < 0.95)"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.67 < 0.85))",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.67 < 0.85)"
     },
     {
       "raceId": "202609050102",
@@ -10520,13 +10520,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎2番破綻時は◯3-▲1の防衛線カバー。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "阪神2R(芝1600m・良) 実測N_lead=1頭 / 2-Stage融合(wR=0.65, M3=59.2%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全14頭を厳密演算。",
       "maxEv": 1.01,
       "coreSyntheticOdds": 0.76,
       "avgCoreWide": 2.37,
       "pivotType": "Pass",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.57 < 0.95)",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.57 < 0.85)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -10665,7 +10665,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.57 < 0.95))"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.57 < 0.85))"
     },
     {
       "raceId": "202609050103",
@@ -10678,7 +10678,7 @@
       "postTime": "10:50",
       "isNew": false,
       "isGraded": false,
-      "rank": "Pass",
+      "rank": "A",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -10872,19 +10872,20 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎7番破綻時は◯9-▲2の防衛線カバー。 危険視1番は単騎楽逃げ時のみ復活。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "阪神3R(ダ1800m・良) 実測N_lead=3頭 / 2-Stage融合(wR=0.65, M3=62.0%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全9頭を厳密演算。",
       "maxEv": 1.05,
       "coreSyntheticOdds": 0.66,
       "avgCoreWide": 3.0,
       "pivotType": "Pass",
-      "passReason": "低配当圧縮(4点合成0.66倍)",
-      "investedYen": 0,
-      "returnYen": 0,
-      "actualRoi": 0.0,
-      "isHit": false,
-      "hitTickets": [],
-      "evalDone": false,
+      "investedYen": 10000,
+      "returnYen": 5600,
+      "actualRoi": 56.0,
+      "isHit": true,
+      "hitTickets": [
+        "ワイド 7-4 (◎-☆ 強制Core) (5,600円)"
+      ],
+      "evalDone": true,
       "wideOddsMap": {
         "1-2": 2.4,
         "1-3": 21.1,
@@ -11008,7 +11009,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (低配当圧縮(4点合成0.66倍))"
+      "resultStatus": "🎯 的中 払戻5,600円 (回収率56.0% / -4,400円)"
     },
     {
       "raceId": "202609050104",
@@ -11191,7 +11192,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎2番破綻時は◯5-▲1の防衛線カバー。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "阪神4R(芝1800m・良) 実測N_lead=2頭 / 2-Stage融合(wR=0.65, M3=78.9%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全8頭を厳密演算。",
       "maxEv": 0.92,
       "coreSyntheticOdds": 0.82,
@@ -11510,7 +11511,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎5番破綻時は◯6-▲4の防衛線カバー。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "阪神5R(芝2000m・良) 実測N_lead=1頭 / 2-Stage融合(wR=0.72, M3=65.0%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全8頭を厳密演算。",
       "maxEv": 0.81,
       "coreSyntheticOdds": 0.57,
@@ -11848,7 +11849,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎6番破綻時は◯7-▲8の防衛線カバー。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "阪神6R(ダ1200m・良) 実測N_lead=1頭 / 2-Stage融合(wR=0.72, M3=59.7%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全9頭を厳密演算。",
       "maxEv": 0.89,
       "coreSyntheticOdds": 0.8,
@@ -11983,8 +11984,8 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値不足新馬 (◎EV 0.73 < 0.90))",
-      "passReason": "期待値不足新馬 (◎EV 0.73 < 0.90)"
+      "resultStatus": "💤 見送りPass (期待値不足新馬 (◎EV 0.73 < 0.85))",
+      "passReason": "期待値不足新馬 (◎EV 0.73 < 0.85)"
     },
     {
       "raceId": "202609050107",
@@ -11997,7 +11998,7 @@
       "postTime": "13:10",
       "isNew": false,
       "isGraded": false,
-      "rank": "Pass",
+      "rank": "A",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -12245,18 +12246,21 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯6-▲7の防衛線カバー。 期待値(EV)重視設計。 妙味の薄い危険視12番は割引。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "阪神7R(ダ1800m・良) 3シナリオ混合(S1:35% / S3:25%)で全頭を厳密期待値演算。v12.2 ROI特化(足切り EV 0.95+)",
       "maxEv": 0.88,
       "coreSyntheticOdds": 1.04,
       "avgCoreWide": 5.4,
       "pivotType": "Pass",
-      "investedYen": 0,
-      "returnYen": 0,
-      "actualRoi": 0.0,
-      "isHit": false,
-      "hitTickets": [],
-      "evalDone": false,
+      "investedYen": 10000,
+      "returnYen": 12170,
+      "actualRoi": 121.7,
+      "isHit": true,
+      "hitTickets": [
+        "ワイド 6-7 (◯-▲ タテ目防衛) (8,170円)",
+        "3連複F (4,000円)"
+      ],
+      "evalDone": true,
       "wideOddsMap": {
         "1-3": 35.0,
         "1-4": 6.3,
@@ -12389,8 +12393,7 @@
           }
         ]
       },
-      "passReason": "期待値(EV)不足Pass (◎EV 0.88 < 0.95)",
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.88 < 0.95))"
+      "resultStatus": "🎯 的中 払戻12,170円 (回収率121.7% / +2,170円)"
     },
     {
       "raceId": "202609050108",
@@ -12561,7 +12564,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎3番破綻時は◯7-▲1の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "阪神8R(芝1200m・良) 3シナリオ混合(S1:35% / S3:25%)で全頭を厳密期待値演算。v12.2 ROI特化(足切り EV 0.95+)",
       "maxEv": 0.97,
       "coreSyntheticOdds": 0.64,
@@ -13010,7 +13013,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎1番破綻時は◯6-▲16の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "阪神9R(ダ1200m・良) 3シナリオ混合(S1:25% / S3:40%)で全頭を厳密期待値演算。v12.2 ROI特化(足切り EV 0.95+)",
       "maxEv": 0.95,
       "coreSyntheticOdds": 1.45,
@@ -13070,7 +13073,7 @@
         "14-16": 22.6
       },
       "weightsAnnounced": true,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.51 < 0.95)",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.51 < 0.85)",
       "actualTop3": [
         {
           "rank": "1",
@@ -13155,7 +13158,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.51 < 0.95))"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.51 < 0.85))"
     },
     {
       "raceId": "202609050110",
@@ -13468,7 +13471,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎6番破綻時は◯9-▲8の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "阪神10R(ダ1200m・良) 3シナリオ混合(S1:25% / S3:40%)で全頭を厳密期待値演算。v12.2 ROI特化(足切り EV 0.95+)",
       "maxEv": 1.01,
       "coreSyntheticOdds": 1.24,
@@ -13527,7 +13530,7 @@
         "13-15": 50.6,
         "14-15": 46.2
       },
-      "passReason": "期待値(EV)不足Pass (◎EV 0.71 < 0.95)",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.71 < 0.85)",
       "actualTop3": [
         {
           "rank": "1",
@@ -13612,7 +13615,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.71 < 0.95))"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.71 < 0.85))"
     },
     {
       "raceId": "202609050111",
@@ -13954,7 +13957,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎13着外時は◯15-▲11で防衛。4.5倍以下13・15を保護し◎-☆(13-1)結線と8倍超上限も厳守。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "前半確定なし標準バイアス(補正±5%上限)。1番単騎逃げの平均〜ややスロー(RPCI51.4)想定で、13・15番の差し上位と1番粘り込みを3シナリオ評価。",
       "maxEv": 1.01,
       "coreSyntheticOdds": 0.86,
@@ -13971,7 +13974,7 @@
       "breakEvenRate": 50.8,
       "expectedRoi": 114.2,
       "intradayBiasConsistentR": 0,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.76 < 0.95)",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.76 < 0.85)",
       "actualTop3": [
         {
           "rank": "1",
@@ -14056,7 +14059,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.76 < 0.95))"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.76 < 0.85))"
     },
     {
       "raceId": "202609050112",
@@ -14351,7 +14354,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎8番破綻時は◯9-▲7の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "阪神12R(芝2000m・良) 3シナリオ混合(S1:25% / S3:40%)で全頭を厳密期待値演算。v12.2 ROI特化(足切り EV 0.95+)",
       "maxEv": 0.81,
       "coreSyntheticOdds": 1.06,
@@ -14410,7 +14413,7 @@
         "9-14": 27.3,
         "13-14": 149.9
       },
-      "passReason": "期待値(EV)不足Pass (◎EV 0.81 < 0.95)",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.81 < 0.85)",
       "weightsAnnounced": true,
       "actualTop3": [
         {
@@ -14496,7 +14499,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.81 < 0.95))"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.81 < 0.85))"
     }
   ],
   "trackBiases": [
@@ -14519,7 +14522,7 @@
       "consistentR": 6
     }
   ],
-  "engineVer": "v12.2-neon",
+  "engineVer": "v12.3-neon",
   "aiPlan": "JRA:plan2_neon(v12.2 ROI最大化) ／ NAR:無料枠稼働",
   "updatedAt": "2026-12-06 01:17 JST",
   "multiLeg": {

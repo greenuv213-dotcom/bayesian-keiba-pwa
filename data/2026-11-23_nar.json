@@ -211,7 +211,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎9番破綻時は◯4-▲1のCore結線で元返し防衛。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "水沢9R(ダ1600m・重) 実測N_lead=4頭 / 2-Stage融合(wR=0.38, M3=32.8%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全10頭を厳密演算。",
       "actualTop3": [
         {
@@ -520,7 +520,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎1番破綻時は◯10-▲4のCore結線で元返し防衛。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "水沢10R(ダ1600m・重) 実測N_lead=1頭 / 2-Stage融合(wR=0.38, M3=34.0%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全10頭を厳密演算。",
       "actualTop3": [
         {
@@ -829,7 +829,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎5番破綻時は◯7-▲8のCore結線で元返し防衛。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "水沢11R(ダ1600m・重) 実測N_lead=5頭 / 2-Stage融合(wR=0.38, M3=32.7%)。3シナリオ混合(S1:25% / S2:35% / S3:40%)で全10頭を厳密演算。",
       "actualTop3": [
         {
@@ -1154,7 +1154,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎10番破綻時は◯8-▲4のCore結線で元返し防衛。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "水沢12R(ダ1600m・重) 実測N_lead=3頭 / 2-Stage融合(wR=0.38, M3=30.4%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全11頭を厳密演算。",
       "actualTop3": [
         {
@@ -1246,12 +1246,12 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (ライブオッズ未取得のため見送り)",
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.8 < 0.85))",
       "isGraded": true,
       "coreSyntheticOdds": 1.36,
       "maxEv": 0.81,
       "pivotType": "Pass",
-      "passReason": "ライブオッズ未取得のため見送り",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.8 < 0.85)",
       "avgCoreWide": 5.5
     },
     {
@@ -1463,7 +1463,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎1番破綻時は◯2-▲3のCore結線で元返し防衛。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "金沢9R(ダ1600m・重) 実測N_lead=4頭 / 2-Stage融合(wR=0.38, M3=57.3%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全10頭を厳密演算。",
       "actualTop3": [
         {
@@ -1804,7 +1804,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎8番破綻時は◯2-▲4のCore結線で元返し防衛。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "金沢10R(ダ1600m・重) 実測N_lead=4頭 / 2-Stage融合(wR=0.38, M3=34.2%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全12頭を厳密演算。",
       "actualTop3": [
         {
@@ -2113,7 +2113,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎2番破綻時は◯10-▲1のCore結線で元返し防衛。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "佐賀9R(ダ1600m・良) 実測N_lead=5頭 / 2-Stage融合(wR=0.38, M3=32.2%)。3シナリオ混合(S1:25% / S2:35% / S3:40%)で全10頭を厳密演算。",
       "actualTop3": [
         {
@@ -2422,7 +2422,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎7番破綻時は◯1-▲2のCore結線で元返し防衛。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "佐賀10R(ダ1600m・良) 実測N_lead=4頭 / 2-Stage融合(wR=0.38, M3=30.9%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全10頭を厳密演算。",
       "actualTop3": [
         {
@@ -2795,7 +2795,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎14番破綻時は◯2-▲9のCore結線で元返し防衛。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "佐賀11R(ダ1600m・良) 実測N_lead=3頭 / 2-Stage融合(wR=0.38, M3=24.9%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全14頭を厳密演算。",
       "actualTop3": [
         {
@@ -2922,6 +2922,6 @@
       "consistentR": 2
     }
   ],
-  "engineVer": "v12.2-neon",
+  "engineVer": "v12.3-neon",
   "updatedAt": "2026-11-23 22:26 JST"
 }

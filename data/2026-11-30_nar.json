@@ -214,13 +214,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯3-▲2の防衛線カバー。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "大井9R(ダ1800m・良) 実測N_lead=4頭 / 2-Stage融合(wR=0.66, M3=64.7%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全10頭を厳密演算。",
       "maxEv": 0.95,
       "coreSyntheticOdds": 0.59,
       "avgCoreWide": 2.48,
       "pivotType": "Pass",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.81 < 0.95)",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.81 < 0.85)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -311,7 +311,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.81 < 0.95))"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.81 < 0.85))"
     },
     {
       "raceId": "202644113010",
@@ -324,7 +324,7 @@
       "postTime": "19:30",
       "isNew": false,
       "isGraded": false,
-      "rank": "A",
+      "rank": "S",
       "skill": "app-bayesian-nar",
       "predicted": true,
       "aiPredicted": false,
@@ -589,7 +589,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎8番破綻時は◯12-▲4の防衛線カバー。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "大井10R(ダ1400m・良) 実測N_lead=4頭 / 2-Stage融合(wR=0.66, M3=71.2%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全14頭を厳密演算。",
       "maxEv": 1.21,
       "coreSyntheticOdds": 0.8,
@@ -888,13 +888,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎8番破綻時は◯7-▲3の防衛線カバー。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "大井11R(ダ1200m・良) 実測N_lead=4頭 / 2-Stage融合(wR=0.66, M3=68.3%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全9頭を厳密演算。",
       "maxEv": 0.93,
       "coreSyntheticOdds": 0.6,
       "avgCoreWide": 2.65,
       "pivotType": "Pass",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.69 < 0.95)",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.69 < 0.85)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -985,7 +985,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.69 < 0.95))"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.69 < 0.85))"
     },
     {
       "raceId": "202644113012",
@@ -1231,7 +1231,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎10番破綻時は◯2-▲5の防衛線カバー。",
-      "strategyProfile": "v12.2_roi_maximized",
+      "strategyProfile": "v12.3_roi_maximized",
       "scenario": "大井12R(ダ2000m・良) 実測N_lead=1頭 / 2-Stage融合(wR=0.66, M3=54.3%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全12頭を厳密演算。",
       "maxEv": 0.96,
       "coreSyntheticOdds": 0.74,
@@ -1327,8 +1327,8 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.84 < 0.95))",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.84 < 0.95)"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.84 < 0.85))",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.84 < 0.85)"
     }
   ],
   "multiLeg": {
@@ -1683,7 +1683,7 @@
       "consistentR": 4
     }
   ],
-  "engineVer": "v12.2-neon",
+  "engineVer": "v12.3-neon",
   "aiPlan": "JRA:plan2_neon(Neon統一) / NAR:無料枠",
   "updatedAt": "2026-11-30 23:09 JST"
 }
