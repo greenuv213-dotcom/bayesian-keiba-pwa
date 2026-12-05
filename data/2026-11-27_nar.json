@@ -152,13 +152,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 2,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎6番破綻時は◯3-▲4の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "浦和1R(ダ1300m・良) 実測N_lead=2頭 / 2-Stage融合(wR=0.66, M3=85.0%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全7頭を厳密演算。",
       "coreSyntheticOdds": 1.5,
       "pivotType": "Pass",
@@ -456,13 +456,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 2,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎9番破綻時は◯2-▲3の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "浦和2R(ダ1400m・良) 実測N_lead=3頭 / 2-Stage融合(wR=0.66, M3=74.4%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全10頭を厳密演算。",
       "coreSyntheticOdds": 1.28,
       "weightsAnnounced": true,
@@ -792,13 +792,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 2,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎7番破綻時は◯5-▲3の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "浦和3R(ダ1500m・良) 実測N_lead=3頭 / 2-Stage融合(wR=0.66, M3=67.2%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全12頭を厳密演算。",
       "coreSyntheticOdds": 1.32,
       "pivotType": "Pass",
@@ -1144,13 +1144,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 2,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎9番破綻時は◯13-▲10の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "浦和4R(ダ1400m・良) 実測N_lead=5頭 / 2-Stage融合(wR=0.66, M3=62.0%)。3シナリオ混合(S1:30% / S2:35% / S3:35%)で全13頭を厳密演算。",
       "coreSyntheticOdds": 1.24,
       "pivotType": "Pass",
@@ -1484,13 +1484,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 3,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎12番破綻時は◯5-▲2の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "浦和5R(ダ800m・良) 実測N_lead=3頭 / 2-Stage融合(wR=0.66, M3=70.2%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全12頭を厳密演算。",
       "coreSyntheticOdds": 0.75,
       "weightsAnnounced": true,
@@ -1828,13 +1828,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎3番破綻時は◯11-▲9の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "浦和6R(ダ800m・良) 実測N_lead=6頭 / 2-Stage融合(wR=0.66, M3=66.5%)。3シナリオ混合(S1:30% / S2:35% / S3:35%)で全12頭を厳密演算。",
       "coreSyntheticOdds": 0.64,
       "pivotType": "Pass",
@@ -2164,13 +2164,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 2,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎9番破綻時は◯10-▲8の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "浦和7R(ダ1400m・良) 実測N_lead=8頭 / 2-Stage融合(wR=0.66, M3=64.7%)。3シナリオ混合(S1:30% / S2:35% / S3:35%)で全12頭を厳密演算。",
       "coreSyntheticOdds": 1.25,
       "weightsAnnounced": true,
@@ -2508,13 +2508,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎11番破綻時は◯12-▲3の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "浦和8R(ダ2000m・良) 実測N_lead=2頭 / 2-Stage融合(wR=0.66, M3=56.7%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全12頭を厳密演算。",
       "coreSyntheticOdds": 0.71,
       "pivotType": "Pass",
@@ -2848,13 +2848,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 3,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯5-▲3の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "浦和9R(ダ1500m・良) 実測N_lead=4頭 / 2-Stage融合(wR=0.66, M3=75.8%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全12頭を厳密演算。",
       "coreSyntheticOdds": 0.75,
       "weightsAnnounced": true,
@@ -2944,14 +2944,14 @@
       },
       "maxEv": 1.38,
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(3点合成0.75倍/平均W 2.9倍)",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.68 < 0.95)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (Core低配当圧縮(3点合成0.75倍/平均W 2.9倍))",
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.68 < 0.95))",
       "avgCoreWide": 2.9
     },
     {
@@ -2965,7 +2965,7 @@
       "postTime": "17:10",
       "isNew": false,
       "isGraded": false,
-      "rank": "A",
+      "rank": "Pass",
       "skill": "app-bayesian-nar",
       "predicted": true,
       "aiPredicted": false,
@@ -3192,24 +3192,22 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯8-▲1の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "浦和10R(ダ1500m・良) 実測N_lead=2頭 / 2-Stage融合(wR=0.66, M3=50.4%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全12頭を厳密演算。",
       "coreSyntheticOdds": 0.73,
       "pivotType": "Pass",
-      "investedYen": 10000,
-      "returnYen": 4760,
-      "actualRoi": 47.6,
-      "isHit": true,
-      "hitTickets": [
-        "ワイド 4-1 (◎-▲ Core) (4,760円)"
-      ],
-      "evalDone": true,
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
+      "evalDone": false,
       "weightsAnnounced": true,
       "actualTop3": [
         {
@@ -3296,8 +3294,9 @@
         ]
       },
       "maxEv": 0.9,
-      "resultStatus": "🎯 的中 払戻4,760円 (回収率47.6% / -5,240円)",
-      "avgCoreWide": 2.97
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.73 < 0.95))",
+      "avgCoreWide": 2.97,
+      "passReason": "期待値(EV)不足Pass (◎EV 0.73 < 0.95)"
     },
     {
       "raceId": "202642112711",
@@ -3569,17 +3568,17 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎11番破綻時は◯3-▲2の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "浦和11R(ダ1400m・良) 実測N_lead=5頭 / 2-Stage融合(wR=0.66, M3=65.5%)。3シナリオ混合(S1:30% / S2:35% / S3:35%)で全14頭を厳密演算。",
       "coreSyntheticOdds": 0.59,
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(4点合成0.59倍/平均W 2.55倍)",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.8 < 0.95)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -3672,7 +3671,7 @@
         ]
       },
       "maxEv": 0.97,
-      "resultStatus": "💤 見送りPass (Core低配当圧縮(4点合成0.59倍/平均W 2.55倍))",
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.8 < 0.95))",
       "avgCoreWide": 2.55
     },
     {
@@ -3686,7 +3685,7 @@
       "postTime": "18:20",
       "isNew": false,
       "isGraded": false,
-      "rank": "A",
+      "rank": "Pass",
       "skill": "app-bayesian-nar",
       "predicted": true,
       "aiPredicted": false,
@@ -3913,22 +3912,22 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎2番破綻時は◯12-▲7の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "浦和12R(ダ2000m・良) 実測N_lead=6頭 / 2-Stage融合(wR=0.66, M3=51.6%)。3シナリオ混合(S1:30% / S2:35% / S3:35%)で全12頭を厳密演算。",
       "coreSyntheticOdds": 0.68,
       "pivotType": "Pass",
-      "investedYen": 10000,
+      "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
-      "evalDone": true,
+      "evalDone": false,
       "weightsAnnounced": true,
       "actualTop3": [
         {
@@ -4015,8 +4014,9 @@
         ]
       },
       "maxEv": 0.77,
-      "resultStatus": "❌ 不的中 回収率0.0%",
-      "avgCoreWide": 2.83
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.6 < 0.95))",
+      "avgCoreWide": 2.83,
+      "passReason": "期待値(EV)不足Pass (◎EV 0.6 < 0.95)"
     }
   ],
   "multiLeg": {
@@ -4371,7 +4371,7 @@
       "consistentR": 12
     }
   ],
-  "engineVer": "v12.1-neon",
+  "engineVer": "v12.2-neon",
   "updatedAt": "2026-11-27 23:32 JST",
   "aiPlan": "JRA:plan2_neon(Neon統一) / NAR:無料枠"
 }

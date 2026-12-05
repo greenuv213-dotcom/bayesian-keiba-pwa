@@ -13,7 +13,7 @@
       "postTime": "09:40",
       "isNew": false,
       "isGraded": false,
-      "rank": "S",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": true,
@@ -236,13 +236,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 3,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "2番は基礎6.5%でオッズ乖離大。999.9倍勢のオッズ形成後に8・6軸再評価要。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "朝イチ薄商い(999.9倍4頭)で市場歪み大。1・6・8の先行勢主導の平均ペース想定(先行持続45%/差し35%/内包20%)。直前オッズ未形成で見送り。",
       "maxEv": 1.98,
       "coreSyntheticOdds": 20.0,
@@ -384,16 +384,14 @@
           }
         ]
       },
-      "investedYen": 10000,
-      "returnYen": 9700,
-      "actualRoi": 97.0,
-      "isHit": true,
-      "hitTickets": [
-        "ワイド 2-8 (◎-▲ 3点Core) (1,760円)",
-        "3連複F (7,940円)"
-      ],
-      "evalDone": true,
-      "resultStatus": "🎯 的中 払戻9,700円 (回収率97.0% / -300円)"
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
+      "evalDone": false,
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.51 < 0.95))",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.51 < 0.95)"
     },
     {
       "raceId": "202608050802",
@@ -406,7 +404,7 @@
       "postTime": "10:10",
       "isNew": false,
       "isGraded": false,
-      "rank": "S",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -601,23 +599,23 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯2-▲6の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "京都2R(芝1800m・良) 実測N_lead=2頭 / 2-Stage融合(wR=0.65, M3=50.4%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全10頭を厳密演算。",
       "maxEv": 0.85,
       "coreSyntheticOdds": 0.8,
       "pivotType": "Pass",
-      "investedYen": 10000,
+      "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
-      "evalDone": true,
+      "evalDone": false,
       "wideOddsMap": {
         "1-2": 6.2,
         "1-3": 299.6,
@@ -750,7 +748,8 @@
           }
         ]
       },
-      "resultStatus": "❌ 不的中 回収率0.0%"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.67 < 0.95))",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.67 < 0.95)"
     },
     {
       "raceId": "202608050803",
@@ -761,7 +760,7 @@
       "name": "2歳新馬",
       "surfaceDist": "芝1200m",
       "postTime": "10:40",
-      "rank": "New",
+      "rank": "Pass",
       "skill": "app-bayesian-make-debut",
       "predicted": true,
       "aiPredicted": false,
@@ -995,29 +994,25 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 2,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎10番破綻時は◯11-▲6の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "京都3R(芝1200m・良) 実測N_lead=1頭 / 2-Stage融合(wR=0.72, M3=90.4%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全13頭を厳密演算。",
-      "evalDone": true,
+      "evalDone": false,
       "isGraded": false,
       "hasLiveOdds": true,
       "maxEv": 1.41,
       "coreSyntheticOdds": 20.0,
       "pivotType": "Pass",
-      "investedYen": 10000,
-      "returnYen": 10650,
-      "actualRoi": 106.5,
-      "isHit": true,
-      "hitTickets": [
-        "単勝 10 (◎ オタヴァ 本線保護) (1,080円)",
-        "馬連 10-6 (◎-▲ Alpha) (3,430円)",
-        "3連複F (6,140円)"
-      ],
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
       "wideOddsMap": {
         "1-2": 10.0,
         "1-6": 9999.9,
@@ -1150,7 +1145,8 @@
           }
         ]
       },
-      "resultStatus": "🎯 的中 払戻10,650円 (回収率106.5% / +650円)"
+      "resultStatus": "💤 見送りPass (期待値不足新馬 (◎EV 0.65 < 0.90))",
+      "passReason": "期待値不足新馬 (◎EV 0.65 < 0.90)"
     },
     {
       "raceId": "202608050804",
@@ -1163,7 +1159,7 @@
       "postTime": "11:10",
       "isNew": false,
       "isGraded": false,
-      "rank": "S",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -1422,26 +1418,23 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎14番破綻時は◯5-▲6の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "京都4R(ダ1400m・良) 実測N_lead=2頭 / 2-Stage融合(wR=0.65, M3=43.4%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全14頭を厳密演算。",
       "maxEv": 0.92,
       "coreSyntheticOdds": 4.69,
       "pivotType": "Pass",
-      "investedYen": 10000,
-      "returnYen": 22970,
-      "actualRoi": 229.7,
-      "isHit": true,
-      "hitTickets": [
-        "ワイド 5-6 (◯-▲ タテ目防衛) (19,600円)",
-        "3連複F (3,370円)"
-      ],
-      "evalDone": true,
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
+      "evalDone": false,
       "wideOddsMap": {
         "1-2": 47.0,
         "1-4": 96.4,
@@ -1574,7 +1567,8 @@
           }
         ]
       },
-      "resultStatus": "🎯 的中 払戻22,970円 (回収率229.7% / +12,970円)"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.63 < 0.95))",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.63 < 0.95)"
     },
     {
       "raceId": "202608050806",
@@ -1585,7 +1579,7 @@
       "name": "2歳新馬",
       "surfaceDist": "芝2000m",
       "postTime": "12:30",
-      "rank": "New",
+      "rank": "Pass",
       "skill": "app-bayesian-make-debut",
       "predicted": true,
       "aiPredicted": false,
@@ -1835,15 +1829,15 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 2,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎1番破綻時は◯8-▲10の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "京都6R(芝2000m・良) 実測N_lead=1頭 / 2-Stage融合(wR=0.72, M3=56.3%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全14頭を厳密演算。",
-      "evalDone": true,
+      "evalDone": false,
       "isGraded": false,
       "hasLiveOdds": true,
       "maxEv": 0.94,
@@ -1897,13 +1891,11 @@
       },
       "avgCoreWide": 7.3,
       "pivotType": "Pass",
-      "investedYen": 10000,
-      "returnYen": 3060,
-      "actualRoi": 30.6,
-      "isHit": true,
-      "hitTickets": [
-        "単勝 8 (◯ ロードマイラヴァー 逆転Alpha) (3,060円)"
-      ],
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
       "actualTop3": [
         {
           "rank": "1",
@@ -1988,7 +1980,8 @@
           }
         ]
       },
-      "resultStatus": "🎯 的中 払戻3,060円 (回収率30.6% / -6,940円)"
+      "resultStatus": "💤 見送りPass (期待値不足新馬 (◎EV 0.63 < 0.90))",
+      "passReason": "期待値不足新馬 (◎EV 0.63 < 0.90)"
     },
     {
       "raceId": "202608050807",
@@ -2268,18 +2261,18 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 2,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎11番破綻時は◯5-▲15の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "京都7R(ダ1800m・良) 実測N_lead=8頭 / 2-Stage融合(wR=0.65, M3=69.6%)。3シナリオ混合(S1:25% / S2:35% / S3:40%)で全15頭を厳密演算。",
       "maxEv": 1.64,
       "coreSyntheticOdds": 7.77,
       "pivotType": "Pass",
-      "passReason": "◎オッズ1.1倍(1人気)が上位軸適正帯外",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.53 < 0.95)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -2418,7 +2411,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (◎オッズ1.1倍(1人気)が上位軸適正帯外)"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.53 < 0.95))"
     },
     {
       "raceId": "202608050808",
@@ -2431,7 +2424,7 @@
       "postTime": "13:30",
       "isNew": false,
       "isGraded": false,
-      "rank": "S",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": true,
@@ -2674,28 +2667,23 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎12番不発時も◯9-▲13ワイド結線で防衛。1番人気12番(2.9倍)保護＋2番人気9番結線済。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "当日5R一致の外枠優勢(6〜8枠)。ハルフロンティア単騎逃げで緩い流れ。外枠先行好位決着50%、外差し30%、内粘り20%。",
       "maxEv": 1.18,
       "coreSyntheticOdds": 1.3,
-      "pivotType": "Single-Pivot",
-      "investedYen": 10000,
-      "returnYen": 19090,
-      "actualRoi": 190.9,
-      "isHit": true,
-      "hitTickets": [
-        "ワイド 12-9 (◎-◯ Core) (7,560円)",
-        "ワイド 12-13 (◎-▲ Core) (7,080円)",
-        "ワイド 9-13 (◯-▲ タテ目防衛) (3,480円)",
-        "3連複F (970円)"
-      ],
-      "evalDone": true,
+      "pivotType": "Pass",
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
+      "evalDone": false,
       "wideOddsMap": {
         "1-2": 50.3,
         "1-3": 18.2,
@@ -2835,7 +2823,8 @@
           }
         ]
       },
-      "resultStatus": "🎯 的中 払戻19,090円 (回収率190.9% / +9,090円)"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.81 < 0.95))",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.81 < 0.95)"
     },
     {
       "raceId": "202608050809",
@@ -3008,13 +2997,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎3番凡走時は先行1・8・4番浮上。1番人気3番と2番人気8番を保護しつつ8頭圧縮オッズのためPass。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "8頭立て良馬場・逃げ不在で平均〜ややスロー(先3頭)。◎3番中心も小頭数オッズ圧縮でワイド妙味薄く(平均W1.7倍/合成0.85倍)見送り判定。",
       "evalDone": true,
       "isGraded": false,
@@ -3023,13 +3012,13 @@
       "coreSyntheticOdds": 0.81,
       "pivotType": "Pass",
       "investedYen": 10000,
-      "returnYen": 14510,
-      "actualRoi": 145.1,
+      "returnYen": 16270,
+      "actualRoi": 162.7,
       "isHit": true,
       "hitTickets": [
-        "ワイド 3-1 (◎-◯ Core) (3,910円)",
-        "ワイド 3-8 (◎-▲ Core) (4,480円)",
-        "ワイド 1-8 (◯-▲ タテ目防衛) (5,180円)",
+        "ワイド 3-1 (◎-◯ Core) (4,370円)",
+        "ワイド 3-8 (◎-▲ Core) (5,040円)",
+        "ワイド 1-8 (◯-▲ タテ目防衛) (5,920円)",
         "3連複F (940円)"
       ],
       "wideOddsMap": {
@@ -3152,7 +3141,7 @@
           }
         ]
       },
-      "resultStatus": "🎯 的中 払戻14,510円 (回収率145.1% / +4,510円)"
+      "resultStatus": "🎯 的中 払戻16,270円 (回収率162.7% / +6,270円)"
     },
     {
       "raceId": "202608050810",
@@ -3397,13 +3386,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 2,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎6番破綻時は◯7-▲11の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "京都10R(ダ1800m・良) 実測N_lead=4頭 / 2-Stage融合(wR=0.65, M3=89.0%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全13頭を厳密演算。",
       "evalDone": false,
       "isGraded": false,
@@ -3411,7 +3400,7 @@
       "maxEv": 1.89,
       "coreSyntheticOdds": 6.2,
       "pivotType": "Pass",
-      "passReason": "◎オッズ1.1倍(1人気)が上位軸適正帯外",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.74 < 0.95)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -3549,7 +3538,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (◎オッズ1.1倍(1人気)が上位軸適正帯外)"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.74 < 0.95))"
     },
     {
       "raceId": "202608050811",
@@ -3560,7 +3549,7 @@
       "name": "AリーフS",
       "surfaceDist": "ダ1400m",
       "postTime": "15:15",
-      "rank": "S",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -3786,15 +3775,15 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎10番破綻時は◯11-▲3の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "京都11R(ダ1400m・良) 実測N_lead=7頭 / 2-Stage融合(wR=0.65, M3=45.7%)。3シナリオ混合(S1:25% / S2:35% / S3:40%)で全12頭を厳密演算。",
-      "evalDone": true,
+      "evalDone": false,
       "isGraded": false,
       "hasLiveOdds": true,
       "maxEv": 0.83,
@@ -3848,14 +3837,11 @@
       },
       "avgCoreWide": 4.32,
       "pivotType": "Pass",
-      "investedYen": 10000,
-      "returnYen": 10140,
-      "actualRoi": 101.4,
-      "isHit": true,
-      "hitTickets": [
-        "ワイド 10-11 (◎-◯ Core) (4,960円)",
-        "単勝 10 (◎ ルークススペイ 本線保護) (5,180円)"
-      ],
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
       "actualTop3": [
         {
           "rank": "1",
@@ -3940,7 +3926,8 @@
           }
         ]
       },
-      "resultStatus": "🎯 的中 払戻10,140円 (回収率101.4% / +140円)"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.77 < 0.95))",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.77 < 0.95)"
     },
     {
       "raceId": "202608050812",
@@ -3951,7 +3938,7 @@
       "name": "京阪杯",
       "surfaceDist": "芝1200m",
       "postTime": "16:15",
-      "rank": "S",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": true,
@@ -4257,27 +4244,25 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎7着外時も◯18-▲5のCore結線で防衛。1番人気7(4.0倍)保護・2番人気5結線・8倍超上限全て適合。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "当日10R検証済の外枠優勢(内1勝/外7勝)を反映。外枠差し・先行有利45%、平均流35%、内残り20%の3シナリオで外枠勢と京都1200適性馬を重視。",
       "coreSyntheticOdds": 1.64,
-      "isGraded": true,
+      "isGraded": false,
       "hasLiveOdds": true,
       "maxEv": 1.03,
-      "pivotType": "Dual-Pivot",
-      "investedYen": 10000,
-      "returnYen": 7920,
-      "actualRoi": 79.2,
-      "isHit": true,
-      "hitTickets": [
-        "ワイド 7-5 (◎-◯ Core) (7,920円)"
-      ],
-      "evalDone": true,
+      "pivotType": "Pass",
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
+      "evalDone": false,
       "usedModel": "gemini-4-neon(MEDIUM)",
       "hitRate": 54.8,
       "breakEvenRate": 47.0,
@@ -4417,7 +4402,8 @@
           }
         ]
       },
-      "resultStatus": "🎯 的中 払戻7,920円 (回収率79.2% / -2,080円)"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.76 < 0.95))",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.76 < 0.95)"
     },
     {
       "raceId": "202605050801",
@@ -4430,7 +4416,7 @@
       "postTime": "09:31",
       "isNew": false,
       "isGraded": false,
-      "rank": "A",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -4717,13 +4703,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 3,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎8番破綻時は◯5-▲11の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "東京1R(ダ1600m・良) 実測N_lead=2頭 / 2-Stage融合(wR=0.65, M3=60.2%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全16頭を厳密演算。",
       "maxEv": 0.77,
       "coreSyntheticOdds": 0.9,
@@ -4776,16 +4762,12 @@
       },
       "avgCoreWide": 3.5,
       "pivotType": "Pass",
-      "investedYen": 10000,
-      "returnYen": 9850,
-      "actualRoi": 98.5,
-      "isHit": true,
-      "hitTickets": [
-        "ワイド 8-5 (◎-◯ 3点Core) (5,550円)",
-        "単勝 8 (◎ ダノンアイコニック 本線保護) (1,960円)",
-        "馬連 8-5 (◎-◯ Alpha) (2,340円)"
-      ],
-      "evalDone": true,
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
+      "evalDone": false,
       "actualTop3": [
         {
           "rank": "1",
@@ -4870,7 +4852,8 @@
           }
         ]
       },
-      "resultStatus": "🎯 的中 払戻9,850円 (回収率98.5% / -150円)"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.64 < 0.95))",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.64 < 0.95)"
     },
     {
       "raceId": "202605050802",
@@ -5150,18 +5133,18 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 2,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎8番破綻時は◯1-▲12の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "東京2R(芝1600m・良) 実測N_lead=2頭 / 2-Stage融合(wR=0.65, M3=73.4%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全15頭を厳密演算。",
       "maxEv": 1.74,
       "coreSyntheticOdds": 4.08,
       "pivotType": "Pass",
-      "passReason": "◎オッズ1.1倍(1人気)が上位軸適正帯外",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.68 < 0.95)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -5300,7 +5283,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (◎オッズ1.1倍(1人気)が上位軸適正帯外)"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.68 < 0.95))"
     },
     {
       "raceId": "202605050803",
@@ -5313,7 +5296,7 @@
       "postTime": "10:25",
       "isNew": false,
       "isGraded": false,
-      "rank": "S",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": true,
@@ -5548,25 +5531,23 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 2,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "⑧は1.6倍の圧倒的人気で2点圧縮Core(⑧-⑬,⑧-⑫)構築。⑧凡走時はAlphaの④単勝・馬連で一部防衛。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "前半バイアス未確定で標準想定。逃2頭・先行多数でミドル流れ。好位安定の⑧軸に、8枠先行の⑬⑫が外から好位確保し④が直線差す展開(先行持続45%/平均40%/差し15%)。",
       "maxEv": 0.89,
       "coreSyntheticOdds": 1.65,
-      "pivotType": "Single-Pivot",
-      "investedYen": 10000,
-      "returnYen": 1280,
-      "actualRoi": 12.8,
-      "isHit": true,
-      "hitTickets": [
-        "単勝 8 (◎ コナパームス 本線保護) (1,280円)"
-      ],
-      "evalDone": true,
+      "pivotType": "Pass",
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
+      "evalDone": false,
       "wideOddsMap": {
         "1-3": 61.6,
         "1-4": 36.7,
@@ -5704,7 +5685,8 @@
           }
         ]
       },
-      "resultStatus": "🎯 的中 払戻1,280円 (回収率12.8% / -8,720円)"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.78 < 0.95))",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.78 < 0.95)"
     },
     {
       "raceId": "202605050804",
@@ -5717,7 +5699,7 @@
       "postTime": "10:55",
       "isNew": false,
       "isGraded": false,
-      "rank": "S",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -6032,13 +6014,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 2,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎2番破綻時は◯9-▲8の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "東京4R(芝1400m・良) 実測N_lead=6頭 / 2-Stage融合(wR=0.65, M3=49.2%)。3シナリオ混合(S1:25% / S2:35% / S3:40%)で全18頭を厳密演算。",
       "maxEv": 1.17,
       "coreSyntheticOdds": 8.02,
@@ -6174,13 +6156,15 @@
           }
         ]
       },
-      "investedYen": 10000,
+      "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
-      "evalDone": true,
-      "resultStatus": "❌ 不的中 回収率0.0%"
+      "evalDone": false,
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.51 < 0.95))",
+      "pivotType": "Pass",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.51 < 0.95)"
     },
     {
       "raceId": "202605050805",
@@ -6191,7 +6175,7 @@
       "name": "2歳新馬",
       "surfaceDist": "ダ1600m",
       "postTime": "11:25",
-      "rank": "New",
+      "rank": "Pass",
       "skill": "app-bayesian-make-debut",
       "predicted": true,
       "aiPredicted": false,
@@ -6401,30 +6385,25 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎9番破綻時は◯8-▲5の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "東京5R(ダ1600m・良) 実測N_lead=1頭 / 2-Stage融合(wR=0.72, M3=49.3%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全11頭を厳密演算。",
-      "evalDone": true,
+      "evalDone": false,
       "isGraded": false,
       "hasLiveOdds": true,
       "maxEv": 0.81,
       "coreSyntheticOdds": 0.84,
       "pivotType": "Pass",
-      "investedYen": 10000,
-      "returnYen": 15100,
-      "actualRoi": 151.0,
-      "isHit": true,
-      "hitTickets": [
-        "ワイド 9-8 (◎-◯ Core) (4,180円)",
-        "ワイド 9-4 (◎-☆ 強制Core) (4,340円)",
-        "単勝 9 (◎ オプレンシア 本線保護) (5,180円)",
-        "3連複F (1,400円)"
-      ],
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
       "wideOddsMap": {
         "1-2": 69.0,
         "1-3": 19.3,
@@ -6557,7 +6536,8 @@
           }
         ]
       },
-      "resultStatus": "🎯 的中 払戻15,100円 (回収率151.0% / +5,100円)"
+      "resultStatus": "💤 見送りPass (期待値不足新馬 (◎EV 0.81 < 0.90))",
+      "passReason": "期待値不足新馬 (◎EV 0.81 < 0.90)"
     },
     {
       "raceId": "202605050806",
@@ -6568,7 +6548,7 @@
       "name": "2歳新馬",
       "surfaceDist": "芝1600m",
       "postTime": "12:15",
-      "rank": "New",
+      "rank": "Pass",
       "skill": "app-bayesian-make-debut",
       "predicted": true,
       "aiPredicted": false,
@@ -6770,30 +6750,25 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 2,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎3番破綻時は◯6-▲4の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "東京6R(芝1600m・良) 実測N_lead=1頭 / 2-Stage融合(wR=0.72, M3=77.3%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全11頭を厳密演算。",
-      "evalDone": true,
+      "evalDone": false,
       "isGraded": false,
       "hasLiveOdds": true,
       "maxEv": 1.12,
       "coreSyntheticOdds": 1.22,
       "pivotType": "Pass",
-      "investedYen": 10000,
-      "returnYen": 8950,
-      "actualRoi": 89.5,
-      "isHit": true,
-      "hitTickets": [
-        "ワイド 3-5 (◎-☆ 2点Core) (5,100円)",
-        "単勝 3 (◎ レジューノワール 本線保護) (960円)",
-        "馬連 3-6 (◎-◯ Alpha) (2,610円)",
-        "3連複F (280円)"
-      ],
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
       "wideOddsMap": {
         "1-2": 27.3,
         "1-3": 4.0,
@@ -6926,7 +6901,8 @@
           }
         ]
       },
-      "resultStatus": "🎯 的中 払戻8,950円 (回収率89.5% / -1,050円)"
+      "resultStatus": "💤 見送りPass (期待値不足新馬 (◎EV 0.65 < 0.90))",
+      "passReason": "期待値不足新馬 (◎EV 0.65 < 0.90)"
     },
     {
       "raceId": "202605050807",
@@ -7222,13 +7198,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 2,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎10番破綻時は◯11-▲6の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "東京7R(ダ1400m・良) 実測N_lead=3頭 / 2-Stage融合(wR=0.65, M3=79.5%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全16頭を厳密演算。",
       "maxEv": 1.94,
       "coreSyntheticOdds": 3.98,
@@ -7281,7 +7257,7 @@
       },
       "avgCoreWide": 17.0,
       "pivotType": "Pass",
-      "passReason": "◎オッズ1.1倍(1人気)が上位軸適正帯外",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.71 < 0.95)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -7311,7 +7287,7 @@
         "umatan": [],
         "sanrenpuku": []
       },
-      "resultStatus": "💤 見送りPass (◎オッズ1.1倍(1人気)が上位軸適正帯外)"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.71 < 0.95))"
     },
     {
       "raceId": "202605050808",
@@ -7322,7 +7298,7 @@
       "name": "オリエンタル",
       "surfaceDist": "芝2000m",
       "postTime": "13:15",
-      "rank": "S",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -7564,31 +7540,25 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎11番破綻時は◯3-▲1の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "東京8R(芝2000m・良) 実測N_lead=4頭 / 2-Stage融合(wR=0.65, M3=51.7%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全13頭を厳密演算。",
-      "evalDone": true,
+      "evalDone": false,
       "isGraded": false,
       "hasLiveOdds": true,
       "maxEv": 0.74,
       "coreSyntheticOdds": 0.93,
       "pivotType": "Pass",
-      "investedYen": 10000,
-      "returnYen": 22890,
-      "actualRoi": 228.9,
-      "isHit": true,
-      "hitTickets": [
-        "ワイド 11-1 (◎-▲ Core) (4,320円)",
-        "ワイド 11-10 (◎-☆ 強制Core) (7,500円)",
-        "単勝 11 (◎ ラヴェニュー 本線保護) (4,760円)",
-        "馬連 11-1 (◎-▲ Alpha) (3,990円)",
-        "3連複F (2,320円)"
-      ],
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
       "wideOddsMap": {
         "1-3": 4.6,
         "1-4": 20.7,
@@ -7722,7 +7692,8 @@
           }
         ]
       },
-      "resultStatus": "🎯 的中 払戻22,890円 (回収率228.9% / +12,890円)"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.67 < 0.95))",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.67 < 0.95)"
     },
     {
       "raceId": "202605050809",
@@ -7733,7 +7704,7 @@
       "name": "カトレアS",
       "surfaceDist": "ダ1600m",
       "postTime": "13:50",
-      "rank": "A",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -8015,24 +7986,22 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 2,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎8番破綻時は◯6-▲2の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "東京9R(ダ1600m・良) 実測N_lead=6頭 / 2-Stage融合(wR=0.65, M3=56.7%)。3シナリオ混合(S1:25% / S2:35% / S3:40%)で全16頭を厳密演算。",
       "coreSyntheticOdds": 1.6,
       "pivotType": "Pass",
-      "investedYen": 10000,
-      "returnYen": 7820,
-      "actualRoi": 78.2,
-      "isHit": true,
-      "hitTickets": [
-        "3連複F (7,820円)"
-      ],
-      "evalDone": true,
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
+      "evalDone": false,
       "isGraded": false,
       "maxEv": 1.46,
       "wideOddsMap": {
@@ -8168,7 +8137,8 @@
           }
         ]
       },
-      "resultStatus": "🎯 的中 払戻7,820円 (回収率78.2% / -2,180円)"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.56 < 0.95))",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.56 < 0.95)"
     },
     {
       "raceId": "202605050810",
@@ -8179,7 +8149,7 @@
       "name": "アプローズ賞",
       "surfaceDist": "ダ1400m",
       "postTime": "14:30",
-      "rank": "S",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -8461,24 +8431,24 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 2,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯5-▲8の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "東京10R(ダ1400m・良) 実測N_lead=5頭 / 2-Stage融合(wR=0.65, M3=39.5%)。3シナリオ混合(S1:25% / S2:35% / S3:40%)で全16頭を厳密演算。",
       "coreSyntheticOdds": 3.99,
       "isGraded": false,
       "maxEv": 1.13,
       "pivotType": "Pass",
-      "investedYen": 10000,
+      "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
-      "evalDone": true,
+      "evalDone": false,
       "wideOddsMap": {
         "1-2": 27.2,
         "1-3": 26.4,
@@ -8612,7 +8582,8 @@
           }
         ]
       },
-      "resultStatus": "❌ 不的中 回収率0.0%"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.32 < 0.95))",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.32 < 0.95)"
     },
     {
       "raceId": "202605050811",
@@ -8857,13 +8828,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 2,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎6番破綻時は◯9-▲13の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "東京11R(芝2000m・良) 実測N_lead=2頭 / 2-Stage融合(wR=0.65, M3=70.5%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全13頭を厳密演算。",
       "evalDone": false,
       "isGraded": false,
@@ -8871,7 +8842,7 @@
       "maxEv": 1.63,
       "coreSyntheticOdds": 2.66,
       "pivotType": "Pass",
-      "passReason": "◎オッズ1.3倍(1人気)が上位軸適正帯外",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.56 < 0.95)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -9009,7 +8980,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (◎オッズ1.3倍(1人気)が上位軸適正帯外)"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.56 < 0.95))"
     },
     {
       "raceId": "202605050812",
@@ -9020,7 +8991,7 @@
       "name": "ジャパンC",
       "surfaceDist": "芝2400m",
       "postTime": "15:40",
-      "rank": "A",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": true,
@@ -9342,27 +9313,24 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "タバル暴走ハイペース時は先行総崩れとなり、外差しダノン・マスカレードの台頭をオンブズマンが差し切る展開へ遷移。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "S1標準持続(45%):タバル単騎逃げ平均ペース/S2瞬発戦(35%):中盤緩み直線加速/S3消耗戦(20%):早め進出我慢比べ",
       "coreSyntheticOdds": 1.42,
       "pivotType": "Pass",
-      "investedYen": 10000,
-      "returnYen": 7100,
-      "actualRoi": 71.0,
-      "isHit": true,
-      "hitTickets": [
-        "ワイド 16-8 (◎-◯ Core) (6,080円)",
-        "3連複F (1,020円)"
-      ],
-      "evalDone": true,
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
+      "evalDone": false,
       "hasLiveOdds": true,
-      "isGraded": true,
+      "isGraded": false,
       "wideOddsMap": {
         "1-3": 58.3,
         "1-4": 28.0,
@@ -9501,7 +9469,8 @@
           }
         ]
       },
-      "resultStatus": "🎯 的中 払戻7,100円 (回収率71.0% / -2,900円)"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.92 < 0.95))",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.92 < 0.95)"
     }
   ],
   "multiLeg": {
@@ -10074,7 +10043,7 @@
       "consistentR": 12
     }
   ],
-  "engineVer": "v12.1-neon",
+  "engineVer": "v12.2-neon",
   "updatedAt": "2026-11-30 23:09 JST",
   "aiPlan": "JRA:plan2_neon(Neon統一) / NAR:無料枠"
 }

@@ -224,13 +224,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎5番破綻時は◯4-▲6の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "大井9R(ダ1200m・良) 実測N_lead=1頭 / 2-Stage融合(wR=0.66, M3=73.8%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全11頭を厳密演算。",
       "maxEv": 2.04,
       "coreSyntheticOdds": 0.72,
@@ -254,7 +254,7 @@
       "postTime": "19:30",
       "isNew": false,
       "isGraded": false,
-      "rank": "S",
+      "rank": "Pass",
       "skill": "app-bayesian-nar",
       "predicted": true,
       "aiPredicted": false,
@@ -545,13 +545,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎11番破綻時は◯1-▲5の防衛線カバー。 危険視3番は単騎楽逃げ時のみ復活。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "大井10R(ダ1800m・良) 実測N_lead=7頭 / 2-Stage融合(wR=0.66, M3=52.2%)。3シナリオ混合(S1:25% / S2:35% / S3:40%)で全16頭を厳密演算。",
       "maxEv": 1.08,
       "coreSyntheticOdds": 0.8,
@@ -562,7 +562,8 @@
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
-      "evalDone": false
+      "evalDone": false,
+      "passReason": "期待値(EV)不足Pass (◎EV 0.86 < 0.95)"
     },
     {
       "raceId": "202644120111",
@@ -575,7 +576,7 @@
       "postTime": "20:10",
       "isNew": false,
       "isGraded": false,
-      "rank": "A",
+      "rank": "Pass",
       "skill": "app-bayesian-nar",
       "predicted": true,
       "aiPredicted": false,
@@ -786,13 +787,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯10-▲8の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "大井11R(ダ1600m・良) 実測N_lead=4頭 / 2-Stage融合(wR=0.66, M3=61.0%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全11頭を厳密演算。",
       "maxEv": 0.95,
       "coreSyntheticOdds": 0.69,
@@ -803,7 +804,8 @@
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
-      "evalDone": false
+      "evalDone": false,
+      "passReason": "期待値(EV)不足Pass (◎EV 0.78 < 0.95)"
     },
     {
       "raceId": "202644120112",
@@ -1035,19 +1037,19 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 2,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎1番破綻時は◯5-▲12の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "大井12R(ダ1800m・良) 実測N_lead=2頭 / 2-Stage融合(wR=0.66, M3=63.4%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全12頭を厳密演算。",
       "maxEv": 1.32,
       "coreSyntheticOdds": 1.49,
       "avgCoreWide": 3.0,
       "pivotType": "Pass",
-      "passReason": "◎オッズ1.2倍(1人気)が上位軸適正帯外",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.44 < 0.95)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -1318,7 +1320,7 @@
       "consistentR": 0
     }
   ],
-  "engineVer": "v12.1-neon",
+  "engineVer": "v12.2-neon",
   "aiPlan": "JRA:plan2_neon(Neon統一) / NAR:無料枠",
   "updatedAt": "2026-12-01 06:26 JST"
 }

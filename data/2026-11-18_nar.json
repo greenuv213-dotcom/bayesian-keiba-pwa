@@ -231,12 +231,12 @@
       "evalDone": false,
       "maxEv": 0.96,
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 2,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "avgCoreWide": 2.7
     },
     {
@@ -436,12 +436,12 @@
       "evalDone": false,
       "maxEv": 0.99,
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "avgCoreWide": 2.75
     },
     {
@@ -689,12 +689,12 @@
       "evalDone": false,
       "maxEv": 0.97,
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "avgCoreWide": 3.27
     },
     {
@@ -994,12 +994,12 @@
       "evalDone": false,
       "maxEv": 0.99,
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "avgCoreWide": 3.2
     },
     {
@@ -1221,12 +1221,12 @@
       "evalDone": false,
       "maxEv": 1.16,
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "avgCoreWide": 3.0
     },
     {
@@ -1526,12 +1526,12 @@
       "evalDone": false,
       "maxEv": 1.03,
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 3,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "avgCoreWide": 2.83
     },
     {
@@ -1753,12 +1753,12 @@
       "evalDone": false,
       "maxEv": 0.94,
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "avgCoreWide": 2.88
     },
     {
@@ -1975,12 +1975,12 @@
       ],
       "maxEv": 1.11,
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 3,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "actualRoi": 0.0,
@@ -2271,12 +2271,12 @@
       "evalDone": false,
       "maxEv": 1.01,
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "avgCoreWide": 3.05
     },
     {
@@ -2288,7 +2288,7 @@
       "name": "ノベンバー賞(A2)",
       "surfaceDist": "ダ1600m",
       "postTime": "20:10",
-      "rank": "A",
+      "rank": "Pass",
       "skill": "app-bayesian-nar",
       "predicted": true,
       "horses": [
@@ -2473,7 +2473,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (少頭数(7頭)・低配当圧縮(平均W 2.83倍))",
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.64 < 0.95))",
       "trackCond": "良",
       "scenarioWeights": {
         "s1": 35,
@@ -2502,13 +2502,14 @@
       "evalDone": false,
       "maxEv": 1.27,
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 3,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12_balanced_roi",
-      "avgCoreWide": 2.83
+      "strategyProfile": "v12.2_roi_maximized",
+      "avgCoreWide": 2.83,
+      "passReason": "期待値(EV)不足Pass (◎EV 0.64 < 0.95)"
     },
     {
       "raceId": "202644111811",
@@ -2710,7 +2711,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (Core低配当圧縮(3点合成0.79倍/平均W 2.47倍))",
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.63 < 0.95))",
       "nLead": 5,
       "trackCond": "良",
       "scenarioWeights": {
@@ -2736,18 +2737,18 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(3点合成0.79倍/平均W 2.47倍)",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.63 < 0.95)",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
       "maxEv": 0.85,
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 3,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "avgCoreWide": 2.47
     },
     {
@@ -2759,7 +2760,7 @@
       "name": "猫又坂賞(B3)",
       "surfaceDist": "ダ1600m",
       "postTime": "20:10",
-      "rank": "S",
+      "rank": "Pass",
       "skill": "app-bayesian-nar",
       "predicted": true,
       "horses": [
@@ -2963,7 +2964,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (◎オッズ1.7倍が適正収益帯(1.9-11.5)外)",
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.57 < 0.95))",
       "nLead": 6,
       "trackCond": "良",
       "scenarioWeights": {
@@ -2986,17 +2987,18 @@
       ],
       "maxEv": 1.06,
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 2,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "pivotType": "Pass",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
-      "avgCoreWide": 3.15
+      "avgCoreWide": 3.15,
+      "passReason": "期待値(EV)不足Pass (◎EV 0.57 < 0.95)"
     },
     {
       "raceId": "202647111810",
@@ -3199,12 +3201,12 @@
       ],
       "maxEv": 0.88,
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 3,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "actualRoi": 0.0,
@@ -3409,12 +3411,12 @@
       ],
       "maxEv": 1.32,
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 2,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "actualRoi": 0.0,
@@ -3658,12 +3660,12 @@
       "evalDone": false,
       "maxEv": 0.82,
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "avgCoreWide": 3.15
     },
     {
@@ -3911,12 +3913,12 @@
       "evalDone": false,
       "maxEv": 0.99,
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "avgCoreWide": 3.22
     },
     {
@@ -4142,12 +4144,12 @@
       ],
       "maxEv": 1.04,
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 2,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "actualRoi": 0.0,
@@ -4383,12 +4385,12 @@
       "evalDone": false,
       "maxEv": 1.12,
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 2,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "avgCoreWide": 2.7
     }
   ],
@@ -4410,5 +4412,5 @@
       "trend": "笠松当日実測(3R集計): 1着内枠0回/外枠2回 → 【外枠(6〜8枠)スムーズ先行・外差し優勢】"
     }
   ],
-  "engineVer": "v12.1-neon"
+  "engineVer": "v12.2-neon"
 }

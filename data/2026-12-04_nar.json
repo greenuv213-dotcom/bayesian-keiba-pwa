@@ -224,19 +224,19 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯8-▲1の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "大井9R(ダ1400m・良) 実測N_lead=5頭 / 2-Stage融合(wR=0.66, M3=61.2%)。3シナリオ混合(S1:25% / S2:35% / S3:40%)で全11頭を厳密演算。",
       "maxEv": 0.85,
       "coreSyntheticOdds": 0.65,
       "avgCoreWide": 2.9,
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(4点合成0.65倍/平均W 2.9倍)",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.63 < 0.95)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -327,7 +327,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (Core低配当圧縮(4点合成0.65倍/平均W 2.9倍))"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.63 < 0.95))"
     },
     {
       "raceId": "202644120410",
@@ -631,19 +631,19 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎11番破綻時は◯10-▲9の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "大井10R(ダ1200m・良) 実測N_lead=5頭 / 2-Stage融合(wR=0.66, M3=57.6%)。3シナリオ混合(S1:25% / S2:35% / S3:40%)で全16頭を厳密演算。",
       "maxEv": 0.91,
       "coreSyntheticOdds": 0.65,
       "avgCoreWide": 2.8,
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(4点合成0.65倍/平均W 2.8倍)",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.58 < 0.95)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -734,7 +734,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (Core低配当圧縮(4点合成0.65倍/平均W 2.8倍))"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.58 < 0.95))"
     },
     {
       "raceId": "202644120411",
@@ -747,7 +747,7 @@
       "postTime": "20:10",
       "isNew": false,
       "isGraded": false,
-      "rank": "A",
+      "rank": "Pass",
       "skill": "app-bayesian-nar",
       "predicted": true,
       "aiPredicted": false,
@@ -1006,26 +1006,24 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎12番破綻時は◯1-▲14の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "大井11R(ダ1200m・良) 実測N_lead=3頭 / 2-Stage融合(wR=0.66, M3=45.3%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全14頭を厳密演算。",
       "maxEv": 0.93,
       "coreSyntheticOdds": 0.8,
       "avgCoreWide": 3.45,
       "pivotType": "Pass",
-      "investedYen": 10000,
-      "returnYen": 6800,
-      "actualRoi": 68.0,
-      "isHit": true,
-      "hitTickets": [
-        "ワイド 1-14 (◯-▲ タテ目防衛) (6,800円)"
-      ],
-      "evalDone": true,
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
+      "evalDone": false,
       "actualTop3": [
         {
           "rank": "1",
@@ -1110,7 +1108,8 @@
           }
         ]
       },
-      "resultStatus": "🎯 的中 払戻6,800円 (回収率68.0% / -3,200円)"
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.76 < 0.95))",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.76 < 0.95)"
     },
     {
       "raceId": "202644120412",
@@ -1123,7 +1122,7 @@
       "postTime": "20:50",
       "isNew": false,
       "isGraded": false,
-      "rank": "S",
+      "rank": "Pass",
       "skill": "app-bayesian-nar",
       "predicted": true,
       "aiPredicted": false,
@@ -1390,13 +1389,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 2,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎13番破綻時は◯15-▲11の防衛線カバー。",
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "scenario": "大井12R(ダ1400m・良) 実測N_lead=7頭 / 2-Stage融合(wR=0.66, M3=63.4%)。3シナリオ混合(S1:25% / S2:35% / S3:40%)で全15頭を厳密演算。",
       "maxEv": 0.99,
       "coreSyntheticOdds": 1.62,
@@ -1485,16 +1484,15 @@
           }
         ]
       },
-      "investedYen": 10000,
-      "returnYen": 19430,
-      "actualRoi": 194.3,
-      "isHit": true,
-      "hitTickets": [
-        "ワイド 13-3 (◎-☆ 2点Core) (18,240円)",
-        "3連複F (1,190円)"
-      ],
-      "evalDone": true,
-      "resultStatus": "🎯 的中 払戻19,430円 (回収率194.3% / +9,430円)"
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
+      "evalDone": false,
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.55 < 0.95))",
+      "pivotType": "Pass",
+      "passReason": "期待値(EV)不足Pass (◎EV 0.55 < 0.95)"
     }
   ],
   "multiLeg": {
@@ -1849,7 +1847,7 @@
       "consistentR": 4
     }
   ],
-  "engineVer": "v12.1-neon",
+  "engineVer": "v12.2-neon",
   "aiPlan": "JRA:plan2_neon(Neon統一) / NAR:無料枠",
   "updatedAt": "2026-12-05 01:59 JST"
 }

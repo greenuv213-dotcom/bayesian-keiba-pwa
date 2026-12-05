@@ -10,7 +10,7 @@
       "name": "2歳新馬",
       "surfaceDist": "芝1600m",
       "postTime": "12:20",
-      "rank": "New",
+      "rank": "Pass",
       "skill": "app-bayesian-make-debut",
       "predicted": true,
       "horses": [
@@ -257,10 +257,10 @@
           "odds": "15.0"
         }
       ],
-      "investedYen": 10000,
-      "returnYen": 19300,
-      "isHit": true,
-      "resultStatus": "🎯 的中 払戻19,300円 (回収率193.0% / +9,300円)",
+      "investedYen": 0,
+      "returnYen": 0,
+      "isHit": false,
+      "resultStatus": "💤 見送りPass (期待値不足新馬 (◎EV 0.65 < 0.90))",
       "payouts": {
         "win": [
           {
@@ -322,12 +322,9 @@
           }
         ]
       },
-      "actualRoi": 193.0,
-      "hitTickets": [
-        "ワイド 10-16 (◎-☆ 2点Core) (17,940円)",
-        "単勝 10 (◎ アウダチェ 本線保護) (1,360円)"
-      ],
-      "evalDone": true,
+      "actualRoi": 0.0,
+      "hitTickets": [],
+      "evalDone": false,
       "isGraded": false,
       "m3": 67.3,
       "coreSyntheticOdds": 1.61,
@@ -343,13 +340,14 @@
       ],
       "maxEv": 0.98,
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 2,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12_balanced_roi",
-      "avgCoreWide": 3.3
+      "strategyProfile": "v12.2_roi_maximized",
+      "avgCoreWide": 3.3,
+      "passReason": "期待値不足新馬 (◎EV 0.65 < 0.90)"
     },
     {
       "raceId": "202608050506",
@@ -579,12 +577,12 @@
       "passReason": "少頭数(7頭)・低配当圧縮(平均W 2.4倍)",
       "maxEv": 0.82,
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "avgCoreWide": 2.4
     },
     {
@@ -866,12 +864,12 @@
       "pivotType": "Pass",
       "maxEv": 2.93,
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "avgCoreWide": 5.33,
       "passReason": "◎オッズ10.4倍(4人気)が上位軸適正帯外"
     },
@@ -883,7 +881,7 @@
       "name": "比叡S",
       "surfaceDist": "芝2400m",
       "postTime": "15:01",
-      "rank": "S",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -1185,10 +1183,10 @@
           "odds": "29.6"
         }
       ],
-      "investedYen": 10000,
-      "returnYen": 18320,
-      "isHit": true,
-      "resultStatus": "🎯 的中 払戻18,320円 (回収率183.2% / +8,320円)",
+      "investedYen": 0,
+      "returnYen": 0,
+      "isHit": false,
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.41 < 0.95))",
       "payouts": {
         "win": [
           {
@@ -1250,12 +1248,9 @@
           }
         ]
       },
-      "actualRoi": 183.2,
-      "hitTickets": [
-        "ワイド 7-5 (◎-☆ 強制Core) (14,960円)",
-        "単勝 7 (◎ ロードフィレール 本線保護) (3,360円)"
-      ],
-      "evalDone": true,
+      "actualRoi": 0.0,
+      "hitTickets": [],
+      "evalDone": false,
       "isGraded": false,
       "m3": 47.9,
       "coreSyntheticOdds": 1.58,
@@ -1279,13 +1274,14 @@
       ],
       "maxEv": 0.41,
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12_balanced_roi",
-      "avgCoreWide": 33.45
+      "strategyProfile": "v12.2_roi_maximized",
+      "avgCoreWide": 33.45,
+      "passReason": "期待値(EV)不足Pass (◎EV 0.41 < 0.95)"
     },
     {
       "raceId": "202608050511",
@@ -1723,12 +1719,12 @@
       ],
       "maxEv": 3.45,
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "passReason": "◎オッズ13.3倍(4人気)が上位軸適正帯外",
       "avgCoreWide": 7.9
     },
@@ -2101,12 +2097,12 @@
       ],
       "maxEv": 4.11,
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "pivotType": "Pass",
       "passReason": "◎オッズ14.4倍(1人気)が上位軸適正帯外",
       "avgCoreWide": 20.27
@@ -2480,12 +2476,12 @@
       ],
       "maxEv": 0.91,
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "pivotType": "Pass",
       "passReason": "◎オッズ121.5倍(17人気)が上位軸適正帯外",
       "avgCoreWide": 13.4
@@ -2829,7 +2825,7 @@
       "investedYen": 10000,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "❌ 不的中 回収率0.0%",
+      "resultStatus": "❌ 不不的中 回収率0.0%",
       "payouts": {
         "win": [
           {
@@ -2917,12 +2913,12 @@
       ],
       "maxEv": 2.31,
       "portfolioRules": {
-        "coreRatio": 0.62,
-        "alphaRatio": 0.38,
+        "coreRatio": 0.7,
+        "alphaRatio": 0.3,
         "coreLineCap": 4,
-        "singleLongshotCapPct": 0.3
+        "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12_balanced_roi",
+      "strategyProfile": "v12.2_roi_maximized",
       "avgCoreWide": 13.95
     }
   ],
@@ -2940,5 +2936,5 @@
       "trend": "福島当日実測(3R集計): 1着内枠1回/外枠2回 → 【内外フラット】"
     }
   ],
-  "engineVer": "v12.1-neon"
+  "engineVer": "v12.2-neon"
 }
