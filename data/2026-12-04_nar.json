@@ -1842,12 +1842,12 @@
   "trackBiases": [
     {
       "venue": "大井",
-      "surf": "v12.2 (NAR:free)",
+      "surf": "v12.3 (NAR:free)",
       "trend": "大井[ダ](4R一致検証済): 1着内1/外1 → 【内外フラット】",
       "consistentR": 4
     }
   ],
   "engineVer": "v12.3-neon",
-  "aiPlan": "JRA:plan2_neon(v12.2 ROI最大化) ／ NAR:無料枠稼働",
-  "updatedAt": "2026-12-06 01:17 JST"
+  "aiPlan": "JRA:plan2_neon(v12.3 ROI最大化) ／ NAR:無料枠稼働",
+  "updatedAt": "2026-12-06 02:13 JST"
 }

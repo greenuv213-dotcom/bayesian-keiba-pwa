@@ -14505,26 +14505,26 @@
   "trackBiases": [
     {
       "venue": "中京",
-      "surf": "v12.2 (JRA:plan2_neon)",
+      "surf": "v12.3 (JRA:plan2_neon)",
       "trend": "中京[芝](6R一致検証済): 1着内1/外4 → 【外枠(6〜8枠)優勢】 ／ 中京[ダ](6R一致検証済): 1着内3/外0 → 【内枠(1〜3枠)優勢】",
       "consistentR": 6
     },
     {
       "venue": "中山",
-      "surf": "v12.2 (JRA:plan2_neon)",
+      "surf": "v12.3 (JRA:plan2_neon)",
       "trend": "中山[芝](5R一致検証済): 1着内2/外1 → 【内外フラット】 ／ 中山[ダ](6R一致検証済): 1着内2/外1 → 【内外フラット】",
       "consistentR": 6
     },
     {
       "venue": "阪神",
-      "surf": "v12.2 (JRA:plan2_neon)",
+      "surf": "v12.3 (JRA:plan2_neon)",
       "trend": "阪神[芝](6R一致検証済): 1着内4/外0 → 【内枠(1〜3枠)優勢】 ／ 阪神[ダ](6R一致検証済): 1着内2/外2 → 【内外フラット】",
       "consistentR": 6
     }
   ],
   "engineVer": "v12.3-neon",
-  "aiPlan": "JRA:plan2_neon(v12.2 ROI最大化) ／ NAR:無料枠稼働",
-  "updatedAt": "2026-12-06 01:17 JST",
+  "aiPlan": "JRA:plan2_neon(v12.3 ROI最大化) ／ NAR:無料枠稼働",
+  "updatedAt": "2026-12-06 02:13 JST",
   "multiLeg": {
     "predicted": true,
     "aiPredicted": false,

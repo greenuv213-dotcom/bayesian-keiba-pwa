@@ -11726,7 +11726,7 @@
   ],
   "engineVer": "v12.3-neon",
   "aiPlan": "JRA:plan2_neon(v12.3 ROI最大化) ／ NAR:無料枠稼働",
-  "updatedAt": "2026-12-06 01:24 JST",
+  "updatedAt": "2026-12-06 02:13 JST",
   "multiLeg": {
     "predicted": true,
     "aiPredicted": false,
