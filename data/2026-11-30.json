@@ -5437,12 +5437,12 @@
   "trackBiases": [
     {
       "venue": "東京",
-      "surf": "Neon v12.0 (JRA:plan2_neon)",
-      "trend": "東京当日実測(11R一致検証済): 1着内枠4回/外枠6回 → 【外枠(6〜8枠)優勢】",
-      "consistentR": 11
+      "surf": "v12.2 (JRA:plan2_neon)",
+      "trend": "東京[芝](4R一致検証済): 1着内2/外2 → 【内外フラット】 ／ 東京[ダ](7R一致検証済): 1着内2/外4 → 【外枠(6〜8枠)優勢】",
+      "consistentR": 7
     }
   ],
   "engineVer": "v12.2-neon",
-  "aiPlan": "JRA:plan2_neon(Neon統一) / NAR:無料枠",
-  "updatedAt": "2026-12-05 01:59 JST"
+  "aiPlan": "JRA:plan2_neon(v12.2 ROI最大化) ／ NAR:無料枠稼働",
+  "updatedAt": "2026-12-05 15:56 JST"
 }
