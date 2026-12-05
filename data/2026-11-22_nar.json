@@ -211,7 +211,7 @@
       },
       "strategyProfile": "v12_balanced_roi",
       "pivotType": "Pass",
-      "passReason": "NAR下級平場・対象外見送り(南関10-12R/重賞限定)",
+      "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -429,7 +429,7 @@
       },
       "strategyProfile": "v12_balanced_roi",
       "pivotType": "Pass",
-      "passReason": "NAR下級平場・対象外見送り(南関10-12R/重賞限定)",
+      "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -613,7 +613,7 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "NAR下級平場・対象外見送り(南関10-12R/重賞限定)",
+      "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -839,7 +839,7 @@
       },
       "strategyProfile": "v12_balanced_roi",
       "pivotType": "Pass",
-      "passReason": "NAR下級平場・対象外見送り(南関10-12R/重賞限定)",
+      "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -997,7 +997,7 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "NAR下級平場・対象外見送り(南関10-12R/重賞限定)",
+      "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -1150,7 +1150,7 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "NAR下級平場・対象外見送り(南関10-12R/重賞限定)",
+      "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -1376,7 +1376,7 @@
       },
       "strategyProfile": "v12_balanced_roi",
       "pivotType": "Pass",
-      "passReason": "NAR下級平場・対象外見送り(南関10-12R/重賞限定)",
+      "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -1594,7 +1594,7 @@
       },
       "strategyProfile": "v12_balanced_roi",
       "pivotType": "Pass",
-      "passReason": "NAR下級平場・対象外見送り(南関10-12R/重賞限定)",
+      "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -1778,7 +1778,7 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "NAR下級平場・対象外見送り(南関10-12R/重賞限定)",
+      "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -2030,7 +2030,7 @@
       },
       "strategyProfile": "v12_balanced_roi",
       "pivotType": "Pass",
-      "passReason": "NAR下級平場・対象外見送り(南関10-12R/重賞限定)",
+      "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -2062,6 +2062,6 @@
       "trend": "高知: 前半確定レースなし（標準バイアス想定）"
     }
   ],
-  "engineVer": "v12.0-neon",
+  "engineVer": "v12.1-neon",
   "updatedAt": "2026-11-22 01:09 JST"
 }

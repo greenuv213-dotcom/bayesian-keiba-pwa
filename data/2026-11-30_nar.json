@@ -220,7 +220,7 @@
       "coreSyntheticOdds": 0.59,
       "avgCoreWide": 2.48,
       "pivotType": "Pass",
-      "passReason": "NAR下級平場・対象外見送り(南関10-12R/重賞限定)",
+      "passReason": "Core低配当圧縮(4点合成0.59倍/平均W 2.48倍)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -311,7 +311,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関10-12R/重賞限定))"
+      "resultStatus": "💤 見送りPass (Core低配当圧縮(4点合成0.59倍/平均W 2.48倍))"
     },
     {
       "raceId": "202644113010",
@@ -324,7 +324,7 @@
       "postTime": "19:30",
       "isNew": false,
       "isGraded": false,
-      "rank": "Pass",
+      "rank": "A",
       "skill": "app-bayesian-nar",
       "predicted": true,
       "aiPredicted": false,
@@ -595,13 +595,17 @@
       "coreSyntheticOdds": 0.8,
       "avgCoreWide": 3.38,
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(合成0.8倍/平均W 3.38倍)",
-      "investedYen": 0,
-      "returnYen": 0,
-      "actualRoi": 0.0,
-      "isHit": false,
-      "hitTickets": [],
-      "evalDone": false,
+      "investedYen": 10000,
+      "returnYen": 18890,
+      "actualRoi": 188.9,
+      "isHit": true,
+      "hitTickets": [
+        "ワイド 8-12 (◎-◯ Core) (6,650円)",
+        "単勝 8 (◎ プラウドメアリー 本線保護) (4,060円)",
+        "馬連 8-12 (◎-◯ Alpha) (5,400円)",
+        "3連複F (2,780円)"
+      ],
+      "evalDone": true,
       "actualTop3": [
         {
           "rank": "1",
@@ -686,7 +690,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (Core低配当圧縮(合成0.8倍/平均W 3.38倍))"
+      "resultStatus": "🎯 的中 払戻18,890円 (回収率188.9% / +8,890円)"
     },
     {
       "raceId": "202644113011",
@@ -890,7 +894,7 @@
       "coreSyntheticOdds": 0.6,
       "avgCoreWide": 2.65,
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(合成0.6倍/平均W 2.65倍)",
+      "passReason": "Core低配当圧縮(4点合成0.6倍/平均W 2.65倍)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -981,7 +985,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (Core低配当圧縮(合成0.6倍/平均W 2.65倍))"
+      "resultStatus": "💤 見送りPass (Core低配当圧縮(4点合成0.6倍/平均W 2.65倍))"
     },
     {
       "raceId": "202644113012",
@@ -994,7 +998,7 @@
       "postTime": "20:50",
       "isNew": false,
       "isGraded": false,
-      "rank": "Pass",
+      "rank": "A",
       "skill": "app-bayesian-nar",
       "predicted": true,
       "aiPredicted": false,
@@ -1233,13 +1237,12 @@
       "coreSyntheticOdds": 0.74,
       "avgCoreWide": 3.12,
       "pivotType": "Pass",
-      "passReason": "◎オッズ4.3倍が上位軸適正帯(1.4-4.0)外",
-      "investedYen": 0,
+      "investedYen": 10000,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
-      "evalDone": false,
+      "evalDone": true,
       "actualTop3": [
         {
           "rank": "1",
@@ -1324,7 +1327,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (◎オッズ4.3倍が上位軸適正帯(1.4-4.0)外)"
+      "resultStatus": "❌ 不的中 回収率0.0%"
     }
   ],
   "multiLeg": {
@@ -1679,7 +1682,7 @@
       "consistentR": 4
     }
   ],
-  "engineVer": "v12.0-neon",
+  "engineVer": "v12.1-neon",
   "aiPlan": "JRA:plan2_neon(Neon統一) / NAR:無料枠",
   "updatedAt": "2026-11-30 23:09 JST"
 }

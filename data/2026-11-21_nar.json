@@ -259,7 +259,7 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関10-12R/重賞限定))",
+      "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
       "m3": 47.7,
       "coreSyntheticOdds": 5.79,
@@ -290,7 +290,7 @@
       },
       "strategyProfile": "v12_balanced_roi",
       "pivotType": "Pass",
-      "passReason": "NAR下級平場・対象外見送り(南関10-12R/重賞限定)",
+      "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "avgCoreWide": 66.9
     },
     {
@@ -536,7 +536,7 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関10-12R/重賞限定))",
+      "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
       "m3": 48.4,
       "coreSyntheticOdds": 1.07,
@@ -559,7 +559,7 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "NAR下級平場・対象外見送り(南関10-12R/重賞限定)",
+      "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "maxEv": 4.25,
       "portfolioRules": {
         "coreRatio": 0.62,
@@ -826,7 +826,7 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関10-12R/重賞限定))",
+      "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
       "m3": 47.5,
       "coreSyntheticOdds": 1.16,
@@ -853,7 +853,7 @@
       },
       "strategyProfile": "v12_balanced_roi",
       "pivotType": "Pass",
-      "passReason": "NAR下級平場・対象外見送り(南関10-12R/重賞限定)",
+      "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "avgCoreWide": 5.0
     },
     {
@@ -1125,7 +1125,7 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関10-12R/重賞限定))",
+      "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
       "m3": 42.0,
       "coreSyntheticOdds": 1.2,
@@ -1148,7 +1148,7 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "NAR下級平場・対象外見送り(南関10-12R/重賞限定)",
+      "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "maxEv": 1.49,
       "portfolioRules": {
         "coreRatio": 0.62,
@@ -1402,7 +1402,7 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関10-12R/重賞限定))",
+      "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
       "m3": 46.3,
       "coreSyntheticOdds": 4.11,
@@ -1417,7 +1417,7 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "NAR下級平場・対象外見送り(南関10-12R/重賞限定)",
+      "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "maxEv": 0.33,
       "portfolioRules": {
         "coreRatio": 0.62,
@@ -1671,7 +1671,7 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関10-12R/重賞限定))",
+      "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
       "m3": 46.8,
       "coreSyntheticOdds": 4.87,
@@ -1702,7 +1702,7 @@
       },
       "strategyProfile": "v12_balanced_roi",
       "pivotType": "Pass",
-      "passReason": "NAR下級平場・対象外見送り(南関10-12R/重賞限定)",
+      "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "avgCoreWide": 27.9
     },
     {
@@ -2000,7 +2000,7 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関10-12R/重賞限定))",
+      "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
       "m3": 71.6,
       "coreSyntheticOdds": 0.83,
@@ -2023,7 +2023,7 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "NAR下級平場・対象外見送り(南関10-12R/重賞限定)",
+      "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "maxEv": 1.4,
       "portfolioRules": {
         "coreRatio": 0.62,
@@ -2053,5 +2053,5 @@
     }
   ],
   "updatedAt": "2026-11-21 23:13 JST",
-  "engineVer": "v12.0-neon"
+  "engineVer": "v12.1-neon"
 }

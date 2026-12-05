@@ -266,7 +266,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (Core低配当圧縮(合成0.79倍/平均W 2.83倍))",
+      "resultStatus": "💤 見送りPass (Core低配当圧縮(3点合成0.79倍/平均W 2.83倍))",
       "nLead": 4,
       "trackCond": "良",
       "scenarioWeights": {
@@ -301,7 +301,7 @@
       "strategyProfile": "v12_balanced_roi",
       "avgCoreWide": 2.83,
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(合成0.79倍/平均W 2.83倍)",
+      "passReason": "Core低配当圧縮(3点合成0.79倍/平均W 2.83倍)",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false
@@ -583,7 +583,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (Core低配当圧縮(合成0.62倍/平均W 2.58倍))",
+      "resultStatus": "💤 見送りPass (Core低配当圧縮(4点合成0.62倍/平均W 2.58倍))",
       "nLead": 3,
       "trackCond": "良",
       "scenarioWeights": {
@@ -613,7 +613,7 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(合成0.62倍/平均W 2.58倍)",
+      "passReason": "Core低配当圧縮(4点合成0.62倍/平均W 2.58倍)",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
@@ -635,7 +635,7 @@
       "name": "2歳未勝利",
       "surfaceDist": "芝1400m",
       "postTime": "10:45",
-      "rank": "Pass",
+      "rank": "A",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -921,7 +921,6 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(合成0.75倍/平均W 3.12倍)",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
@@ -943,7 +942,7 @@
       "name": "2歳新馬",
       "surfaceDist": "ダ1600m",
       "postTime": "11:15",
-      "rank": "Pass",
+      "rank": "New",
       "skill": "app-bayesian-make-debut",
       "predicted": true,
       "horses": [
@@ -1184,8 +1183,7 @@
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
-      "avgCoreWide": 2.7,
-      "passReason": "新馬低配当圧縮(合成0.9倍/平均W 2.7倍)"
+      "avgCoreWide": 2.7
     },
     {
       "raceId": "202605050405",
@@ -1195,7 +1193,7 @@
       "name": "2歳新馬",
       "surfaceDist": "芝1600m",
       "postTime": "12:05",
-      "rank": "Pass",
+      "rank": "New",
       "skill": "app-bayesian-make-debut",
       "predicted": true,
       "horses": [
@@ -1395,8 +1393,7 @@
         "singleLongshotCapPct": 0.3
       },
       "strategyProfile": "v12_balanced_roi",
-      "avgCoreWide": 3.73,
-      "passReason": "新馬低配当圧縮(合成0.91倍/平均W 3.73倍)"
+      "avgCoreWide": 3.73
     },
     {
       "raceId": "202605050406",
@@ -1406,7 +1403,7 @@
       "name": "3歳以上1勝クラス",
       "surfaceDist": "ダ1600m",
       "postTime": "12:40",
-      "rank": "Pass",
+      "rank": "S",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -1684,7 +1681,6 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(合成1.32倍/平均W 2.65倍)",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
@@ -1706,7 +1702,7 @@
       "name": "3歳以上2勝クラス",
       "surfaceDist": "ダ1400m",
       "postTime": "13:10",
-      "rank": "Pass",
+      "rank": "A",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -1966,7 +1962,6 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(合成0.69倍/平均W 2.83倍)",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
@@ -1988,7 +1983,7 @@
       "name": "3歳以上2勝クラス",
       "surfaceDist": "芝1800m",
       "postTime": "13:40",
-      "rank": "Pass",
+      "rank": "S",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -2214,7 +2209,6 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(合成1.16倍/平均W 2.45倍)",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
@@ -2236,7 +2230,7 @@
       "name": "銀嶺S",
       "surfaceDist": "ダ1400m",
       "postTime": "14:10",
-      "rank": "Pass",
+      "rank": "A",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -2529,8 +2523,7 @@
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
-      "avgCoreWide": 2.83,
-      "passReason": "Core低配当圧縮(合成0.92倍/平均W 2.83倍)"
+      "avgCoreWide": 2.83
     },
     {
       "raceId": "202605050410",
@@ -2540,7 +2533,7 @@
       "name": "ユートピアS",
       "surfaceDist": "芝1800m",
       "postTime": "14:45",
-      "rank": "Pass",
+      "rank": "A",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -2798,7 +2791,6 @@
           2
         ]
       ],
-      "passReason": "少頭数(8頭)・低配当圧縮(平均W 2.92倍)",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
@@ -2820,7 +2812,7 @@
       "name": "オーロC",
       "surfaceDist": "芝1400m",
       "postTime": "15:20",
-      "rank": "Pass",
+      "rank": "S",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -3119,7 +3111,6 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(合成0.85倍/平均W 3.52倍)",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
@@ -3141,7 +3132,7 @@
       "name": "3歳以上1勝クラス",
       "surfaceDist": "芝2000m",
       "postTime": "16:10",
-      "rank": "Pass",
+      "rank": "S",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -3391,7 +3382,6 @@
           14
         ]
       ],
-      "passReason": "◎オッズ4.2倍が上位軸適正帯(1.4-4.0)外",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
@@ -3578,7 +3568,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (◎オッズ1.3倍が上位軸適正帯(1.4-4.0)外)",
+      "resultStatus": "💤 見送りPass (◎オッズ1.3倍(1人気)が上位軸適正帯外)",
       "nLead": 2,
       "trackCond": "良",
       "scenarioWeights": {
@@ -3600,7 +3590,7 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "◎オッズ1.3倍が上位軸適正帯(1.4-4.0)外",
+      "passReason": "◎オッズ1.3倍(1人気)が上位軸適正帯外",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
@@ -3826,7 +3816,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (Core低配当圧縮(合成0.65倍/平均W 2.7倍))",
+      "resultStatus": "💤 見送りPass (Core低配当圧縮(4点合成0.65倍/平均W 2.7倍))",
       "nLead": 2,
       "trackCond": "良",
       "scenarioWeights": {
@@ -3856,7 +3846,7 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(合成0.65倍/平均W 2.7倍)",
+      "passReason": "Core低配当圧縮(4点合成0.65倍/平均W 2.7倍)",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
@@ -3878,7 +3868,7 @@
       "name": "2歳未勝利",
       "surfaceDist": "芝2000m",
       "postTime": "10:55",
-      "rank": "Pass",
+      "rank": "S",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -4078,7 +4068,6 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(合成1.23倍/平均W 2.5倍)",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
@@ -4399,7 +4388,7 @@
       "name": "2歳新馬",
       "surfaceDist": "芝1600m",
       "postTime": "12:15",
-      "rank": "Pass",
+      "rank": "New",
       "skill": "app-bayesian-make-debut",
       "predicted": true,
       "horses": [
@@ -4698,7 +4687,6 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "新馬低配当圧縮(合成0.74倍/平均W 3.15倍)",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
@@ -4720,7 +4708,7 @@
       "name": "3歳以上1勝クラス",
       "surfaceDist": "ダ1800m",
       "postTime": "12:50",
-      "rank": "Pass",
+      "rank": "A",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -5006,7 +4994,6 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(合成0.7倍/平均W 3.0倍)",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
@@ -5028,7 +5015,7 @@
       "name": "3歳以上1勝クラス",
       "surfaceDist": "芝1600m",
       "postTime": "13:20",
-      "rank": "Pass",
+      "rank": "A",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -5327,7 +5314,6 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(合成0.8倍/平均W 3.35倍)",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
@@ -5349,7 +5335,7 @@
       "name": "3歳以上2勝クラス",
       "surfaceDist": "ダ1200m",
       "postTime": "13:50",
-      "rank": "Pass",
+      "rank": "A",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -5551,8 +5537,7 @@
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
-      "avgCoreWide": 2.73,
-      "passReason": "Core低配当圧縮(合成0.88倍/平均W 2.73倍)"
+      "avgCoreWide": 2.73
     },
     {
       "raceId": "202608050409",
@@ -5562,7 +5547,7 @@
       "name": "黄菊賞",
       "surfaceDist": "芝2000m",
       "postTime": "14:20",
-      "rank": "Pass",
+      "rank": "A",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -5757,7 +5742,6 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(合成0.71倍/平均W 2.88倍)",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
@@ -5779,7 +5763,7 @@
       "name": "花背特別",
       "surfaceDist": "ダ1800m",
       "postTime": "15:01",
-      "rank": "Pass",
+      "rank": "S",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -5979,7 +5963,6 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(合成1.31倍/平均W 2.8倍)",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
@@ -6001,7 +5984,7 @@
       "name": "エリザベス杯",
       "surfaceDist": "芝2200m",
       "postTime": "15:40",
-      "rank": "Pass",
+      "rank": "A",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -6311,8 +6294,7 @@
         "singleLongshotCapPct": 0.3
       },
       "strategyProfile": "v12_balanced_roi",
-      "avgCoreWide": 4.5,
-      "passReason": "◎オッズ4.2倍が上位軸適正帯(1.4-4.0)外"
+      "avgCoreWide": 4.5
     },
     {
       "raceId": "202608050412",
@@ -6322,7 +6304,7 @@
       "name": "ドンカスター",
       "surfaceDist": "芝1800m",
       "postTime": "16:25",
-      "rank": "Pass",
+      "rank": "A",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -6608,7 +6590,6 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(合成1.06倍/平均W 4.4倍)",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
@@ -6886,7 +6867,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (Core低配当圧縮(合成0.66倍/平均W 2.8倍))",
+      "resultStatus": "💤 見送りPass (Core低配当圧縮(4点合成0.66倍/平均W 2.8倍))",
       "nLead": 6,
       "trackCond": "良",
       "scenarioWeights": {
@@ -6916,7 +6897,7 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(合成0.66倍/平均W 2.8倍)",
+      "passReason": "Core低配当圧縮(4点合成0.66倍/平均W 2.8倍)",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
@@ -6938,7 +6919,7 @@
       "name": "2歳未勝利",
       "surfaceDist": "芝1800m",
       "postTime": "10:05",
-      "rank": "Pass",
+      "rank": "S",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -7235,8 +7216,7 @@
         "singleLongshotCapPct": 0.3
       },
       "strategyProfile": "v12_balanced_roi",
-      "avgCoreWide": 3.75,
-      "passReason": "Core低配当圧縮(合成0.87倍/平均W 3.75倍)"
+      "avgCoreWide": 3.75
     },
     {
       "raceId": "202603030403",
@@ -7246,7 +7226,7 @@
       "name": "3歳以上1勝クラス",
       "surfaceDist": "ダ1700m",
       "postTime": "10:35",
-      "rank": "Pass",
+      "rank": "A",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -7519,7 +7499,6 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(合成0.78倍/平均W 3.42倍)",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
@@ -7719,7 +7698,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (新馬低配当圧縮(合成0.74倍/平均W 2.4倍))",
+      "resultStatus": "💤 見送りPass (新馬低配当圧縮(3点合成0.74倍/平均W 2.4倍))",
       "nLead": 2,
       "trackCond": "良",
       "scenarioWeights": {
@@ -7757,7 +7736,7 @@
       "hitTickets": [],
       "evalDone": false,
       "avgCoreWide": 2.4,
-      "passReason": "新馬低配当圧縮(合成0.74倍/平均W 2.4倍)"
+      "passReason": "新馬低配当圧縮(3点合成0.74倍/平均W 2.4倍)"
     },
     {
       "raceId": "202603030407",
@@ -7767,7 +7746,7 @@
       "name": "3歳以上1勝クラス",
       "surfaceDist": "芝1200m",
       "postTime": "13:01",
-      "rank": "Pass",
+      "rank": "A",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -8053,7 +8032,6 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(合成0.8倍/平均W 3.57倍)",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
@@ -8075,7 +8053,7 @@
       "name": "3歳以上1勝クラス",
       "surfaceDist": "ダ1150m",
       "postTime": "13:30",
-      "rank": "Pass",
+      "rank": "A",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -8348,7 +8326,6 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(合成0.74倍/平均W 3.33倍)",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
@@ -8370,7 +8347,7 @@
       "name": "福島2歳S",
       "surfaceDist": "芝1200m",
       "postTime": "14:00",
-      "rank": "Pass",
+      "rank": "A",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -8604,7 +8581,6 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(合成0.7倍/平均W 2.9倍)",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
@@ -8626,7 +8602,7 @@
       "name": "三陸特別",
       "surfaceDist": "芝2600m",
       "postTime": "14:35",
-      "rank": "Pass",
+      "rank": "S",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -8923,8 +8899,7 @@
         "singleLongshotCapPct": 0.3
       },
       "strategyProfile": "v12_balanced_roi",
-      "avgCoreWide": 3.83,
-      "passReason": "Core低配当圧縮(合成0.92倍/平均W 3.83倍)"
+      "avgCoreWide": 3.83
     },
     {
       "raceId": "202603030411",
@@ -8934,7 +8909,7 @@
       "name": "福島民友C",
       "surfaceDist": "ダ1700m",
       "postTime": "15:11",
-      "rank": "Pass",
+      "rank": "A",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -9207,7 +9182,6 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "◎オッズ4.7倍が上位軸適正帯(1.4-4.0)外",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
@@ -9229,7 +9203,7 @@
       "name": "3歳以上1勝クラス",
       "surfaceDist": "芝2000m",
       "postTime": "15:55",
-      "rank": "Pass",
+      "rank": "S",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -9515,7 +9489,6 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "◎オッズ4.2倍が上位軸適正帯(1.4-4.0)外",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
@@ -9867,5 +9840,5 @@
       "trend": "福島当日実測(12R集計): 1着内枠3回/外枠5回 → 【外枠(6〜8枠)スムーズ先行・外差し優勢】"
     }
   ],
-  "engineVer": "v12.0-neon"
+  "engineVer": "v12.1-neon"
 }

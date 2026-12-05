@@ -777,7 +777,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (◎オッズ10.4倍が上位軸適正帯(1.4-4.0)外)",
+      "resultStatus": "💤 見送りPass (◎オッズ10.4倍(4人気)が上位軸適正帯外)",
       "payouts": {
         "win": [
           {
@@ -873,7 +873,7 @@
       },
       "strategyProfile": "v12_balanced_roi",
       "avgCoreWide": 5.33,
-      "passReason": "◎オッズ10.4倍が上位軸適正帯(1.4-4.0)外"
+      "passReason": "◎オッズ10.4倍(4人気)が上位軸適正帯外"
     },
     {
       "raceId": "202608050510",
@@ -1635,7 +1635,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (◎オッズ13.3倍が上位軸適正帯(1.4-4.0)外)",
+      "resultStatus": "💤 見送りPass (◎オッズ13.3倍(4人気)が上位軸適正帯外)",
       "payouts": {
         "win": [
           {
@@ -1729,7 +1729,7 @@
         "singleLongshotCapPct": 0.3
       },
       "strategyProfile": "v12_balanced_roi",
-      "passReason": "◎オッズ13.3倍が上位軸適正帯(1.4-4.0)外",
+      "passReason": "◎オッズ13.3倍(4人気)が上位軸適正帯外",
       "avgCoreWide": 7.9
     },
     {
@@ -2013,7 +2013,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (◎オッズ14.4倍が上位軸適正帯(1.4-4.0)外)",
+      "resultStatus": "💤 見送りPass (◎オッズ14.4倍(1人気)が上位軸適正帯外)",
       "payouts": {
         "win": [
           {
@@ -2108,7 +2108,7 @@
       },
       "strategyProfile": "v12_balanced_roi",
       "pivotType": "Pass",
-      "passReason": "◎オッズ14.4倍が上位軸適正帯(1.4-4.0)外",
+      "passReason": "◎オッズ14.4倍(1人気)が上位軸適正帯外",
       "avgCoreWide": 20.27
     },
     {
@@ -2392,7 +2392,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (◎オッズ121.5倍が上位軸適正帯(1.4-4.0)外)",
+      "resultStatus": "💤 見送りPass (◎オッズ121.5倍(17人気)が上位軸適正帯外)",
       "payouts": {
         "win": [
           {
@@ -2487,7 +2487,7 @@
       },
       "strategyProfile": "v12_balanced_roi",
       "pivotType": "Pass",
-      "passReason": "◎オッズ121.5倍が上位軸適正帯(1.4-4.0)外",
+      "passReason": "◎オッズ121.5倍(17人気)が上位軸適正帯外",
       "avgCoreWide": 13.4
     },
     {
@@ -2498,7 +2498,7 @@
       "name": "福島記念",
       "surfaceDist": "芝2000m",
       "postTime": "15:20",
-      "rank": "Pass",
+      "rank": "A",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -2826,10 +2826,10 @@
           "odds": "8.1"
         }
       ],
-      "investedYen": 0,
+      "investedYen": 10000,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (◎オッズ5.4倍が上位軸適正帯(1.4-4.0)外)",
+      "resultStatus": "❌ 不的中 回収率0.0%",
       "payouts": {
         "win": [
           {
@@ -2893,7 +2893,7 @@
       },
       "actualRoi": 0.0,
       "hitTickets": [],
-      "evalDone": false,
+      "evalDone": true,
       "isGraded": true,
       "m3": 44.7,
       "coreSyntheticOdds": 2.8,
@@ -2923,8 +2923,7 @@
         "singleLongshotCapPct": 0.3
       },
       "strategyProfile": "v12_balanced_roi",
-      "avgCoreWide": 13.95,
-      "passReason": "◎オッズ5.4倍が上位軸適正帯(1.4-4.0)外"
+      "avgCoreWide": 13.95
     }
   ],
   "updatedAt": "2026-11-22 14:41 JST",
@@ -2941,5 +2940,5 @@
       "trend": "福島当日実測(3R集計): 1着内枠1回/外枠2回 → 【内外フラット】"
     }
   ],
-  "engineVer": "v12.0-neon"
+  "engineVer": "v12.1-neon"
 }

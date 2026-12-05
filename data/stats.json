@@ -1,31 +1,32 @@
 {
-  "updatedAt": "2026-12-05 01:59 JST",
-  "aiPlan": "JRA:Neon統一 / NAR:無料キー待機",
+  "updatedAt": "2026-12-05 13:14 JST",
+  "aiPlan": "JRA:Neon統一 / NAR:無料枠稼働",
+  "narFreeKeyActive": true,
   "all": {
-    "races": 39,
-    "hits": 30,
-    "invest": 390000,
-    "ret": 333640,
-    "passCount": 350,
-    "passSaved": 3500000,
+    "races": 107,
+    "hits": 75,
+    "invest": 1070000,
+    "ret": 814180,
+    "passCount": 228,
+    "passSaved": 2280000,
     "byRank": {
       "S": {
+        "races": 64,
+        "hits": 44,
+        "invest": 640000,
+        "ret": 511420
+      },
+      "A": {
+        "races": 21,
+        "hits": 14,
+        "invest": 210000,
+        "ret": 131450
+      },
+      "New": {
         "races": 22,
         "hits": 17,
         "invest": 220000,
-        "ret": 185880
-      },
-      "A": {
-        "races": 9,
-        "hits": 6,
-        "invest": 90000,
-        "ret": 67170
-      },
-      "New": {
-        "races": 8,
-        "hits": 7,
-        "invest": 80000,
-        "ret": 80590
+        "ret": 171310
       },
       "B": {
         "races": 0,
@@ -36,44 +37,44 @@
     },
     "bySource": {
       "ai": {
-        "races": 8,
-        "hits": 8,
-        "invest": 80000,
-        "ret": 87630
+        "races": 14,
+        "hits": 12,
+        "invest": 140000,
+        "ret": 139120
       },
       "baseline": {
-        "races": 31,
-        "hits": 22,
-        "invest": 310000,
-        "ret": 246010
+        "races": 93,
+        "hits": 63,
+        "invest": 930000,
+        "ret": 675060
       }
     }
   },
   "jra": {
-    "races": 38,
-    "hits": 29,
-    "invest": 380000,
-    "ret": 314210,
-    "passCount": 172,
-    "passSaved": 1720000,
+    "races": 96,
+    "hits": 68,
+    "invest": 960000,
+    "ret": 741140,
+    "passCount": 74,
+    "passSaved": 740000,
     "byRank": {
       "S": {
-        "races": 21,
-        "hits": 16,
-        "invest": 210000,
-        "ret": 166450
+        "races": 61,
+        "hits": 41,
+        "invest": 610000,
+        "ret": 472580
       },
       "A": {
-        "races": 9,
-        "hits": 6,
-        "invest": 90000,
-        "ret": 67170
+        "races": 13,
+        "hits": 10,
+        "invest": 130000,
+        "ret": 97250
       },
       "New": {
-        "races": 8,
-        "hits": 7,
-        "invest": 80000,
-        "ret": 80590
+        "races": 22,
+        "hits": 17,
+        "invest": 220000,
+        "ret": 171310
       },
       "B": {
         "races": 0,
@@ -84,38 +85,38 @@
     },
     "bySource": {
       "ai": {
-        "races": 8,
-        "hits": 8,
-        "invest": 80000,
-        "ret": 87630
+        "races": 14,
+        "hits": 12,
+        "invest": 140000,
+        "ret": 139120
       },
       "baseline": {
-        "races": 30,
-        "hits": 21,
-        "invest": 300000,
-        "ret": 226580
+        "races": 82,
+        "hits": 56,
+        "invest": 820000,
+        "ret": 602020
       }
     }
   },
   "nar": {
-    "races": 1,
-    "hits": 1,
-    "invest": 10000,
-    "ret": 19430,
-    "passCount": 178,
-    "passSaved": 1780000,
+    "races": 11,
+    "hits": 7,
+    "invest": 110000,
+    "ret": 73040,
+    "passCount": 154,
+    "passSaved": 1540000,
     "byRank": {
       "S": {
-        "races": 1,
-        "hits": 1,
-        "invest": 10000,
-        "ret": 19430
+        "races": 3,
+        "hits": 3,
+        "invest": 30000,
+        "ret": 38840
       },
       "A": {
-        "races": 0,
-        "hits": 0,
-        "invest": 0,
-        "ret": 0
+        "races": 8,
+        "hits": 4,
+        "invest": 80000,
+        "ret": 34200
       },
       "New": {
         "races": 0,
@@ -138,79 +139,351 @@
         "ret": 0
       },
       "baseline": {
-        "races": 1,
-        "hits": 1,
-        "invest": 10000,
-        "ret": 19430
+        "races": 11,
+        "hits": 7,
+        "invest": 110000,
+        "ret": 73040
       }
     }
   },
   "dailyTrend": [
     {
+      "date": "2026-12-05",
+      "mode": "jra",
+      "races": 12,
+      "hits": 6,
+      "invest": 120000,
+      "ret": 96240,
+      "roi": 80.2
+    },
+    {
       "date": "2026-12-04",
       "mode": "nar",
+      "races": 2,
+      "hits": 2,
+      "invest": 20000,
+      "ret": 26230,
+      "roi": 131.2
+    },
+    {
+      "date": "2026-12-03",
+      "mode": "nar",
       "races": 1,
-      "hits": 1,
+      "hits": 0,
       "invest": 10000,
-      "ret": 19430,
-      "roi": 194.3
+      "ret": 0,
+      "roi": 0.0
+    },
+    {
+      "date": "2026-11-30",
+      "mode": "nar",
+      "races": 2,
+      "hits": 1,
+      "invest": 20000,
+      "ret": 18890,
+      "roi": 94.5
     },
     {
       "date": "2026-11-30",
       "mode": "jra",
-      "races": 6,
-      "hits": 5,
-      "invest": 60000,
-      "ret": 39740,
-      "roi": 66.2
+      "races": 8,
+      "hits": 6,
+      "invest": 80000,
+      "ret": 45620,
+      "roi": 57.0
     },
     {
       "date": "2026-11-29",
       "mode": "jra",
-      "races": 11,
-      "hits": 9,
-      "invest": 110000,
-      "ret": 91440,
-      "roi": 83.1
+      "races": 18,
+      "hits": 15,
+      "invest": 180000,
+      "ret": 171030,
+      "roi": 95.0
     },
     {
       "date": "2026-11-28",
       "mode": "jra",
-      "races": 4,
-      "hits": 4,
-      "invest": 40000,
-      "ret": 48030,
-      "roi": 120.1
+      "races": 15,
+      "hits": 13,
+      "invest": 150000,
+      "ret": 118420,
+      "roi": 78.9
+    },
+    {
+      "date": "2026-11-27",
+      "mode": "nar",
+      "races": 2,
+      "hits": 1,
+      "invest": 20000,
+      "ret": 4760,
+      "roi": 23.8
+    },
+    {
+      "date": "2026-11-26",
+      "mode": "nar",
+      "races": 2,
+      "hits": 1,
+      "invest": 20000,
+      "ret": 3750,
+      "roi": 18.8
+    },
+    {
+      "date": "2026-11-25",
+      "mode": "nar",
+      "races": 1,
+      "hits": 1,
+      "invest": 10000,
+      "ret": 7390,
+      "roi": 73.9
+    },
+    {
+      "date": "2026-11-23",
+      "mode": "nar",
+      "races": 1,
+      "hits": 1,
+      "invest": 10000,
+      "ret": 12020,
+      "roi": 120.2
     },
     {
       "date": "2026-11-23",
       "mode": "jra",
-      "races": 9,
-      "hits": 4,
-      "invest": 90000,
-      "ret": 27060,
-      "roi": 30.1
+      "races": 22,
+      "hits": 13,
+      "invest": 220000,
+      "ret": 113770,
+      "roi": 51.7
     },
     {
       "date": "2026-11-22",
       "mode": "jra",
-      "races": 6,
-      "hits": 5,
-      "invest": 60000,
-      "ret": 70320,
-      "roi": 117.2
+      "races": 18,
+      "hits": 13,
+      "invest": 180000,
+      "ret": 158440,
+      "roi": 88.0
     },
     {
       "date": "2026-11-21",
       "mode": "jra",
-      "races": 2,
+      "races": 3,
       "hits": 2,
-      "invest": 20000,
+      "invest": 30000,
       "ret": 37620,
-      "roi": 188.1
+      "roi": 125.4
     }
   ],
   "recentResults": [
+    {
+      "date": "2026-12-05",
+      "mode": "jra",
+      "rank": "S",
+      "isGraded": false,
+      "ai": false,
+      "race": "中京1R 2歳未勝利",
+      "status": "🎯 的中 払戻6,760円 (回収率67.6% / -3,240円)",
+      "roi": 67.6,
+      "returnYen": 6760,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 11-6 (◎-◯ 3点Core) (6,760円)"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "mode": "jra",
+      "rank": "S",
+      "isGraded": false,
+      "ai": false,
+      "race": "中京2R 3歳以上1勝クラス",
+      "status": "❌ 不的中 回収率0.0%",
+      "roi": 0.0,
+      "returnYen": 0,
+      "investedYen": 10000,
+      "isHit": false,
+      "hits": []
+    },
+    {
+      "date": "2026-12-05",
+      "mode": "jra",
+      "rank": "S",
+      "isGraded": false,
+      "ai": false,
+      "race": "中京3R 3歳以上1勝クラス",
+      "status": "❌ 不的中 回収率0.0%",
+      "roi": 0.0,
+      "returnYen": 0,
+      "investedYen": 10000,
+      "isHit": false,
+      "hits": []
+    },
+    {
+      "date": "2026-12-05",
+      "mode": "jra",
+      "rank": "S",
+      "isGraded": false,
+      "ai": false,
+      "race": "中京4R 2歳未勝利",
+      "status": "❌ 不的中 回収率0.0%",
+      "roi": 0.0,
+      "returnYen": 0,
+      "investedYen": 10000,
+      "isHit": false,
+      "hits": []
+    },
+    {
+      "date": "2026-12-05",
+      "mode": "jra",
+      "rank": "S",
+      "isGraded": false,
+      "ai": false,
+      "race": "中京5R 2歳未勝利",
+      "status": "🎯 的中 払戻42,330円 (回収率423.3% / +32,330円)",
+      "roi": 423.3,
+      "returnYen": 42330,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 15-7 (◎-◯ Core) (8,320円)",
+        "ワイド 15-1 (◎-▲ Core) (8,100円)",
+        "ワイド 7-1 (◯-▲ タテ目防衛) (7,920円)",
+        "単勝 15 (◎ サトノセブンス 本線保護) (4,480円)",
+        "馬連 15-7 (◎-◯ Alpha) (10,350円)",
+        "3連複F (3,160円)"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "mode": "jra",
+      "rank": "S",
+      "isGraded": false,
+      "ai": false,
+      "race": "中京6R 3歳以上1勝クラス",
+      "status": "🎯 的中 払戻21,310円 (回収率213.1% / +11,310円)",
+      "roi": 213.1,
+      "returnYen": 21310,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 10-2 (◎-◯ Core) (5,950円)",
+        "ワイド 10-14 (◎-☆ 強制Core) (6,000円)",
+        "馬連 10-2 (◎-◯ Alpha) (8,100円)",
+        "3連複F (1,260円)"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "mode": "jra",
+      "rank": "S",
+      "isGraded": false,
+      "ai": false,
+      "race": "中京7R 3歳以上1勝クラス",
+      "status": "❌ 不的中 回収率0.0%",
+      "roi": 0.0,
+      "returnYen": 0,
+      "investedYen": 10000,
+      "isHit": false,
+      "hits": []
+    },
+    {
+      "date": "2026-12-05",
+      "mode": "jra",
+      "rank": "S",
+      "isGraded": false,
+      "ai": false,
+      "race": "中山3R 2歳未勝利",
+      "status": "🎯 的中 払戻7,870円 (回収率78.7% / -2,130円)",
+      "roi": 78.7,
+      "returnYen": 7870,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 3-9 (◎-◯ Core) (6,240円)",
+        "3連複F (1,630円)"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "mode": "jra",
+      "rank": "S",
+      "isGraded": false,
+      "ai": false,
+      "race": "中山4R 2歳未勝利",
+      "status": "❌ 不的中 回収率0.0%",
+      "roi": 0.0,
+      "returnYen": 0,
+      "investedYen": 10000,
+      "isHit": false,
+      "hits": []
+    },
+    {
+      "date": "2026-12-05",
+      "mode": "jra",
+      "rank": "New",
+      "isGraded": false,
+      "ai": false,
+      "race": "中山6R 2歳新馬",
+      "status": "❌ 不的中 回収率0.0%",
+      "roi": 0.0,
+      "returnYen": 0,
+      "investedYen": 10000,
+      "isHit": false,
+      "hits": []
+    },
+    {
+      "date": "2026-12-05",
+      "mode": "jra",
+      "rank": "S",
+      "isGraded": false,
+      "ai": false,
+      "race": "阪神1R 2歳未勝利",
+      "status": "🎯 的中 払戻6,830円 (回収率68.3% / -3,170円)",
+      "roi": 68.3,
+      "returnYen": 6830,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "単勝 4 (◯ ゴールデンレシオ 逆転Alpha) (2,700円)",
+        "馬連 10-4 (◎-◯ Alpha) (3,060円)",
+        "3連複F (1,070円)"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "mode": "jra",
+      "rank": "New",
+      "isGraded": false,
+      "ai": false,
+      "race": "阪神6R 2歳新馬",
+      "status": "🎯 的中 払戻11,140円 (回収率111.4% / +1,140円)",
+      "roi": 111.4,
+      "returnYen": 11140,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 6-7 (◎-◯ Core) (5,400円)",
+        "単勝 6 (◎ モズノブリン 本線保護) (3,920円)",
+        "3連複F (1,820円)"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "mode": "nar",
+      "rank": "A",
+      "isGraded": false,
+      "ai": false,
+      "race": "大井11R スマイルシティ・品...(B3)",
+      "status": "🎯 的中 払戻6,800円 (回収率68.0% / -3,200円)",
+      "roi": 68.0,
+      "returnYen": 6800,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 1-14 (◯-▲ タテ目防衛) (6,800円)"
+      ]
+    },
     {
       "date": "2026-12-04",
       "mode": "nar",
@@ -229,6 +502,53 @@
       ]
     },
     {
+      "date": "2026-12-03",
+      "mode": "nar",
+      "rank": "A",
+      "isGraded": false,
+      "ai": false,
+      "race": "大井9R C2六七八(C2七)",
+      "status": "❌ 不的中 回収率0.0%",
+      "roi": 0.0,
+      "returnYen": 0,
+      "investedYen": 10000,
+      "isHit": false,
+      "hits": []
+    },
+    {
+      "date": "2026-11-30",
+      "mode": "nar",
+      "rank": "A",
+      "isGraded": false,
+      "ai": false,
+      "race": "大井10R シクラメン特別(C2)",
+      "status": "🎯 的中 払戻18,890円 (回収率188.9% / +8,890円)",
+      "roi": 188.9,
+      "returnYen": 18890,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 8-12 (◎-◯ Core) (6,650円)",
+        "単勝 8 (◎ プラウドメアリー 本線保護) (4,060円)",
+        "馬連 8-12 (◎-◯ Alpha) (5,400円)",
+        "3連複F (2,780円)"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "mode": "nar",
+      "rank": "A",
+      "isGraded": false,
+      "ai": false,
+      "race": "大井12R シリウス賞(B2)",
+      "status": "❌ 不的中 回収率0.0%",
+      "roi": 0.0,
+      "returnYen": 0,
+      "investedYen": 10000,
+      "isHit": false,
+      "hits": []
+    },
+    {
       "date": "2026-11-30",
       "mode": "jra",
       "rank": "S",
@@ -245,6 +565,20 @@
         "単勝 11 (◯ ミーアキース 逆転Alpha) (2,520円)",
         "3連複F (450円)"
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "mode": "jra",
+      "rank": "S",
+      "isGraded": false,
+      "ai": false,
+      "race": "東京2R 2歳未勝利",
+      "status": "❌ 不的中 回収率0.0%",
+      "roi": 0.0,
+      "returnYen": 0,
+      "investedYen": 10000,
+      "isHit": false,
+      "hits": []
     },
     {
       "date": "2026-11-30",
@@ -281,6 +615,23 @@
     {
       "date": "2026-11-30",
       "mode": "jra",
+      "rank": "New",
+      "isGraded": false,
+      "ai": false,
+      "race": "東京6R 2歳新馬",
+      "status": "🎯 的中 払戻5,880円 (回収率58.8% / -4,120円)",
+      "roi": 58.8,
+      "returnYen": 5880,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 10-7 (◎-◯ Core) (4,830円)",
+        "3連複F (1,050円)"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "mode": "jra",
       "rank": "S",
       "isGraded": false,
       "ai": false,
@@ -297,7 +648,7 @@
     {
       "date": "2026-11-30",
       "mode": "jra",
-      "rank": "A",
+      "rank": "S",
       "isGraded": false,
       "ai": false,
       "race": "東京9R ベゴニア賞",
@@ -346,6 +697,20 @@
     {
       "date": "2026-11-29",
       "mode": "jra",
+      "rank": "S",
+      "isGraded": false,
+      "ai": false,
+      "race": "京都2R 2歳未勝利",
+      "status": "❌ 不的中 回収率0.0%",
+      "roi": 0.0,
+      "returnYen": 0,
+      "investedYen": 10000,
+      "isHit": false,
+      "hits": []
+    },
+    {
+      "date": "2026-11-29",
+      "mode": "jra",
       "rank": "New",
       "isGraded": false,
       "ai": false,
@@ -364,7 +729,7 @@
     {
       "date": "2026-11-29",
       "mode": "jra",
-      "rank": "A",
+      "rank": "S",
       "isGraded": false,
       "ai": false,
       "race": "京都4R 3歳以上1勝クラス",
@@ -416,7 +781,43 @@
     {
       "date": "2026-11-29",
       "mode": "jra",
-      "rank": "A",
+      "rank": "S",
+      "isGraded": false,
+      "ai": true,
+      "race": "京都9R 白菊賞",
+      "status": "🎯 的中 払戻14,510円 (回収率145.1% / +4,510円)",
+      "roi": 145.1,
+      "returnYen": 14510,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 3-1 (◎-◯ Core) (3,910円)",
+        "ワイド 3-8 (◎-▲ Core) (4,480円)",
+        "ワイド 1-8 (◯-▲ タテ目防衛) (5,180円)",
+        "3連複F (940円)"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "mode": "jra",
+      "rank": "S",
+      "isGraded": false,
+      "ai": false,
+      "race": "京都11R AリーフS",
+      "status": "🎯 的中 払戻10,140円 (回収率101.4% / +140円)",
+      "roi": 101.4,
+      "returnYen": 10140,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 10-11 (◎-◯ Core) (4,960円)",
+        "単勝 10 (◎ ルークススペイ 本線保護) (5,180円)"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "mode": "jra",
+      "rank": "S",
       "isGraded": true,
       "ai": true,
       "race": "京都12R 京阪杯",
@@ -427,6 +828,24 @@
       "isHit": true,
       "hits": [
         "ワイド 7-5 (◎-◯ Core) (7,920円)"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "mode": "jra",
+      "rank": "A",
+      "isGraded": false,
+      "ai": false,
+      "race": "東京1R 2歳未勝利",
+      "status": "🎯 的中 払戻9,850円 (回収率98.5% / -150円)",
+      "roi": 98.5,
+      "returnYen": 9850,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 8-5 (◎-◯ 3点Core) (5,550円)",
+        "単勝 8 (◎ ダノンアイコニック 本線保護) (1,960円)",
+        "馬連 8-5 (◎-◯ Alpha) (2,340円)"
       ]
     },
     {
@@ -465,6 +884,25 @@
       "rank": "New",
       "isGraded": false,
       "ai": false,
+      "race": "東京5R 2歳新馬",
+      "status": "🎯 的中 払戻15,100円 (回収率151.0% / +5,100円)",
+      "roi": 151.0,
+      "returnYen": 15100,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 9-8 (◎-◯ Core) (4,180円)",
+        "ワイド 9-4 (◎-☆ 強制Core) (4,340円)",
+        "単勝 9 (◎ オプレンシア 本線保護) (5,180円)",
+        "3連複F (1,400円)"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "mode": "jra",
+      "rank": "New",
+      "isGraded": false,
+      "ai": false,
       "race": "東京6R 2歳新馬",
       "status": "🎯 的中 払戻8,950円 (回収率89.5% / -1,050円)",
       "roi": 89.5,
@@ -476,6 +914,26 @@
         "単勝 3 (◎ レジューノワール 本線保護) (960円)",
         "馬連 3-6 (◎-◯ Alpha) (2,610円)",
         "3連複F (280円)"
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "mode": "jra",
+      "rank": "S",
+      "isGraded": false,
+      "ai": false,
+      "race": "東京8R オリエンタル",
+      "status": "🎯 的中 払戻22,890円 (回収率228.9% / +12,890円)",
+      "roi": 228.9,
+      "returnYen": 22890,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 11-1 (◎-▲ Core) (4,320円)",
+        "ワイド 11-10 (◎-☆ 強制Core) (7,500円)",
+        "単勝 11 (◎ ラヴェニュー 本線保護) (4,760円)",
+        "馬連 11-1 (◎-▲ Alpha) (3,990円)",
+        "3連複F (2,320円)"
       ]
     },
     {
@@ -509,6 +967,23 @@
       "hits": []
     },
     {
+      "date": "2026-11-29",
+      "mode": "jra",
+      "rank": "A",
+      "isGraded": true,
+      "ai": true,
+      "race": "東京12R ジャパンC",
+      "status": "🎯 的中 払戻7,100円 (回収率71.0% / -2,900円)",
+      "roi": 71.0,
+      "returnYen": 7100,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 16-8 (◎-◯ Core) (6,080円)",
+        "3連複F (1,020円)"
+      ]
+    },
+    {
       "date": "2026-11-28",
       "mode": "jra",
       "rank": "S",
@@ -522,6 +997,39 @@
       "isHit": true,
       "hits": [
         "3連複F (10,850円)"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "mode": "jra",
+      "rank": "S",
+      "isGraded": false,
+      "ai": false,
+      "race": "京都3R 2歳未勝利",
+      "status": "🎯 的中 払戻2,520円 (回収率25.2% / -7,480円)",
+      "roi": 25.2,
+      "returnYen": 2520,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "単勝 15 (◎ ブロッサムスピア 本線保護) (2,520円)"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "mode": "jra",
+      "rank": "New",
+      "isGraded": false,
+      "ai": false,
+      "race": "京都5R 2歳新馬",
+      "status": "🎯 的中 払戻5,260円 (回収率52.6% / -4,740円)",
+      "roi": 52.6,
+      "returnYen": 5260,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 11-3 (◯-▲ タテ目防衛) (4,400円)",
+        "3連複F (860円)"
       ]
     },
     {
@@ -544,6 +1052,88 @@
     {
       "date": "2026-11-28",
       "mode": "jra",
+      "rank": "A",
+      "isGraded": false,
+      "ai": false,
+      "race": "京都7R 3歳以上1勝クラス",
+      "status": "🎯 的中 払戻8,580円 (回収率85.8% / -1,420円)",
+      "roi": 85.8,
+      "returnYen": 8580,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 14-9 (◯-▲ タテ目防衛) (8,580円)"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "mode": "jra",
+      "rank": "S",
+      "isGraded": false,
+      "ai": false,
+      "race": "京都8R 3歳以上2勝クラス",
+      "status": "❌ 不的中 回収率0.0%",
+      "roi": 0.0,
+      "returnYen": 0,
+      "investedYen": 10000,
+      "isHit": false,
+      "hits": []
+    },
+    {
+      "date": "2026-11-28",
+      "mode": "jra",
+      "rank": "A",
+      "isGraded": false,
+      "ai": true,
+      "race": "京都12R 3歳以上2勝クラス",
+      "status": "🎯 的中 払戻14,560円 (回収率145.6% / +4,560円)",
+      "roi": 145.6,
+      "returnYen": 14560,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 13-2 (◎-◯ Core) (7,560円)",
+        "単勝 13 (◎ フロムレイブン 本線保護) (4,480円)",
+        "馬連 13-2 (◎-◯ Alpha) (2,520円)"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "mode": "jra",
+      "rank": "S",
+      "isGraded": false,
+      "ai": false,
+      "race": "東京3R 2歳未勝利",
+      "status": "🎯 的中 払戻14,730円 (回収率147.3% / +4,730円)",
+      "roi": 147.3,
+      "returnYen": 14730,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 13-6 (◎-▲ Core) (6,450円)",
+        "ワイド 13-9 (◎-☆ 強制Core) (6,300円)",
+        "3連複F (1,980円)"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "mode": "jra",
+      "rank": "New",
+      "isGraded": false,
+      "ai": false,
+      "race": "東京4R 2歳新馬",
+      "status": "🎯 的中 払戻3,750円 (回収率37.5% / -6,250円)",
+      "roi": 37.5,
+      "returnYen": 3750,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 8-3 (◎-☆ 強制Core) (3,750円)"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "mode": "jra",
       "rank": "New",
       "isGraded": false,
       "ai": true,
@@ -556,6 +1146,56 @@
       "hits": [
         "ワイド 3-8 (◎-▲ Core) (5,920円)",
         "単勝 3 (◎ デカントラップ 本線保護) (2,100円)"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "mode": "jra",
+      "rank": "New",
+      "isGraded": false,
+      "ai": false,
+      "race": "東京6R 2歳新馬",
+      "status": "🎯 的中 払戻4,950円 (回収率49.5% / -5,050円)",
+      "roi": 49.5,
+      "returnYen": 4950,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 7-8 (◎-☆ 強制Core) (4,950円)"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "mode": "jra",
+      "rank": "S",
+      "isGraded": false,
+      "ai": false,
+      "race": "東京7R 3歳以上1勝クラス",
+      "status": "🎯 的中 払戻12,960円 (回収率129.6% / +2,960円)",
+      "roi": 129.6,
+      "returnYen": 12960,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 3-12 (◎-◯ Core) (6,400円)",
+        "ワイド 3-11 (◎-☆ 強制Core) (4,560円)",
+        "3連複F (2,000円)"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "mode": "jra",
+      "rank": "S",
+      "isGraded": false,
+      "ai": false,
+      "race": "東京8R 3歳以上2勝クラス",
+      "status": "🎯 的中 払戻3,080円 (回収率30.8% / -6,920円)",
+      "roi": 30.8,
+      "returnYen": 3080,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "単勝 2 (◎ ミッキーダムール 本線保護) (3,080円)"
       ]
     },
     {
@@ -578,41 +1218,9 @@
       ]
     },
     {
-      "date": "2026-11-23",
+      "date": "2026-11-28",
       "mode": "jra",
       "rank": "S",
-      "isGraded": false,
-      "ai": false,
-      "race": "東京2R 2歳未勝利",
-      "status": "🎯 的中 払戻7,820円 (回収率78.2% / -2,180円)",
-      "roi": 78.2,
-      "returnYen": 7820,
-      "investedYen": 10000,
-      "isHit": true,
-      "hits": [
-        "単勝 12 (◎ ランギヌイ 本線保護) (1,200円)",
-        "馬連 12-13 (◎-◯ Alpha) (4,680円)",
-        "3連複F (1,940円)"
-      ]
-    },
-    {
-      "date": "2026-11-23",
-      "mode": "jra",
-      "rank": "S",
-      "isGraded": false,
-      "ai": false,
-      "race": "東京8R 3歳以上2勝クラス",
-      "status": "❌ 不的中 回収率0.0%",
-      "roi": 0.0,
-      "returnYen": 0,
-      "investedYen": 10000,
-      "isHit": false,
-      "hits": []
-    },
-    {
-      "date": "2026-11-23",
-      "mode": "jra",
-      "rank": "A",
       "isGraded": false,
       "ai": false,
       "race": "東京12R 3歳以上1勝クラス",
@@ -624,231 +1232,34 @@
       "hits": []
     },
     {
-      "date": "2026-11-23",
-      "mode": "jra",
+      "date": "2026-11-27",
+      "mode": "nar",
       "rank": "A",
       "isGraded": false,
       "ai": false,
-      "race": "福島2R 3歳以上1勝クラス",
-      "status": "❌ 不的中 回収率0.0%",
-      "roi": 0.0,
-      "returnYen": 0,
-      "investedYen": 10000,
-      "isHit": false,
-      "hits": []
-    },
-    {
-      "date": "2026-11-23",
-      "mode": "jra",
-      "rank": "S",
-      "isGraded": false,
-      "ai": false,
-      "race": "福島3R 3歳以上1勝クラス",
-      "status": "🎯 的中 払戻3,080円 (回収率30.8% / -6,920円)",
-      "roi": 30.8,
-      "returnYen": 3080,
+      "race": "浦和10R 信州産はちみつ賞特...(B1B2)",
+      "status": "🎯 的中 払戻4,760円 (回収率47.6% / -5,240円)",
+      "roi": 47.6,
+      "returnYen": 4760,
       "investedYen": 10000,
       "isHit": true,
       "hits": [
-        "単勝 11 (◎ キープシャイニング 本線保護) (3,080円)"
+        "ワイド 4-1 (◎-▲ Core) (4,760円)"
       ]
     },
     {
-      "date": "2026-11-23",
-      "mode": "jra",
+      "date": "2026-11-27",
+      "mode": "nar",
       "rank": "A",
       "isGraded": false,
       "ai": false,
-      "race": "福島6R 2歳未勝利",
+      "race": "浦和12R 安全・あんしん信州...(B3C1)",
       "status": "❌ 不的中 回収率0.0%",
       "roi": 0.0,
       "returnYen": 0,
       "investedYen": 10000,
       "isHit": false,
       "hits": []
-    },
-    {
-      "date": "2026-11-23",
-      "mode": "jra",
-      "rank": "S",
-      "isGraded": false,
-      "ai": false,
-      "race": "福島8R 3歳以上1勝クラス",
-      "status": "🎯 的中 払戻8,060円 (回収率80.6% / -1,940円)",
-      "roi": 80.6,
-      "returnYen": 8060,
-      "investedYen": 10000,
-      "isHit": true,
-      "hits": [
-        "ワイド 14-11 (◎-☆ 強制Core) (8,060円)"
-      ]
-    },
-    {
-      "date": "2026-11-23",
-      "mode": "jra",
-      "rank": "S",
-      "isGraded": false,
-      "ai": false,
-      "race": "福島9R 磐梯山特別",
-      "status": "🎯 的中 払戻8,100円 (回収率81.0% / -1,900円)",
-      "roi": 81.0,
-      "returnYen": 8100,
-      "investedYen": 10000,
-      "isHit": true,
-      "hits": [
-        "ワイド 15-13 (◯-▲ タテ目防衛) (8,100円)"
-      ]
-    },
-    {
-      "date": "2026-11-23",
-      "mode": "jra",
-      "rank": "S",
-      "isGraded": false,
-      "ai": false,
-      "race": "福島10R 五色沼特別",
-      "status": "❌ 不的中 回収率0.0%",
-      "roi": 0.0,
-      "returnYen": 0,
-      "investedYen": 10000,
-      "isHit": false,
-      "hits": []
-    },
-    {
-      "date": "2026-11-22",
-      "mode": "jra",
-      "rank": "S",
-      "isGraded": false,
-      "ai": false,
-      "race": "東京1R 2歳未勝利",
-      "status": "❌ 不的中 回収率0.0%",
-      "roi": 0.0,
-      "returnYen": 0,
-      "investedYen": 10000,
-      "isHit": false,
-      "hits": []
-    },
-    {
-      "date": "2026-11-22",
-      "mode": "jra",
-      "rank": "S",
-      "isGraded": false,
-      "ai": false,
-      "race": "東京2R 2歳未勝利",
-      "status": "🎯 的中 払戻12,390円 (回収率123.9% / +2,390円)",
-      "roi": 123.9,
-      "returnYen": 12390,
-      "investedYen": 10000,
-      "isHit": true,
-      "hits": [
-        "ワイド 12-13 (◎-◯ 2点Core) (7,380円)",
-        "単勝 13 (◯ アラータス 逆転Alpha) (2,940円)",
-        "馬連 12-13 (◎-◯ Alpha) (2,070円)"
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "mode": "jra",
-      "rank": "A",
-      "isGraded": false,
-      "ai": true,
-      "race": "東京11R 霜月S",
-      "status": "🎯 的中 払戻12,950円 (回収率129.5% / +2,950円)",
-      "roi": 129.5,
-      "returnYen": 12950,
-      "investedYen": 10000,
-      "isHit": true,
-      "hits": [
-        "ワイド 6-5 (◎-◯ Core) (12,950円)"
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "mode": "jra",
-      "rank": "S",
-      "isGraded": false,
-      "ai": false,
-      "race": "京都3R 2歳未勝利",
-      "status": "🎯 的中 払戻9,750円 (回収率97.5% / -250円)",
-      "roi": 97.5,
-      "returnYen": 9750,
-      "investedYen": 10000,
-      "isHit": true,
-      "hits": [
-        "ワイド 5-4 (◎-▲ 2点Core) (6,000円)",
-        "単勝 5 (◎ メイショウジェード 本線保護) (1,200円)",
-        "馬連 5-4 (◎-▲ Alpha) (2,170円)",
-        "3連複F (380円)"
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "mode": "jra",
-      "rank": "New",
-      "isGraded": false,
-      "ai": false,
-      "race": "京都5R 2歳新馬",
-      "status": "🎯 的中 払戻20,590円 (回収率205.9% / +10,590円)",
-      "roi": 205.9,
-      "returnYen": 20590,
-      "investedYen": 10000,
-      "isHit": true,
-      "hits": [
-        "ワイド 9-11 (◎-▲ 2点Core) (11,700円)",
-        "単勝 2 (◯ アルデオリエンス 逆転Alpha) (2,320円)",
-        "馬連 9-2 (◎-◯ Alpha) (5,580円)",
-        "3連複F (990円)"
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "mode": "jra",
-      "rank": "S",
-      "isGraded": false,
-      "ai": false,
-      "race": "京都12R 醍醐S",
-      "status": "🎯 的中 払戻14,640円 (回収率146.4% / +4,640円)",
-      "roi": 146.4,
-      "returnYen": 14640,
-      "investedYen": 10000,
-      "isHit": true,
-      "hits": [
-        "ワイド 11-12 (◎-▲ 2点Core) (13,440円)",
-        "単勝 11 (◎ ルージュスプリヤ 本線保護) (1,200円)"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "mode": "jra",
-      "rank": "New",
-      "isGraded": false,
-      "ai": false,
-      "race": "京都5R 2歳新馬",
-      "status": "🎯 的中 払戻19,300円 (回収率193.0% / +9,300円)",
-      "roi": 193.0,
-      "returnYen": 19300,
-      "investedYen": 10000,
-      "isHit": true,
-      "hits": [
-        "ワイド 10-16 (◎-☆ 2点Core) (17,940円)",
-        "単勝 10 (◎ アウダチェ 本線保護) (1,360円)"
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "mode": "jra",
-      "rank": "S",
-      "isGraded": false,
-      "ai": false,
-      "race": "京都10R 比叡S",
-      "status": "🎯 的中 払戻18,320円 (回収率183.2% / +8,320円)",
-      "roi": 183.2,
-      "returnYen": 18320,
-      "investedYen": 10000,
-      "isHit": true,
-      "hits": [
-        "ワイド 7-5 (◎-☆ 強制Core) (14,960円)",
-        "単勝 7 (◎ ロードフィレール 本線保護) (3,360円)"
-      ]
     }
   ]
 }

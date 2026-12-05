@@ -173,7 +173,7 @@
       "postTime": "15:40",
       "isNew": false,
       "isGraded": false,
-      "rank": "Pass",
+      "rank": "A",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -472,7 +472,6 @@
       "coreSyntheticOdds": 0.94,
       "avgCoreWide": 3.0,
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(合成0.94倍/平均W 3.0倍)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -885,7 +884,7 @@
       "consistentR": 0
     }
   ],
-  "engineVer": "v12.0-neon",
+  "engineVer": "v12.1-neon",
   "aiPlan": "JRA:plan2_neon(Neon統一) / NAR:無料枠",
   "updatedAt": "2026-12-05 01:59 JST"
 }

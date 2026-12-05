@@ -467,7 +467,7 @@
       "postTime": "10:20",
       "isNew": false,
       "isGraded": false,
-      "rank": "Pass",
+      "rank": "S",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -817,13 +817,12 @@
       "coreSyntheticOdds": 1.09,
       "avgCoreWide": 5.28,
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(合成1.09倍/平均W 5.28倍)",
-      "investedYen": 0,
+      "investedYen": 10000,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
-      "evalDone": false,
+      "evalDone": true,
       "actualTop3": [
         {
           "rank": "1",
@@ -908,7 +907,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (Core低配当圧縮(合成1.09倍/平均W 5.28倍))"
+      "resultStatus": "❌ 不的中 回収率0.0%"
     },
     {
       "raceId": "202605050903",
@@ -1833,7 +1832,7 @@
       "postTime": "12:45",
       "isNew": true,
       "isGraded": false,
-      "rank": "Pass",
+      "rank": "New",
       "skill": "app-bayesian-make-debut",
       "predicted": true,
       "aiPredicted": false,
@@ -2103,13 +2102,15 @@
       "coreSyntheticOdds": 0.96,
       "avgCoreWide": 4.65,
       "pivotType": "Pass",
-      "passReason": "新馬低配当圧縮(合成0.96倍/平均W 4.65倍)",
-      "investedYen": 0,
-      "returnYen": 0,
-      "actualRoi": 0.0,
-      "isHit": false,
-      "hitTickets": [],
-      "evalDone": false,
+      "investedYen": 10000,
+      "returnYen": 5880,
+      "actualRoi": 58.8,
+      "isHit": true,
+      "hitTickets": [
+        "ワイド 10-7 (◎-◯ Core) (4,830円)",
+        "3連複F (1,050円)"
+      ],
+      "evalDone": true,
       "actualTop3": [
         {
           "rank": "1",
@@ -2194,7 +2195,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (新馬低配当圧縮(合成0.96倍/平均W 4.65倍))"
+      "resultStatus": "🎯 的中 払戻5,880円 (回収率58.8% / -4,120円)"
     },
     {
       "raceId": "202605050907",
@@ -2557,7 +2558,7 @@
       "coreSyntheticOdds": 2.3,
       "avgCoreWide": 9.65,
       "pivotType": "Pass",
-      "passReason": "◎オッズ5.6倍が上位軸適正帯(1.4-4.0)外",
+      "passReason": "◎オッズ5.6倍(2人気)が上位軸適正帯外",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -2648,7 +2649,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (◎オッズ5.6倍が上位軸適正帯(1.4-4.0)外)"
+      "resultStatus": "💤 見送りPass (◎オッズ5.6倍(2人気)が上位軸適正帯外)"
     },
     {
       "raceId": "202605050908",
@@ -3107,7 +3108,7 @@
       "postTime": "14:15",
       "isNew": false,
       "isGraded": false,
-      "rank": "A",
+      "rank": "S",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -3847,7 +3848,7 @@
       "coreSyntheticOdds": 1.18,
       "avgCoreWide": 6.12,
       "pivotType": "Pass",
-      "passReason": "◎オッズ6.4倍が上位軸適正帯(1.4-4.0)外",
+      "passReason": "◎オッズ6.4倍(3人気)が上位軸適正帯外",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -3938,7 +3939,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (◎オッズ6.4倍が上位軸適正帯(1.4-4.0)外)"
+      "resultStatus": "💤 見送りPass (◎オッズ6.4倍(3人気)が上位軸適正帯外)"
     },
     {
       "raceId": "202605050911",
@@ -4787,7 +4788,7 @@
       "coreSyntheticOdds": 1.7,
       "avgCoreWide": 15.7,
       "pivotType": "Pass",
-      "passReason": "◎オッズ5.0倍が上位軸適正帯(1.4-4.0)外",
+      "passReason": "混戦カオス(M3 32.5%<33%)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -4878,7 +4879,7 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (◎オッズ5.0倍が上位軸適正帯(1.4-4.0)外)"
+      "resultStatus": "💤 見送りPass (混戦カオス(M3 32.5%<33%))"
     }
   ],
   "multiLeg": {
@@ -5445,7 +5446,7 @@
       "consistentR": 11
     }
   ],
-  "engineVer": "v12.0-neon",
+  "engineVer": "v12.1-neon",
   "aiPlan": "JRA:plan2_neon(Neon統一) / NAR:無料枠",
   "updatedAt": "2026-12-05 01:59 JST"
 }

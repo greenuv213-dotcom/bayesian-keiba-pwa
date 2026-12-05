@@ -669,7 +669,7 @@
       "name": "2歳未勝利",
       "surfaceDist": "芝1400m",
       "postTime": "10:50",
-      "rank": "Pass",
+      "rank": "S",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -1001,13 +1001,15 @@
           }
         ]
       },
-      "investedYen": 0,
-      "returnYen": 0,
-      "actualRoi": 0.0,
-      "isHit": false,
-      "hitTickets": [],
-      "evalDone": false,
-      "resultStatus": "💤 見送りPass (Core低配当圧縮(合成0.9倍/平均W 3.9倍))",
+      "investedYen": 10000,
+      "returnYen": 14800,
+      "actualRoi": 148.0,
+      "isHit": true,
+      "hitTickets": [
+        "ワイド 10-18 (◯-▲ タテ目防衛) (14,800円)"
+      ],
+      "evalDone": true,
+      "resultStatus": "🎯 的中 払戻14,800円 (回収率148.0% / +4,800円)",
       "isGraded": false,
       "m3": 47.9,
       "coreSyntheticOdds": 0.9,
@@ -1038,8 +1040,7 @@
         "singleLongshotCapPct": 0.3
       },
       "strategyProfile": "v12_balanced_roi",
-      "avgCoreWide": 3.9,
-      "passReason": "Core低配当圧縮(合成0.9倍/平均W 3.9倍)"
+      "avgCoreWide": 3.9
     },
     {
       "raceId": "202605050504",
@@ -1050,7 +1051,7 @@
       "name": "2歳新馬",
       "surfaceDist": "ダ1600m",
       "postTime": "11:20",
-      "rank": "Pass",
+      "rank": "New",
       "skill": "app-bayesian-make-debut",
       "predicted": true,
       "aiPredicted": false,
@@ -1304,13 +1305,13 @@
           }
         ]
       },
-      "investedYen": 0,
+      "investedYen": 10000,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
-      "evalDone": false,
-      "resultStatus": "💤 見送りPass (新馬低配当圧縮(合成0.83倍/平均W 3.43倍))",
+      "evalDone": true,
+      "resultStatus": "❌ 不的中 回収率0.0%",
       "isGraded": false,
       "m3": 46.7,
       "coreSyntheticOdds": 0.83,
@@ -1341,8 +1342,7 @@
         "singleLongshotCapPct": 0.3
       },
       "strategyProfile": "v12_balanced_roi",
-      "avgCoreWide": 3.43,
-      "passReason": "新馬低配当圧縮(合成0.83倍/平均W 3.43倍)"
+      "avgCoreWide": 3.43
     },
     {
       "raceId": "202605050505",
@@ -1353,7 +1353,7 @@
       "name": "2歳新馬",
       "surfaceDist": "芝2000m",
       "postTime": "12:10",
-      "rank": "Pass",
+      "rank": "New",
       "skill": "app-bayesian-make-debut",
       "predicted": true,
       "aiPredicted": false,
@@ -1546,13 +1546,13 @@
         "umatan": [],
         "sanrenpuku": []
       },
-      "investedYen": 0,
+      "investedYen": 10000,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
-      "evalDone": false,
-      "resultStatus": "💤 見送りPass (新馬低配当圧縮(合成0.83倍/平均W 2.7倍))",
+      "evalDone": true,
+      "resultStatus": "❌ 不的中 回収率0.0%",
       "isGraded": false,
       "m3": 60.9,
       "coreSyntheticOdds": 0.83,
@@ -1579,8 +1579,7 @@
         "singleLongshotCapPct": 0.3
       },
       "strategyProfile": "v12_balanced_roi",
-      "avgCoreWide": 2.7,
-      "passReason": "新馬低配当圧縮(合成0.83倍/平均W 2.7倍)"
+      "avgCoreWide": 2.7
     },
     {
       "raceId": "202605050506",
@@ -1591,7 +1590,7 @@
       "name": "2歳新馬",
       "surfaceDist": "ダ1400m",
       "postTime": "12:40",
-      "rank": "Pass",
+      "rank": "New",
       "skill": "app-bayesian-make-debut",
       "predicted": true,
       "aiPredicted": true,
@@ -1899,13 +1898,13 @@
           }
         ]
       },
-      "investedYen": 0,
+      "investedYen": 10000,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
-      "evalDone": false,
-      "resultStatus": "💤 見送りPass (新馬◎オッズ5.1倍が適正軸帯(1.2-4.5)外)",
+      "evalDone": true,
+      "resultStatus": "❌ 不的中 回収率0.0%",
       "isGraded": false,
       "m3": 50.5,
       "coreSyntheticOdds": 1.23,
@@ -1935,8 +1934,7 @@
         "singleLongshotCapPct": 0.3
       },
       "strategyProfile": "v12_balanced_roi",
-      "avgCoreWide": 5.58,
-      "passReason": "新馬◎オッズ5.1倍が適正軸帯(1.2-4.5)外"
+      "avgCoreWide": 5.58
     },
     {
       "raceId": "202605050507",
@@ -1947,7 +1945,7 @@
       "name": "3歳以上1勝クラス",
       "surfaceDist": "ダ2100m",
       "postTime": "13:10",
-      "rank": "Pass",
+      "rank": "S",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -2253,13 +2251,15 @@
           }
         ]
       },
-      "investedYen": 0,
-      "returnYen": 0,
-      "actualRoi": 0.0,
-      "isHit": false,
-      "hitTickets": [],
-      "evalDone": false,
-      "resultStatus": "💤 見送りPass (Core低配当圧縮(合成0.94倍/平均W 3.88倍))",
+      "investedYen": 10000,
+      "returnYen": 2940,
+      "actualRoi": 29.4,
+      "isHit": true,
+      "hitTickets": [
+        "単勝 9 (◎ モデレートゲイル 本線保護) (2,940円)"
+      ],
+      "evalDone": true,
+      "resultStatus": "🎯 的中 払戻2,940円 (回収率29.4% / -7,060円)",
       "isGraded": false,
       "m3": 45.1,
       "coreSyntheticOdds": 0.94,
@@ -2282,7 +2282,6 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(合成0.94倍/平均W 3.88倍)",
       "maxEv": 0.75,
       "portfolioRules": {
         "coreRatio": 0.62,
@@ -2614,7 +2613,7 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (◎オッズ5.8倍が上位軸適正帯(1.4-4.0)外)",
+      "resultStatus": "💤 見送りPass (◎オッズ5.8倍(3人気)が上位軸適正帯外)",
       "isGraded": false,
       "m3": 46.1,
       "coreSyntheticOdds": 0.91,
@@ -2646,7 +2645,7 @@
       },
       "strategyProfile": "v12_balanced_roi",
       "avgCoreWide": 3.77,
-      "passReason": "◎オッズ5.8倍が上位軸適正帯(1.4-4.0)外"
+      "passReason": "◎オッズ5.8倍(3人気)が上位軸適正帯外"
     },
     {
       "raceId": "202605050509",
@@ -2657,7 +2656,7 @@
       "name": "赤松賞",
       "surfaceDist": "芝1600m",
       "postTime": "14:10",
-      "rank": "Pass",
+      "rank": "A",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": true,
@@ -2874,13 +2873,16 @@
           }
         ]
       },
-      "investedYen": 0,
-      "returnYen": 0,
-      "actualRoi": 0.0,
-      "isHit": false,
-      "hitTickets": [],
-      "evalDone": false,
-      "resultStatus": "💤 見送りPass (◎オッズ4.7倍が上位軸適正帯(1.4-4.0)外)",
+      "investedYen": 10000,
+      "returnYen": 15320,
+      "actualRoi": 153.2,
+      "isHit": true,
+      "hitTickets": [
+        "ワイド 8-2 (◎-◯ Core) (10,880円)",
+        "3連複F (4,440円)"
+      ],
+      "evalDone": true,
+      "resultStatus": "🎯 的中 払戻15,320円 (回収率153.2% / +5,320円)",
       "isGraded": false,
       "m3": 62.0,
       "coreSyntheticOdds": 0.74,
@@ -2902,7 +2904,6 @@
           5
         ]
       ],
-      "passReason": "◎オッズ4.7倍が上位軸適正帯(1.4-4.0)外",
       "maxEv": 1.13,
       "portfolioRules": {
         "coreRatio": 0.62,
@@ -2922,7 +2923,7 @@
       "name": "秋色S",
       "surfaceDist": "芝1600m",
       "postTime": "14:45",
-      "rank": "Pass",
+      "rank": "S",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": true,
@@ -3268,13 +3269,13 @@
           }
         ]
       },
-      "investedYen": 0,
+      "investedYen": 10000,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
-      "evalDone": false,
-      "resultStatus": "💤 見送りPass (Core低配当圧縮(合成1.03倍/平均W 4.9倍))",
+      "evalDone": true,
+      "resultStatus": "❌ 不的中 回収率0.0%",
       "isGraded": false,
       "m3": 50.4,
       "coreSyntheticOdds": 1.03,
@@ -3305,8 +3306,7 @@
         "singleLongshotCapPct": 0.3
       },
       "strategyProfile": "v12_balanced_roi",
-      "avgCoreWide": 4.9,
-      "passReason": "Core低配当圧縮(合成1.03倍/平均W 4.9倍)"
+      "avgCoreWide": 4.9
     },
     {
       "raceId": "202605050511",
@@ -3317,7 +3317,7 @@
       "name": "霜月S",
       "surfaceDist": "ダ1400m",
       "postTime": "15:20",
-      "rank": "A",
+      "rank": "S",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": true,
@@ -3726,7 +3726,7 @@
       "name": "3歳以上2勝クラス",
       "surfaceDist": "芝1400m",
       "postTime": "16:05",
-      "rank": "Pass",
+      "rank": "S",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -4193,17 +4193,19 @@
           }
         ]
       },
-      "investedYen": 0,
-      "returnYen": 0,
-      "actualRoi": 0.0,
-      "isHit": false,
-      "hitTickets": [],
-      "evalDone": false,
-      "resultStatus": "💤 見送りPass (◎オッズ4.7倍が上位軸適正帯(1.4-4.0)外)",
+      "investedYen": 10000,
+      "returnYen": 12050,
+      "actualRoi": 120.5,
+      "isHit": true,
+      "hitTickets": [
+        "ワイド 12-13 (◯-▲ タテ目防衛) (6,900円)",
+        "3連複F (5,150円)"
+      ],
+      "evalDone": true,
+      "resultStatus": "🎯 的中 払戻12,050円 (回収率120.5% / +2,050円)",
       "isGraded": false,
       "coreSyntheticOdds": 1.03,
       "pivotType": "Pass",
-      "passReason": "◎オッズ4.7倍が上位軸適正帯(1.4-4.0)外",
       "maxEv": 0.64,
       "avgCoreWide": 4.2
     },
@@ -4476,7 +4478,7 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (Core低配当圧縮(合成0.61倍/平均W 2.55倍))",
+      "resultStatus": "💤 見送りPass (Core低配当圧縮(4点合成0.61倍/平均W 2.55倍))",
       "isGraded": false,
       "m3": 64.6,
       "coreSyntheticOdds": 0.61,
@@ -4499,7 +4501,7 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(合成0.61倍/平均W 2.55倍)",
+      "passReason": "Core低配当圧縮(4点合成0.61倍/平均W 2.55倍)",
       "maxEv": 0.79,
       "portfolioRules": {
         "coreRatio": 0.62,
@@ -4519,7 +4521,7 @@
       "name": "2歳未勝利",
       "surfaceDist": "ダ1200m",
       "postTime": "10:35",
-      "rank": "Pass",
+      "rank": "S",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -4786,13 +4788,15 @@
           }
         ]
       },
-      "investedYen": 0,
-      "returnYen": 0,
-      "actualRoi": 0.0,
-      "isHit": false,
-      "hitTickets": [],
-      "evalDone": false,
-      "resultStatus": "💤 見送りPass (Core低配当圧縮(合成1.42倍/平均W 2.85倍))",
+      "investedYen": 10000,
+      "returnYen": 9300,
+      "actualRoi": 93.0,
+      "isHit": true,
+      "hitTickets": [
+        "ワイド 10-9 (◎-☆ 2点Core) (9,300円)"
+      ],
+      "evalDone": true,
+      "resultStatus": "🎯 的中 払戻9,300円 (回収率93.0% / -700円)",
       "isGraded": false,
       "m3": 58.2,
       "coreSyntheticOdds": 1.42,
@@ -4815,7 +4819,6 @@
       },
       "strategyProfile": "v12_balanced_roi",
       "pivotType": "Pass",
-      "passReason": "Core低配当圧縮(合成1.42倍/平均W 2.85倍)",
       "avgCoreWide": 2.85
     },
     {
@@ -5087,7 +5090,7 @@
       "name": "2歳新馬",
       "surfaceDist": "ダ1800m",
       "postTime": "11:35",
-      "rank": "Pass",
+      "rank": "New",
       "skill": "app-bayesian-make-debut",
       "predicted": true,
       "aiPredicted": false,
@@ -5315,13 +5318,16 @@
           }
         ]
       },
-      "investedYen": 0,
-      "returnYen": 0,
-      "actualRoi": 0.0,
-      "isHit": false,
-      "hitTickets": [],
-      "evalDone": false,
-      "resultStatus": "💤 見送りPass (新馬低配当圧縮(合成0.8倍/平均W 3.25倍))",
+      "investedYen": 10000,
+      "returnYen": 6290,
+      "actualRoi": 62.9,
+      "isHit": true,
+      "hitTickets": [
+        "ワイド 6-1 (◯-▲ タテ目防衛) (5,400円)",
+        "3連複F (890円)"
+      ],
+      "evalDone": true,
+      "resultStatus": "🎯 的中 払戻6,290円 (回収率62.9% / -3,710円)",
       "isGraded": false,
       "m3": 49.1,
       "coreSyntheticOdds": 0.8,
@@ -5344,7 +5350,6 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "新馬低配当圧縮(合成0.8倍/平均W 3.25倍)",
       "maxEv": 0.77,
       "portfolioRules": {
         "coreRatio": 0.62,
@@ -5662,7 +5667,7 @@
       "name": "3歳以上1勝クラス",
       "surfaceDist": "ダ1200m",
       "postTime": "12:55",
-      "rank": "Pass",
+      "rank": "S",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -5968,13 +5973,17 @@
           }
         ]
       },
-      "investedYen": 0,
-      "returnYen": 0,
-      "actualRoi": 0.0,
-      "isHit": false,
-      "hitTickets": [],
-      "evalDone": false,
-      "resultStatus": "💤 見送りPass (◎オッズ4.3倍が上位軸適正帯(1.4-4.0)外)",
+      "investedYen": 10000,
+      "returnYen": 11670,
+      "actualRoi": 116.7,
+      "isHit": true,
+      "hitTickets": [
+        "ワイド 4-16 (◎-◯ Core) (4,590円)",
+        "馬連 4-16 (◎-◯ Alpha) (5,310円)",
+        "3連複F (1,770円)"
+      ],
+      "evalDone": true,
+      "resultStatus": "🎯 的中 払戻11,670円 (回収率116.7% / +1,670円)",
       "isGraded": false,
       "m3": 42.7,
       "coreSyntheticOdds": 0.87,
@@ -5997,7 +6006,6 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "◎オッズ4.3倍が上位軸適正帯(1.4-4.0)外",
       "maxEv": 0.77,
       "portfolioRules": {
         "coreRatio": 0.62,
@@ -6355,7 +6363,7 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (◎オッズ6.8倍が上位軸適正帯(1.4-4.0)外)",
+      "resultStatus": "💤 見送りPass (◎オッズ6.8倍(2人気)が上位軸適正帯外)",
       "isGraded": false,
       "m3": 31.2,
       "coreSyntheticOdds": 1.31,
@@ -6378,7 +6386,7 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "◎オッズ6.8倍が上位軸適正帯(1.4-4.0)外",
+      "passReason": "◎オッズ6.8倍(2人気)が上位軸適正帯外",
       "maxEv": 0.96,
       "portfolioRules": {
         "coreRatio": 0.62,
@@ -6398,7 +6406,7 @@
       "name": "3歳以上2勝クラス",
       "surfaceDist": "ダ1800m",
       "postTime": "13:55",
-      "rank": "Pass",
+      "rank": "A",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -6626,13 +6634,18 @@
           }
         ]
       },
-      "investedYen": 0,
-      "returnYen": 0,
-      "actualRoi": 0.0,
-      "isHit": false,
-      "hitTickets": [],
-      "evalDone": false,
-      "resultStatus": "💤 見送りPass (Core低配当圧縮(合成0.83倍/平均W 2.53倍))",
+      "investedYen": 10000,
+      "returnYen": 15750,
+      "actualRoi": 157.5,
+      "isHit": true,
+      "hitTickets": [
+        "ワイド 2-10 (◎-◯ 3点Core) (9,600円)",
+        "ワイド 2-7 (◎-☆ 3点Core) (3,600円)",
+        "単勝 2 (◎ スカイストライプス 本線保護) (1,360円)",
+        "3連複F (1,190円)"
+      ],
+      "evalDone": true,
+      "resultStatus": "🎯 的中 払戻15,750円 (回収率157.5% / +5,750円)",
       "isGraded": false,
       "m3": 59.6,
       "coreSyntheticOdds": 0.83,
@@ -6659,8 +6672,7 @@
       },
       "strategyProfile": "v12_balanced_roi",
       "pivotType": "Pass",
-      "avgCoreWide": 2.53,
-      "passReason": "Core低配当圧縮(合成0.83倍/平均W 2.53倍)"
+      "avgCoreWide": 2.53
     },
     {
       "raceId": "202608050609",
@@ -6958,7 +6970,7 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (◎オッズ6.8倍が上位軸適正帯(1.4-4.0)外)",
+      "resultStatus": "💤 見送りPass (◎オッズ6.8倍(3人気)が上位軸適正帯外)",
       "isGraded": false,
       "m3": 48.6,
       "coreSyntheticOdds": 0.88,
@@ -6981,7 +6993,7 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "◎オッズ6.8倍が上位軸適正帯(1.4-4.0)外",
+      "passReason": "◎オッズ6.8倍(3人気)が上位軸適正帯外",
       "maxEv": 1.28,
       "portfolioRules": {
         "coreRatio": 0.62,
@@ -7319,7 +7331,7 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (◎オッズ8.1倍が上位軸適正帯(1.4-4.0)外)",
+      "resultStatus": "💤 見送りPass (◎オッズ8.1倍(3人気)が上位軸適正帯外)",
       "isGraded": false,
       "m3": 45.6,
       "coreSyntheticOdds": 2.42,
@@ -7351,7 +7363,7 @@
       "strategyProfile": "v12_balanced_roi",
       "avgCoreWide": 11.95,
       "pivotType": "Pass",
-      "passReason": "◎オッズ8.1倍が上位軸適正帯(1.4-4.0)外"
+      "passReason": "◎オッズ8.1倍(3人気)が上位軸適正帯外"
     },
     {
       "raceId": "202608050611",
@@ -7766,7 +7778,7 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (◎オッズ5.7倍が上位軸適正帯(1.4-4.0)外)",
+      "resultStatus": "💤 見送りPass (◎オッズ5.7倍(3人気)が上位軸適正帯外)",
       "isGraded": true,
       "m3": 45.8,
       "coreSyntheticOdds": 1.6,
@@ -7798,7 +7810,7 @@
       "strategyProfile": "v12_balanced_roi",
       "avgCoreWide": 6.8,
       "pivotType": "Pass",
-      "passReason": "◎オッズ5.7倍が上位軸適正帯(1.4-4.0)外"
+      "passReason": "◎オッズ5.7倍(3人気)が上位軸適正帯外"
     },
     {
       "raceId": "202608050612",
@@ -8746,5 +8758,5 @@
     "finishedLegs": 5
   },
   "updatedAt": "2026-11-23 22:26 JST",
-  "engineVer": "v12.0-neon"
+  "engineVer": "v12.1-neon"
 }
