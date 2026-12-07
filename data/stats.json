@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07 22:58 JST",
+  "updatedAt": "2026-12-08 01:33 JST",
   "aiPlan": "JRA:v12.3 ROI最大化 ／ NAR:無料枠稼働",
   "narFreeKeyActive": true,
   "all": {
@@ -7,8 +7,8 @@
     "hits": 12,
     "invest": 220000,
     "ret": 142410,
-    "passCount": 385,
-    "passSaved": 3850000,
+    "passCount": 395,
+    "passSaved": 3950000,
     "byRank": {
       "S": {
         "races": 10,
@@ -55,8 +55,8 @@
     "hits": 11,
     "invest": 190000,
     "ret": 124230,
-    "passCount": 205,
-    "passSaved": 2050000,
+    "passCount": 215,
+    "passSaved": 2150000,
     "byRank": {
       "S": {
         "races": 7,
