@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-07 02:08 JST",
+  "updatedAt": "2026-12-07 22:58 JST",
   "aiPlan": "JRA:v12.3 ROI最大化 ／ NAR:無料枠稼働",
   "narFreeKeyActive": true,
   "all": {
-    "races": 19,
-    "hits": 11,
-    "invest": 190000,
-    "ret": 136330,
-    "passCount": 376,
-    "passSaved": 3760000,
+    "races": 22,
+    "hits": 12,
+    "invest": 220000,
+    "ret": 142410,
+    "passCount": 385,
+    "passSaved": 3850000,
     "byRank": {
       "S": {
-        "races": 8,
+        "races": 10,
         "hits": 6,
-        "invest": 80000,
+        "invest": 100000,
         "ret": 93690
       },
       "A": {
-        "races": 9,
-        "hits": 4,
-        "invest": 90000,
-        "ret": 37140
+        "races": 10,
+        "hits": 5,
+        "invest": 100000,
+        "ret": 43220
       },
       "New": {
         "races": 2,
@@ -37,10 +37,10 @@
     },
     "bySource": {
       "ai": {
-        "races": 10,
-        "hits": 6,
-        "invest": 100000,
-        "ret": 83750
+        "races": 13,
+        "hits": 7,
+        "invest": 130000,
+        "ret": 89830
       },
       "baseline": {
         "races": 9,
@@ -51,12 +51,12 @@
     }
   },
   "jra": {
-    "races": 18,
-    "hits": 10,
-    "invest": 180000,
-    "ret": 118150,
-    "passCount": 196,
-    "passSaved": 1960000,
+    "races": 19,
+    "hits": 11,
+    "invest": 190000,
+    "ret": 124230,
+    "passCount": 205,
+    "passSaved": 2050000,
     "byRank": {
       "S": {
         "races": 7,
@@ -65,10 +65,10 @@
         "ret": 75510
       },
       "A": {
-        "races": 9,
-        "hits": 4,
-        "invest": 90000,
-        "ret": 37140
+        "races": 10,
+        "hits": 5,
+        "invest": 100000,
+        "ret": 43220
       },
       "New": {
         "races": 2,
@@ -85,10 +85,10 @@
     },
     "bySource": {
       "ai": {
-        "races": 10,
-        "hits": 6,
-        "invest": 100000,
-        "ret": 83750
+        "races": 11,
+        "hits": 7,
+        "invest": 110000,
+        "ret": 89830
       },
       "baseline": {
         "races": 8,
@@ -99,17 +99,17 @@
     }
   },
   "nar": {
-    "races": 1,
+    "races": 3,
     "hits": 1,
-    "invest": 10000,
+    "invest": 30000,
     "ret": 18180,
     "passCount": 180,
     "passSaved": 1800000,
     "byRank": {
       "S": {
-        "races": 1,
+        "races": 3,
         "hits": 1,
-        "invest": 10000,
+        "invest": 30000,
         "ret": 18180
       },
       "A": {
@@ -133,9 +133,9 @@
     },
     "bySource": {
       "ai": {
-        "races": 0,
+        "races": 2,
         "hits": 0,
-        "invest": 0,
+        "invest": 20000,
         "ret": 0
       },
       "baseline": {
@@ -147,6 +147,24 @@
     }
   },
   "dailyTrend": [
+    {
+      "date": "2026-12-07",
+      "mode": "nar",
+      "races": 2,
+      "hits": 0,
+      "invest": 20000,
+      "ret": 0,
+      "roi": 0.0
+    },
+    {
+      "date": "2026-12-06",
+      "mode": "jra",
+      "races": 1,
+      "hits": 1,
+      "invest": 10000,
+      "ret": 6080,
+      "roi": 60.8
+    },
     {
       "date": "2026-12-05",
       "mode": "jra",
@@ -203,6 +221,50 @@
     }
   ],
   "recentResults": [
+    {
+      "date": "2026-12-07",
+      "mode": "nar",
+      "rank": "S",
+      "isGraded": false,
+      "ai": true,
+      "race": "船橋9R タンザナイトスプリ...(B3)",
+      "status": "❌ 不不的中 回収率0.0%",
+      "roi": 0.0,
+      "returnYen": 0,
+      "investedYen": 10000,
+      "isHit": false,
+      "hits": []
+    },
+    {
+      "date": "2026-12-07",
+      "mode": "nar",
+      "rank": "S",
+      "isGraded": false,
+      "ai": true,
+      "race": "船橋12R 聡明叡智賞(C1)",
+      "status": "❌ 不不的中 回収率0.0%",
+      "roi": 0.0,
+      "returnYen": 0,
+      "investedYen": 10000,
+      "isHit": false,
+      "hits": []
+    },
+    {
+      "date": "2026-12-06",
+      "mode": "jra",
+      "rank": "A",
+      "isGraded": false,
+      "ai": true,
+      "race": "中山12R 3歳以上1勝クラス",
+      "status": "🎯 的中 払戻6,080円 (回収率60.8% / -3,920円)",
+      "roi": 60.8,
+      "returnYen": 6080,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 11-1 (◯-▲ タテ目防衛) (6,080円)"
+      ]
+    },
     {
       "date": "2026-12-05",
       "mode": "jra",
