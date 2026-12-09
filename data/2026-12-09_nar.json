@@ -270,7 +270,92 @@
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
-      "evalDone": false
+      "evalDone": false,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 8,
+          "num": 12,
+          "name": "ワンウェイ",
+          "odds": "4.7"
+        },
+        {
+          "rank": "2",
+          "waku": 3,
+          "num": 3,
+          "name": "トワイライトウェイ",
+          "odds": "22.4"
+        },
+        {
+          "rank": "3",
+          "waku": 2,
+          "num": 2,
+          "name": "エベリンテソーロ",
+          "odds": "15.3"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              12
+            ],
+            "pay": 470
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              3,
+              12
+            ],
+            "pay": 5230
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              3,
+              12
+            ],
+            "pay": 1580
+          },
+          {
+            "nums": [
+              2,
+              12
+            ],
+            "pay": 1060
+          },
+          {
+            "nums": [
+              2,
+              3
+            ],
+            "pay": 3440
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              12,
+              3
+            ],
+            "pay": 7580
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              2,
+              3,
+              12
+            ],
+            "pay": 13320
+          }
+        ]
+      },
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.66 < 0.85))"
     },
     {
       "raceId": "202643120910",
@@ -540,7 +625,92 @@
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
-      "evalDone": false
+      "evalDone": false,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 8,
+          "num": 11,
+          "name": "ラジエーション",
+          "odds": "2.9"
+        },
+        {
+          "rank": "2",
+          "waku": 4,
+          "num": 4,
+          "name": "クラウンブラヴォー",
+          "odds": "4.2"
+        },
+        {
+          "rank": "3",
+          "waku": 2,
+          "num": 2,
+          "name": "ビットコイン",
+          "odds": "8.2"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              11
+            ],
+            "pay": 290
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              4,
+              11
+            ],
+            "pay": 850
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              4,
+              11
+            ],
+            "pay": 350
+          },
+          {
+            "nums": [
+              2,
+              11
+            ],
+            "pay": 730
+          },
+          {
+            "nums": [
+              2,
+              4
+            ],
+            "pay": 440
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              11,
+              4
+            ],
+            "pay": 1320
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              2,
+              4,
+              11
+            ],
+            "pay": 1930
+          }
+        ]
+      },
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.59 < 0.85))"
     },
     {
       "raceId": "202643120911",
@@ -806,7 +976,7 @@
       ],
       "wR": 0.66,
       "hasLiveOdds": true,
-      "m3": 40.3,
+      "m3": 46.3,
       "coreConnections": [
         [
           13,
@@ -844,7 +1014,92 @@
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
-      "evalDone": false
+      "evalDone": false,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 8,
+          "num": 13,
+          "name": "ハーフブルー",
+          "odds": "2.9"
+        },
+        {
+          "rank": "2",
+          "waku": 5,
+          "num": 7,
+          "name": "ギガース",
+          "odds": "7.4"
+        },
+        {
+          "rank": "3",
+          "waku": 3,
+          "num": 4,
+          "name": "ストライクオン",
+          "odds": "17.7"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              13
+            ],
+            "pay": 290
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              7,
+              13
+            ],
+            "pay": 1780
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              7,
+              13
+            ],
+            "pay": 730
+          },
+          {
+            "nums": [
+              4,
+              13
+            ],
+            "pay": 1560
+          },
+          {
+            "nums": [
+              4,
+              7
+            ],
+            "pay": 2240
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              13,
+              7
+            ],
+            "pay": 3000
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              4,
+              7,
+              13
+            ],
+            "pay": 15530
+          }
+        ]
+      },
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.62 < 0.85))"
     },
     {
       "raceId": "202643120912",
@@ -1123,7 +1378,92 @@
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
-      "evalDone": false
+      "evalDone": false,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 4,
+          "num": 5,
+          "name": "ミルフルール",
+          "odds": "1.4"
+        },
+        {
+          "rank": "2",
+          "waku": 3,
+          "num": 3,
+          "name": "フィレタン",
+          "odds": "47.8"
+        },
+        {
+          "rank": "3",
+          "waku": 6,
+          "num": 8,
+          "name": "チェルカトローヴァ",
+          "odds": "52.7"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              5
+            ],
+            "pay": 140
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              3,
+              5
+            ],
+            "pay": 1890
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              3,
+              5
+            ],
+            "pay": 780
+          },
+          {
+            "nums": [
+              5,
+              8
+            ],
+            "pay": 700
+          },
+          {
+            "nums": [
+              3,
+              8
+            ],
+            "pay": 7100
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              5,
+              3
+            ],
+            "pay": 2930
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              3,
+              5,
+              8
+            ],
+            "pay": 12350
+          }
+        ]
+      },
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.6 < 0.85))"
     },
     {
       "raceId": "202650120911",
@@ -1376,7 +1716,92 @@
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
-      "evalDone": false
+      "evalDone": false,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 6,
+          "num": 6,
+          "name": "エイシンレオ",
+          "odds": "9.8"
+        },
+        {
+          "rank": "2",
+          "waku": 8,
+          "num": 11,
+          "name": "ダンテバローズ",
+          "odds": "1.8"
+        },
+        {
+          "rank": "3",
+          "waku": 8,
+          "num": 10,
+          "name": "ゴッドフェンサー",
+          "odds": "8.5"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              6
+            ],
+            "pay": 980
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              6,
+              11
+            ],
+            "pay": 1060
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              6,
+              11
+            ],
+            "pay": 330
+          },
+          {
+            "nums": [
+              6,
+              10
+            ],
+            "pay": 690
+          },
+          {
+            "nums": [
+              10,
+              11
+            ],
+            "pay": 280
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              6,
+              11
+            ],
+            "pay": 3270
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              6,
+              10,
+              11
+            ],
+            "pay": 1740
+          }
+        ]
+      },
+      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.63 < 0.85))"
     }
   ],
   "multiLeg": {
@@ -1461,7 +1886,37 @@
             "odds": 14.5,
             "note": "F:0.2s差実績(H:巻き返し)"
           }
-        ]
+        ],
+        "actualTop3": [
+          {
+            "rank": "1",
+            "waku": 8,
+            "num": 11,
+            "name": "ラジエーション",
+            "odds": "2.9"
+          },
+          {
+            "rank": "2",
+            "waku": 4,
+            "num": 4,
+            "name": "クラウンブラヴォー",
+            "odds": "4.2"
+          },
+          {
+            "rank": "3",
+            "waku": 2,
+            "num": 2,
+            "name": "ビットコイン",
+            "odds": "8.2"
+          }
+        ],
+        "actualWinner": {
+          "rank": "1",
+          "waku": 8,
+          "num": 11,
+          "name": "ラジエーション",
+          "odds": "2.9"
+        }
       },
       {
         "leg": 2,
@@ -1537,7 +1992,37 @@
             "odds": 12.2,
             "note": "F:父:パイロ/母父:ウ(H:血統適性)"
           }
-        ]
+        ],
+        "actualTop3": [
+          {
+            "rank": "1",
+            "waku": 8,
+            "num": 13,
+            "name": "ハーフブルー",
+            "odds": "2.9"
+          },
+          {
+            "rank": "2",
+            "waku": 5,
+            "num": 7,
+            "name": "ギガース",
+            "odds": "7.4"
+          },
+          {
+            "rank": "3",
+            "waku": 3,
+            "num": 4,
+            "name": "ストライクオン",
+            "odds": "17.7"
+          }
+        ],
+        "actualWinner": {
+          "rank": "1",
+          "waku": 8,
+          "num": 13,
+          "name": "ハーフブルー",
+          "odds": "2.9"
+        }
       },
       {
         "leg": 3,
@@ -1613,7 +2098,37 @@
             "odds": 31.9,
             "note": "F:3枠・近走平均7.5着"
           }
-        ]
+        ],
+        "actualTop3": [
+          {
+            "rank": "1",
+            "waku": 4,
+            "num": 5,
+            "name": "ミルフルール",
+            "odds": "1.4"
+          },
+          {
+            "rank": "2",
+            "waku": 3,
+            "num": 3,
+            "name": "フィレタン",
+            "odds": "47.8"
+          },
+          {
+            "rank": "3",
+            "waku": 6,
+            "num": 8,
+            "name": "チェルカトローヴァ",
+            "odds": "52.7"
+          }
+        ],
+        "actualWinner": {
+          "rank": "1",
+          "waku": 4,
+          "num": 5,
+          "name": "ミルフルール",
+          "odds": "1.4"
+        }
       }
     ],
     "hedges": [
@@ -1632,23 +2147,23 @@
         "hedge100k": 10900
       }
     ],
-    "finishedLegs": 0
+    "finishedLegs": 3
   },
   "trackBiases": [
     {
       "venue": "園田",
       "surf": "v12.3 (NAR:free)",
-      "trend": "園田[ダ]: 前半確定なし（標準バイアス）",
-      "consistentR": 0
+      "trend": "園田[ダ](1R参考・3R未満)：内0/外1",
+      "consistentR": 1
     },
     {
       "venue": "船橋",
       "surf": "v12.3 (NAR:free)",
-      "trend": "船橋[ダ]: 前半確定なし（標準バイアス）",
-      "consistentR": 0
+      "trend": "船橋[ダ](4R一致検証済): 1着内0/外3 → 【外枠(6〜8枠)優勢】",
+      "consistentR": 4
     }
   ],
   "engineVer": "v12.3-neon",
   "aiPlan": "JRA:plan2_neon(v12.3 ROI最大化) ／ NAR:無料枠稼働",
-  "updatedAt": "2026-12-09 05:26 JST"
+  "updatedAt": "2026-12-10 02:09 JST"
 }
