@@ -262,7 +262,7 @@
       "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
       "m3": 47.7,
-      "coreSyntheticOdds": 5.79,
+      "coreSyntheticOdds": 13.24,
       "coreConnections": [
         [
           5,
@@ -273,25 +273,22 @@
           7
         ],
         [
-          6,
-          7
-        ],
-        [
           5,
           10
         ]
       ],
       "maxEv": 1.93,
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
-      "avgCoreWide": 66.9
+      "avgCoreWide": 85.77,
+      "maxOverlayRatio": 1.01
     },
     {
       "raceId": "202654112110",
@@ -539,36 +536,29 @@
       "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
       "m3": 48.4,
-      "coreSyntheticOdds": 1.07,
+      "coreSyntheticOdds": 1.97,
       "coreConnections": [
         [
           3,
-          8
-        ],
-        [
-          3,
-          9
-        ],
-        [
-          8,
-          9
-        ],
-        [
-          3,
           10
+        ],
+        [
+          3,
+          8
         ]
       ],
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "maxEv": 4.25,
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.3_roi_maximized",
-      "avgCoreWide": 8.3
+      "strategyProfile": "v12.4_box_overlay",
+      "avgCoreWide": 5.85,
+      "maxOverlayRatio": 1.18
     },
     {
       "raceId": "202654112111",
@@ -846,15 +836,16 @@
       ],
       "maxEv": 4.48,
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
-      "avgCoreWide": 5.0
+      "avgCoreWide": 5.0,
+      "maxOverlayRatio": 1.06
     },
     {
       "raceId": "202654112112",
@@ -1128,7 +1119,7 @@
       "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
       "m3": 42.0,
-      "coreSyntheticOdds": 1.2,
+      "coreSyntheticOdds": 1.86,
       "coreConnections": [
         [
           4,
@@ -1141,23 +1132,20 @@
         [
           6,
           12
-        ],
-        [
-          4,
-          1
         ]
       ],
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "maxEv": 1.49,
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.3_roi_maximized",
-      "avgCoreWide": 5.47
+      "strategyProfile": "v12.4_box_overlay",
+      "avgCoreWide": 6.17,
+      "maxOverlayRatio": 1.18
     },
     {
       "raceId": "202655112109",
@@ -1420,13 +1408,14 @@
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "maxEv": 0.33,
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.3_roi_maximized",
-      "avgCoreWide": 9.35
+      "strategyProfile": "v12.4_box_overlay",
+      "avgCoreWide": 9.35,
+      "maxOverlayRatio": 1.33
     },
     {
       "raceId": "202655112110",
@@ -1674,36 +1663,29 @@
       "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
       "m3": 46.8,
-      "coreSyntheticOdds": 4.87,
+      "coreSyntheticOdds": 10.96,
       "coreConnections": [
         [
           3,
-          8
-        ],
-        [
-          3,
-          9
-        ],
-        [
-          8,
-          9
-        ],
-        [
-          3,
           4
+        ],
+        [
+          3,
+          8
         ]
       ],
       "maxEv": 4.68,
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
-      "avgCoreWide": 27.9
+      "avgCoreWide": 22.75,
+      "maxOverlayRatio": 1.04
     },
     {
       "raceId": "202655112111",
@@ -2003,7 +1985,7 @@
       "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
       "m3": 71.6,
-      "coreSyntheticOdds": 0.83,
+      "coreSyntheticOdds": 0.92,
       "coreConnections": [
         [
           11,
@@ -2011,10 +1993,6 @@
         ],
         [
           11,
-          3
-        ],
-        [
-          4,
           3
         ],
         [
@@ -2026,13 +2004,14 @@
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "maxEv": 1.4,
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.3_roi_maximized",
-      "avgCoreWide": 4.45
+      "strategyProfile": "v12.4_box_overlay",
+      "avgCoreWide": 3.07,
+      "maxOverlayRatio": 0.9
     }
   ],
   "trackBiases": [
@@ -2053,5 +2032,5 @@
     }
   ],
   "updatedAt": "2026-11-21 23:13 JST",
-  "engineVer": "v12.3-neon"
+  "engineVer": "v12.4-neon"
 }

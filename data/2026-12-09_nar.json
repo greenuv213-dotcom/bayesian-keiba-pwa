@@ -245,26 +245,22 @@
         [
           12,
           8
-        ],
-        [
-          11,
-          10
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎11番破綻時は◯12-▲8の防衛線カバー。 期待値(EV)重視設計。 妙味の薄い危険視1番は割引。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "船橋9R(ダ1200m・良) 3シナリオ混合(S1:35% / S3:25%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.82,
-      "coreSyntheticOdds": 0.8,
-      "avgCoreWide": 3.35,
+      "coreSyntheticOdds": 1.02,
+      "avgCoreWide": 3.23,
       "pivotType": "Pass",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.66 < 0.85)",
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -355,7 +351,8 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.66 < 0.85))"
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "maxOverlayRatio": 1.01
     },
     {
       "raceId": "202643120910",
@@ -600,26 +597,22 @@
         [
           11,
           4
-        ],
-        [
-          9,
-          5
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎9番破綻時は◯11-▲4の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "船橋10R(ダ1200m・良) 3シナリオ混合(S1:25% / S3:40%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.89,
-      "coreSyntheticOdds": 0.82,
-      "avgCoreWide": 3.47,
+      "coreSyntheticOdds": 1.06,
+      "avgCoreWide": 3.4,
       "pivotType": "Pass",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.59 < 0.85)",
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -710,7 +703,8 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.59 < 0.85))"
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "maxOverlayRatio": 1.13
     },
     {
       "raceId": "202643120911",
@@ -989,26 +983,22 @@
         [
           12,
           7
-        ],
-        [
-          13,
-          5
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎13番破綻時は◯12-▲7の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "船橋11R(ダ1000m・良) 3シナリオ混合(S1:25% / S3:40%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.92,
-      "coreSyntheticOdds": 0.9,
-      "avgCoreWide": 3.7,
+      "coreSyntheticOdds": 1.13,
+      "avgCoreWide": 3.47,
       "pivotType": "Pass",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.62 < 0.85)",
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -1099,7 +1089,8 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.62 < 0.85))"
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "maxOverlayRatio": 1.16
     },
     {
       "raceId": "202643120912",
@@ -1360,19 +1351,19 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎5番破綻時は◯4-▲6の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "船橋12R(ダ1000m・良) 3シナリオ混合(S1:25% / S3:40%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 1.21,
       "coreSyntheticOdds": 1.45,
       "avgCoreWide": 2.9,
       "pivotType": "Pass",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.6 < 0.85)",
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -1463,7 +1454,8 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.6 < 0.85))"
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "maxOverlayRatio": 1.6
     },
     {
       "raceId": "202650120911",
@@ -1691,26 +1683,22 @@
         [
           8,
           5
-        ],
-        [
-          10,
-          6
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎10番破綻時は◯8-▲5の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "園田11R(ダ1870m・良) 3シナリオ混合(S1:30% / S3:35%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.93,
-      "coreSyntheticOdds": 0.72,
-      "avgCoreWide": 3.03,
+      "coreSyntheticOdds": 0.91,
+      "avgCoreWide": 2.87,
       "pivotType": "Pass",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.63 < 0.85)",
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -1801,7 +1789,8 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.63 < 0.85))"
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "maxOverlayRatio": 1.21
     }
   ],
   "multiLeg": {
@@ -2152,18 +2141,68 @@
   "trackBiases": [
     {
       "venue": "園田",
-      "surf": "v12.3 (NAR:free)",
-      "trend": "園田[ダ](1R参考・3R未満)：内0/外1",
+      "surf": "v12.4 (NAR:free)",
+      "trend": "園田[ダ](1R参考・3R未満±5%上限): 内0/外1",
       "consistentR": 1
     },
     {
       "venue": "船橋",
-      "surf": "v12.3 (NAR:free)",
-      "trend": "船橋[ダ](4R一致検証済): 1着内0/外3 → 【外枠(6〜8枠)優勢】",
-      "consistentR": 4
+      "surf": "v12.4 (NAR:free)",
+      "trend": "船橋[ダ](12R一致検証済): 1着内1/外6 → 【外枠(6〜8枠)優勢】",
+      "consistentR": 12
     }
   ],
-  "engineVer": "v12.3-neon",
-  "aiPlan": "JRA:plan2_neon(v12.3 ROI最大化) ／ NAR:無料枠稼働",
-  "updatedAt": "2026-12-10 08:27 JST"
+  "engineVer": "v12.4-neon",
+  "aiPlan": "JRA:v12.4 Neon統一 ／ NAR:無料枠稼働",
+  "updatedAt": "2026-12-10 22:06 JST",
+  "narEarlyResults": {
+    "202643120901": {
+      "venue": "船橋",
+      "r": 1,
+      "waku": 5,
+      "num": 5
+    },
+    "202643120902": {
+      "venue": "船橋",
+      "r": 2,
+      "waku": 7,
+      "num": 7
+    },
+    "202643120903": {
+      "venue": "船橋",
+      "r": 3,
+      "waku": 7,
+      "num": 10
+    },
+    "202643120904": {
+      "venue": "船橋",
+      "r": 4,
+      "waku": 5,
+      "num": 5
+    },
+    "202643120905": {
+      "venue": "船橋",
+      "r": 5,
+      "waku": 6,
+      "num": 6
+    },
+    "202643120906": {
+      "venue": "船橋",
+      "r": 6,
+      "waku": 3,
+      "num": 3
+    },
+    "202643120907": {
+      "venue": "船橋",
+      "r": 7,
+      "waku": 4,
+      "num": 5
+    },
+    "202643120908": {
+      "venue": "船橋",
+      "r": 8,
+      "waku": 5,
+      "num": 7
+    }
+  }
 }

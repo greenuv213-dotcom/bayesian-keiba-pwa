@@ -189,29 +189,21 @@
       "coreConnections": [
         [
           6,
-          8
-        ],
-        [
-          6,
-          1
-        ],
-        [
-          8,
-          1
-        ],
-        [
-          6,
           2
+        ],
+        [
+          6,
+          1
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎6番破綻時は◯8-▲1のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "水沢9R(ダ1600m・良) 実測N_lead=2頭 / 2-Stage融合(wR=0.38, M3=32.3%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全10頭を厳密演算。",
       "actualTop3": [
         {
@@ -305,11 +297,12 @@
       "evalDone": false,
       "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
-      "coreSyntheticOdds": 1.28,
+      "coreSyntheticOdds": 2.69,
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "maxEv": 0.8,
-      "avgCoreWide": 5.17
+      "avgCoreWide": 5.4,
+      "maxOverlayRatio": 1.0
     },
     {
       "raceId": "202636112410",
@@ -498,29 +491,21 @@
       "coreConnections": [
         [
           10,
-          6
-        ],
-        [
-          10,
-          2
-        ],
-        [
-          6,
-          2
-        ],
-        [
-          10,
           9
+        ],
+        [
+          10,
+          2
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎10番破綻時は◯6-▲2のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "水沢10R(ダ1600m・良) 実測N_lead=4頭 / 2-Stage融合(wR=0.38, M3=34.4%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全10頭を厳密演算。",
       "actualTop3": [
         {
@@ -614,11 +599,12 @@
       "evalDone": false,
       "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
-      "coreSyntheticOdds": 1.2,
+      "coreSyntheticOdds": 2.52,
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "maxEv": 0.8,
-      "avgCoreWide": 4.85
+      "avgCoreWide": 5.05,
+      "maxOverlayRatio": 0.99
     },
     {
       "raceId": "202636112411",
@@ -832,20 +818,16 @@
         [
           9,
           4
-        ],
-        [
-          8,
-          10
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎8番破綻時は◯9-▲4のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "水沢11R(ダ1600m・良) 実測N_lead=4頭 / 2-Stage融合(wR=0.38, M3=30.5%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全11頭を厳密演算。",
       "actualTop3": [
         {
@@ -939,11 +921,12 @@
       "evalDone": false,
       "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
-      "coreSyntheticOdds": 1.36,
+      "coreSyntheticOdds": 1.76,
       "maxEv": 0.81,
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
-      "avgCoreWide": 5.5
+      "avgCoreWide": 5.3,
+      "maxOverlayRatio": 1.0
     },
     {
       "raceId": "202636112412",
@@ -1173,20 +1156,16 @@
         [
           3,
           9
-        ],
-        [
-          2,
-          10
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎2番破綻時は◯3-▲9のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "水沢12R(ダ1600m・良) 実測N_lead=4頭 / 2-Stage融合(wR=0.38, M3=27.7%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全12頭を厳密演算。",
       "actualTop3": [
         {
@@ -1280,11 +1259,12 @@
       "evalDone": false,
       "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
-      "coreSyntheticOdds": 1.48,
+      "coreSyntheticOdds": 1.93,
       "maxEv": 0.8,
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
-      "avgCoreWide": 5.97
+      "avgCoreWide": 5.83,
+      "maxOverlayRatio": 0.99
     },
     {
       "raceId": "202642112401",
@@ -1457,29 +1437,21 @@
       "coreConnections": [
         [
           4,
-          7
-        ],
-        [
-          4,
-          1
-        ],
-        [
-          7,
-          1
-        ],
-        [
-          4,
           2
+        ],
+        [
+          4,
+          1
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯7-▲1のCore結線で元返し防衛。 危険視8番は単騎楽逃げ時のみ復活。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "浦和1R(ダ1600m・良) 実測N_lead=6頭 / 2-Stage融合(wR=0.38, M3=34.9%)。3シナリオ混合(S1:30% / S2:35% / S3:35%)で全9頭を厳密演算。",
       "actualTop3": [
         {
@@ -1573,11 +1545,12 @@
       "evalDone": false,
       "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
-      "coreSyntheticOdds": 1.18,
+      "coreSyntheticOdds": 2.42,
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "maxEv": 0.81,
-      "avgCoreWide": 4.78
+      "avgCoreWide": 4.85,
+      "maxOverlayRatio": 1.01
     },
     {
       "raceId": "202642112402",
@@ -1791,20 +1764,16 @@
         [
           2,
           5
-        ],
-        [
-          3,
-          4
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎3番破綻時は◯2-▲5のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "浦和2R(ダ1600m・良) 実測N_lead=5頭 / 2-Stage融合(wR=0.38, M3=29.7%)。3シナリオ混合(S1:30% / S2:35% / S3:35%)で全11頭を厳密演算。",
       "actualTop3": [
         {
@@ -1898,11 +1867,12 @@
       "evalDone": false,
       "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
-      "coreSyntheticOdds": 1.4,
+      "coreSyntheticOdds": 1.8,
       "maxEv": 0.8,
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
-      "avgCoreWide": 5.65
+      "avgCoreWide": 5.43,
+      "maxOverlayRatio": 1.0
     },
     {
       "raceId": "202642112403",
@@ -2059,29 +2029,21 @@
       "coreConnections": [
         [
           5,
-          6
-        ],
-        [
-          5,
-          7
-        ],
-        [
-          6,
-          7
-        ],
-        [
-          5,
           8
+        ],
+        [
+          5,
+          7
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎5番破綻時は◯6-▲7のCore結線で元返し防衛。 危険視4番は単騎楽逃げ時のみ復活。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "浦和3R(ダ1600m・良) 実測N_lead=1頭 / 2-Stage融合(wR=0.38, M3=38.7%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全8頭を厳密演算。",
       "actualTop3": [
         {
@@ -2175,11 +2137,12 @@
       "evalDone": false,
       "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
-      "coreSyntheticOdds": 1.07,
+      "coreSyntheticOdds": 2.22,
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "maxEv": 0.8,
-      "avgCoreWide": 4.3
+      "avgCoreWide": 4.45,
+      "maxOverlayRatio": 1.0
     },
     {
       "raceId": "202642112404",
@@ -2304,29 +2267,21 @@
       "coreConnections": [
         [
           4,
-          6
-        ],
-        [
-          4,
-          5
-        ],
-        [
-          6,
-          5
-        ],
-        [
-          4,
           1
+        ],
+        [
+          4,
+          5
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯6-▲5のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "浦和4R(ダ1600m・良) 実測N_lead=1頭 / 2-Stage融合(wR=0.38, M3=53.4%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全6頭を厳密演算。",
       "actualTop3": [
         {
@@ -2420,11 +2375,12 @@
       "evalDone": false,
       "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
-      "coreSyntheticOdds": 0.79,
+      "coreSyntheticOdds": 1.67,
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "maxEv": 0.81,
-      "avgCoreWide": 3.18
+      "avgCoreWide": 3.35,
+      "maxOverlayRatio": 1.01
     },
     {
       "raceId": "202642112405",
@@ -2638,20 +2594,16 @@
         [
           7,
           2
-        ],
-        [
-          1,
-          4
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎1番破綻時は◯7-▲2のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "浦和5R(ダ1600m・良) 実測N_lead=5頭 / 2-Stage融合(wR=0.38, M3=29.5%)。3シナリオ混合(S1:30% / S2:35% / S3:35%)で全11頭を厳密演算。",
       "actualTop3": [
         {
@@ -2745,11 +2697,12 @@
       "evalDone": false,
       "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
-      "coreSyntheticOdds": 1.41,
+      "coreSyntheticOdds": 1.82,
       "maxEv": 0.8,
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
-      "avgCoreWide": 5.7
+      "avgCoreWide": 5.5,
+      "maxOverlayRatio": 1.0
     },
     {
       "raceId": "202642112406",
@@ -2995,20 +2948,16 @@
         [
           8,
           2
-        ],
-        [
-          4,
-          3
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯8-▲2のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "浦和6R(ダ1600m・良) 実測N_lead=6頭 / 2-Stage融合(wR=0.38, M3=26.4%)。3シナリオ混合(S1:30% / S2:35% / S3:35%)で全13頭を厳密演算。",
       "actualTop3": [
         {
@@ -3102,11 +3051,12 @@
       "evalDone": false,
       "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
-      "coreSyntheticOdds": 1.56,
+      "coreSyntheticOdds": 2.02,
       "maxEv": 0.8,
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
-      "avgCoreWide": 6.35
+      "avgCoreWide": 6.17,
+      "maxOverlayRatio": 1.0
     },
     {
       "raceId": "202642112407",
@@ -3336,20 +3286,16 @@
         [
           9,
           5
-        ],
-        [
-          1,
-          2
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎1番破綻時は◯9-▲5のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "浦和7R(ダ1600m・良) 実測N_lead=6頭 / 2-Stage融合(wR=0.38, M3=29.5%)。3シナリオ混合(S1:30% / S2:35% / S3:35%)で全12頭を厳密演算。",
       "actualTop3": [
         {
@@ -3443,11 +3389,12 @@
       "evalDone": false,
       "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
-      "coreSyntheticOdds": 1.4,
+      "coreSyntheticOdds": 1.82,
       "maxEv": 0.8,
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
-      "avgCoreWide": 5.67
+      "avgCoreWide": 5.5,
+      "maxOverlayRatio": 1.0
     },
     {
       "raceId": "202642112408",
@@ -3677,20 +3624,16 @@
         [
           6,
           4
-        ],
-        [
-          7,
-          11
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎7番破綻時は◯6-▲4のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "浦和8R(ダ1600m・良) 実測N_lead=7頭 / 2-Stage融合(wR=0.38, M3=31.5%)。3シナリオ混合(S1:30% / S2:35% / S3:35%)で全12頭を厳密演算。",
       "actualTop3": [
         {
@@ -3784,11 +3727,12 @@
       "evalDone": false,
       "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
-      "coreSyntheticOdds": 1.31,
+      "coreSyntheticOdds": 1.7,
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "maxEv": 0.81,
-      "avgCoreWide": 5.3
+      "avgCoreWide": 5.13,
+      "maxOverlayRatio": 1.0
     },
     {
       "raceId": "202642112409",
@@ -4018,20 +3962,16 @@
         [
           2,
           7
-        ],
-        [
-          3,
-          9
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎3番破綻時は◯2-▲7のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "浦和9R(ダ1600m・良) 実測N_lead=4頭 / 2-Stage融合(wR=0.38, M3=25.9%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全12頭を厳密演算。",
       "actualTop3": [
         {
@@ -4123,13 +4063,14 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.8 < 0.85))",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "isGraded": false,
-      "coreSyntheticOdds": 1.58,
+      "coreSyntheticOdds": 2.06,
       "maxEv": 0.8,
       "pivotType": "Pass",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.8 < 0.85)",
-      "avgCoreWide": 6.38
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "avgCoreWide": 6.23,
+      "maxOverlayRatio": 1.0
     },
     {
       "raceId": "202642112410",
@@ -4359,20 +4300,16 @@
         [
           2,
           3
-        ],
-        [
-          1,
-          6
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎1番破綻時は◯2-▲3のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "浦和10R(ダ1600m・良) 実測N_lead=8頭 / 2-Stage融合(wR=0.38, M3=26.5%)。3シナリオ混合(S1:30% / S2:35% / S3:35%)で全12頭を厳密演算。",
       "actualTop3": [
         {
@@ -4464,13 +4401,14 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.8 < 0.85))",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "isGraded": false,
-      "coreSyntheticOdds": 1.57,
+      "coreSyntheticOdds": 2.04,
       "maxEv": 0.8,
       "pivotType": "Pass",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.8 < 0.85)",
-      "avgCoreWide": 6.3
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "avgCoreWide": 6.13,
+      "maxOverlayRatio": 1.0
     },
     {
       "raceId": "202642112411",
@@ -4732,20 +4670,16 @@
         [
           2,
           9
-        ],
-        [
-          5,
-          13
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎5番破綻時は◯2-▲9のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "浦和11R(ダ1600m・良) 実測N_lead=6頭 / 2-Stage融合(wR=0.38, M3=23.7%)。3シナリオ混合(S1:30% / S2:35% / S3:35%)で全14頭を厳密演算。",
       "actualTop3": [
         {
@@ -4837,13 +4771,14 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.8 < 0.85))",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "isGraded": false,
-      "coreSyntheticOdds": 1.75,
+      "coreSyntheticOdds": 2.27,
       "maxEv": 0.8,
       "pivotType": "Pass",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.8 < 0.85)",
-      "avgCoreWide": 7.03
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "avgCoreWide": 6.83,
+      "maxOverlayRatio": 0.99
     },
     {
       "raceId": "202642112412",
@@ -5073,20 +5008,16 @@
         [
           9,
           7
-        ],
-        [
-          6,
-          10
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎6番破綻時は◯9-▲7のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "浦和12R(ダ1600m・良) 実測N_lead=2頭 / 2-Stage融合(wR=0.38, M3=28.4%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全12頭を厳密演算。",
       "actualTop3": [
         {
@@ -5178,13 +5109,14 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.8 < 0.85))",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "isGraded": false,
-      "coreSyntheticOdds": 1.45,
+      "coreSyntheticOdds": 1.89,
       "maxEv": 0.8,
       "pivotType": "Pass",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.8 < 0.85)",
-      "avgCoreWide": 5.88
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "avgCoreWide": 5.73,
+      "maxOverlayRatio": 1.0
     },
     {
       "raceId": "202648112409",
@@ -5414,20 +5346,16 @@
         [
           2,
           10
-        ],
-        [
-          4,
-          3
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯2-▲10のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "名古屋9R(ダ1600m・良) 実測N_lead=4頭 / 2-Stage融合(wR=0.38, M3=28.3%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全12頭を厳密演算。",
       "actualTop3": [
         {
@@ -5521,11 +5449,12 @@
       "evalDone": false,
       "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
-      "coreSyntheticOdds": 1.47,
+      "coreSyntheticOdds": 1.88,
       "maxEv": 0.8,
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
-      "avgCoreWide": 5.95
+      "avgCoreWide": 5.67,
+      "maxOverlayRatio": 1.0
     },
     {
       "raceId": "202648112410",
@@ -5755,20 +5684,16 @@
         [
           4,
           9
-        ],
-        [
-          8,
-          12
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎8番破綻時は◯4-▲9のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "名古屋10R(ダ1600m・良) 実測N_lead=1頭 / 2-Stage融合(wR=0.38, M3=28.4%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全12頭を厳密演算。",
       "actualTop3": [
         {
@@ -5862,11 +5787,12 @@
       "evalDone": false,
       "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
-      "coreSyntheticOdds": 1.45,
+      "coreSyntheticOdds": 1.9,
       "maxEv": 0.8,
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
-      "avgCoreWide": 5.85
+      "avgCoreWide": 5.77,
+      "maxOverlayRatio": 0.99
     },
     {
       "raceId": "202648112411",
@@ -6096,20 +6022,16 @@
         [
           6,
           2
-        ],
-        [
-          4,
-          9
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯6-▲2のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "名古屋11R(ダ1600m・良) 実測N_lead=3頭 / 2-Stage融合(wR=0.38, M3=28.1%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全12頭を厳密演算。",
       "actualTop3": [
         {
@@ -6203,11 +6125,12 @@
       "evalDone": false,
       "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
-      "coreSyntheticOdds": 1.48,
+      "coreSyntheticOdds": 1.91,
       "maxEv": 0.8,
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
-      "avgCoreWide": 5.97
+      "avgCoreWide": 5.77,
+      "maxOverlayRatio": 1.0
     },
     {
       "raceId": "202648112412",
@@ -6437,20 +6360,16 @@
         [
           2,
           3
-        ],
-        [
-          1,
-          4
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎1番破綻時は◯2-▲3のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "名古屋12R(ダ1600m・良) 実測N_lead=3頭 / 2-Stage融合(wR=0.38, M3=25.1%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全12頭を厳密演算。",
       "actualTop3": [
         {
@@ -6544,11 +6463,12 @@
       "evalDone": false,
       "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
-      "coreSyntheticOdds": 1.65,
+      "coreSyntheticOdds": 2.14,
       "maxEv": 0.81,
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
-      "avgCoreWide": 6.62
+      "avgCoreWide": 6.43,
+      "maxOverlayRatio": 1.01
     }
   ],
   "trackBiases": [
@@ -6571,6 +6491,6 @@
       "consistentR": 12
     }
   ],
-  "engineVer": "v12.3-neon",
+  "engineVer": "v12.4-neon",
   "updatedAt": "2026-11-24 23:04 JST"
 }

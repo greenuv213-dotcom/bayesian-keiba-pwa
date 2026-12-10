@@ -245,24 +245,20 @@
         [
           12,
           10
-        ],
-        [
-          5,
-          8
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎5のハナ叩かれ失速時は◯10−▲8の差し決着で防衛。12番は過剰人気も市場2人気のためCore結線維持。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "標準バイアス想定。5番の単騎逃げを4番・8番が好位外目で追走し、10番・7番が直線で差し込む展開。12番・4番の過剰人気により全体ROIは100%未満。",
       "maxEv": 1.02,
-      "coreSyntheticOdds": 0.89,
-      "avgCoreWide": 3.67,
+      "coreSyntheticOdds": 1.1,
+      "avgCoreWide": 3.37,
       "pivotType": "3-Node Triangle",
       "investedYen": 10000,
       "returnYen": 0,
@@ -359,7 +355,8 @@
           }
         ]
       },
-      "resultStatus": "❌ 不不的中 回収率0.0%"
+      "resultStatus": "❌ 不的中 回収率0.0%",
+      "maxOverlayRatio": 1.3
     },
     {
       "raceId": "202643120710",
@@ -372,7 +369,7 @@
       "postTime": "19:40",
       "isNew": false,
       "isGraded": false,
-      "rank": "Pass",
+      "rank": "S",
       "skill": "app-bayesian-nar",
       "predicted": true,
       "aiPredicted": true,
@@ -637,25 +634,26 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎ピゲ1.6倍はEV0.76で妙味薄、Core合成1.18倍の極端圧縮のため基準0.85未満で完全見送り判定。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "標準バイアス(単騎逃げ12番を3番・13番が外から追走、平均ペース想定)",
       "maxEv": 1.32,
       "coreSyntheticOdds": 1.49,
       "avgCoreWide": 3.1,
       "pivotType": "Pass",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.59 < 0.85)",
-      "investedYen": 0,
-      "returnYen": 0,
-      "actualRoi": 0.0,
-      "isHit": false,
-      "hitTickets": [],
-      "evalDone": false,
+      "investedYen": 10000,
+      "returnYen": 5760,
+      "actualRoi": 57.6,
+      "isHit": true,
+      "hitTickets": [
+        "ワイド 3-2 (◎-☆ 2点Core) (5,760円)"
+      ],
+      "evalDone": true,
       "usedModel": "gemini-4-hydrogen(MEDIUM)",
       "hitRate": 68.5,
       "breakEvenRate": 22.0,
@@ -745,7 +743,8 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.59 < 0.85))"
+      "resultStatus": "🎯 的中 払戻5,760円 (回収率57.6% / -4,240円)",
+      "maxOverlayRatio": 1.89
     },
     {
       "raceId": "202643120711",
@@ -758,7 +757,7 @@
       "postTime": "20:15",
       "isNew": false,
       "isGraded": false,
-      "rank": "Pass",
+      "rank": "S",
       "skill": "app-bayesian-nar",
       "predicted": true,
       "aiPredicted": true,
@@ -1024,32 +1023,27 @@
         [
           2,
           11
-        ],
-        [
-          10,
-          14
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "コマサが内から抵抗され競り潰れた場合、ムチャスエルテとトップランカーの差し脚が台頭し相手軸へ移行。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "逃げ先行勢が外枠先行のコマサやユニゾンを含め複数主張し平均〜やや締まったペース。スパイラルカーブの船橋マイルで好位外目を追走できる馬が有利。",
       "maxEv": 0.84,
-      "coreSyntheticOdds": 0.92,
-      "avgCoreWide": 3.77,
+      "coreSyntheticOdds": 1.18,
+      "avgCoreWide": 3.67,
       "pivotType": "Pass",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.75 < 0.85)",
-      "investedYen": 0,
+      "investedYen": 10000,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
-      "evalDone": false,
+      "evalDone": true,
       "usedModel": "gemini-3.8-flash(MEDIUM)",
       "hitRate": 58.4,
       "breakEvenRate": 51.2,
@@ -1139,7 +1133,8 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.75 < 0.85))"
+      "resultStatus": "❌ 不的中 回収率0.0%",
+      "maxOverlayRatio": 1.04
     },
     {
       "raceId": "202643120712",
@@ -1418,24 +1413,20 @@
         [
           10,
           8
-        ],
-        [
-          3,
-          1
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "10番が後方届かずでも3-9-8の差し決着でCore防衛。1番単騎逃げ残り時はAlphaで回収。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "単騎先行1番を差馬群が追う平均〜ややスロー展開(3-4角外目進出優勢)",
       "maxEv": 2.59,
-      "coreSyntheticOdds": 1.18,
-      "avgCoreWide": 5.72,
+      "coreSyntheticOdds": 1.41,
+      "avgCoreWide": 5.13,
       "pivotType": "3-Node Triangle",
       "usedModel": "gemini-4-hydrogen(MEDIUM)",
       "hitRate": 62.4,
@@ -1532,7 +1523,8 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": true,
-      "resultStatus": "❌ 不不的中 回収率0.0%"
+      "resultStatus": "❌ 不的中 回収率0.0%",
+      "maxOverlayRatio": 3.47
     }
   ],
   "multiLeg": {
@@ -1557,7 +1549,7 @@
           {
             "num": 3,
             "name": "ピゲ",
-            "f": 41.3,
+            "f": 45.0,
             "fFund": 9.0,
             "q": 53.3,
             "odds": 1.6,
@@ -1566,7 +1558,7 @@
           {
             "num": 6,
             "name": "グレゴリオ",
-            "f": 19.5,
+            "f": 23.2,
             "fFund": 7.9,
             "q": 19.3,
             "odds": 4.1,
@@ -1575,7 +1567,7 @@
           {
             "num": 13,
             "name": "コパノハワード",
-            "f": 6.7,
+            "f": 8.0,
             "fFund": 8.2,
             "q": 3.7,
             "odds": 18.9,
@@ -1584,7 +1576,7 @@
           {
             "num": 12,
             "name": "エントジアスタ",
-            "f": 5.6,
+            "f": 6.7,
             "fFund": 6.9,
             "q": 3.4,
             "odds": 20.6,
@@ -1593,7 +1585,7 @@
           {
             "num": 11,
             "name": "シージャムブルース",
-            "f": 5.5,
+            "f": 6.5,
             "fFund": 6.9,
             "q": 3.3,
             "odds": 21.1,
@@ -1602,7 +1594,7 @@
           {
             "num": 4,
             "name": "サンタアナウインド",
-            "f": 4.7,
+            "f": 5.6,
             "fFund": 8.8,
             "q": 2.0,
             "odds": 33.1,
@@ -1611,7 +1603,7 @@
           {
             "num": 2,
             "name": "レーザーベルン",
-            "f": 4.2,
+            "f": 5.0,
             "fFund": 5.9,
             "q": 11.2,
             "odds": 6.8,
@@ -1663,7 +1655,7 @@
           {
             "num": 10,
             "name": "コマサ",
-            "f": 19.3,
+            "f": 24.3,
             "fFund": 19.5,
             "q": 21.8,
             "odds": 3.9,
@@ -1672,7 +1664,7 @@
           {
             "num": 2,
             "name": "ムチャスエルテ",
-            "f": 14.4,
+            "f": 18.1,
             "fFund": 15.8,
             "q": 14.2,
             "odds": 5.8,
@@ -1681,7 +1673,7 @@
           {
             "num": 11,
             "name": "トップランカー",
-            "f": 12.1,
+            "f": 15.2,
             "fFund": 13.0,
             "q": 11.8,
             "odds": 6.9,
@@ -1690,7 +1682,7 @@
           {
             "num": 14,
             "name": "エイシンキャロッツ",
-            "f": 11.0,
+            "f": 13.9,
             "fFund": 11.7,
             "q": 10.6,
             "odds": 7.6,
@@ -1699,7 +1691,7 @@
           {
             "num": 7,
             "name": "ユニゾン",
-            "f": 9.6,
+            "f": 12.1,
             "fFund": 8.9,
             "q": 10.2,
             "odds": 7.9,
@@ -1708,7 +1700,7 @@
           {
             "num": 12,
             "name": "バランスザブックス",
-            "f": 7.3,
+            "f": 9.2,
             "fFund": 7.3,
             "q": 6.8,
             "odds": 11.4,
@@ -1717,7 +1709,7 @@
           {
             "num": 4,
             "name": "グロリアンズタイム",
-            "f": 5.7,
+            "f": 7.2,
             "fFund": 5.7,
             "q": 5.2,
             "odds": 14.6,
@@ -1769,7 +1761,7 @@
           {
             "num": 3,
             "name": "ナフセッド",
-            "f": 18.9,
+            "f": 23.2,
             "fFund": 15.1,
             "q": 16.5,
             "odds": 5.0,
@@ -1778,7 +1770,7 @@
           {
             "num": 10,
             "name": "タツノスカイ",
-            "f": 15.3,
+            "f": 18.8,
             "fFund": 4.2,
             "q": 25.9,
             "odds": 3.3,
@@ -1787,7 +1779,7 @@
           {
             "num": 1,
             "name": "マダヤルカイ",
-            "f": 12.3,
+            "f": 15.1,
             "fFund": 14.1,
             "q": 3.7,
             "odds": 19.9,
@@ -1796,7 +1788,7 @@
           {
             "num": 9,
             "name": "ゴールドブリーダー",
-            "f": 9.5,
+            "f": 11.7,
             "fFund": 3.4,
             "q": 14.1,
             "odds": 5.8,
@@ -1805,7 +1797,7 @@
           {
             "num": 8,
             "name": "オオイシフジノハナ",
-            "f": 9.3,
+            "f": 11.4,
             "fFund": 32.7,
             "q": 3.6,
             "odds": 20.7,
@@ -1814,7 +1806,7 @@
           {
             "num": 5,
             "name": "ノンフィクション",
-            "f": 8.6,
+            "f": 10.6,
             "fFund": 3.4,
             "q": 12.0,
             "odds": 6.7,
@@ -1823,7 +1815,7 @@
           {
             "num": 14,
             "name": "シュヴァルツナーガ",
-            "f": 7.5,
+            "f": 9.2,
             "fFund": 3.4,
             "q": 9.9,
             "odds": 8.0,
@@ -1888,7 +1880,7 @@
       "consistentR": 4
     }
   ],
-  "engineVer": "v12.3-neon",
+  "engineVer": "v12.4-neon",
   "aiPlan": "JRA:plan2_neon(v12.3 ROI最大化) ／ NAR:無料枠稼働",
   "updatedAt": "2026-12-08 23:45 JST"
 }

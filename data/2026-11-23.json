@@ -294,13 +294,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯7-▲12のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "actualTop3": [
         {
           "rank": "1",
@@ -391,13 +391,14 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.38 < 0.85))",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "coreSyntheticOdds": 1.25,
       "pivotType": "Pass",
       "isGraded": false,
       "maxEv": 1.2,
       "avgCoreWide": 2.65,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.38 < 0.85)"
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "maxOverlayRatio": 1.78
     },
     {
       "raceId": "202605050602",
@@ -755,13 +756,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎12番破綻時は◯13-▲7のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "actualTop3": [
         {
           "rank": "1",
@@ -852,13 +853,14 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.39 < 0.85))",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "coreSyntheticOdds": 1.51,
       "isGraded": false,
       "maxEv": 1.12,
       "pivotType": "Pass",
       "avgCoreWide": 3.15,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.39 < 0.85)"
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "maxOverlayRatio": 1.61
     },
     {
       "raceId": "202605050603",
@@ -1120,13 +1122,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎2番破綻時は◯10-▲5のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "actualTop3": [
         {
           "rank": "1",
@@ -1217,13 +1219,14 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.43 < 0.85))",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "coreSyntheticOdds": 1.1,
       "pivotType": "Pass",
       "isGraded": false,
       "maxEv": 1.38,
       "avgCoreWide": 2.2,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.43 < 0.85)"
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "maxOverlayRatio": 2.04
     },
     {
       "raceId": "202605050604",
@@ -1537,13 +1540,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎5番破綻時は◯8-▲4のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "actualTop3": [
         {
           "rank": "1",
@@ -1634,13 +1637,14 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.46 < 0.85))",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "coreSyntheticOdds": 0.68,
       "isGraded": false,
       "maxEv": 0.86,
       "pivotType": "Pass",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.46 < 0.85)",
-      "avgCoreWide": 2.4
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "avgCoreWide": 2.4,
+      "maxOverlayRatio": 1.17
     },
     {
       "raceId": "202605050605",
@@ -1951,20 +1955,16 @@
         [
           8,
           12
-        ],
-        [
-          4,
-          11
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯8-▲12のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "actualTop3": [
         {
           "rank": "1",
@@ -2055,13 +2055,14 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値不足新馬 (◎EV 0.59 < 0.85))",
-      "coreSyntheticOdds": 0.97,
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "coreSyntheticOdds": 1.27,
       "pivotType": "Pass",
       "isGraded": false,
       "maxEv": 0.69,
-      "avgCoreWide": 3.9,
-      "passReason": "期待値不足新馬 (◎EV 0.59 < 0.85)"
+      "avgCoreWide": 3.83,
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "maxOverlayRatio": 0.86
     },
     {
       "raceId": "202605050606",
@@ -2354,13 +2355,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎3番破綻時は◯5-▲6のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "actualTop3": [
         {
           "rank": "1",
@@ -2451,14 +2452,15 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値不足新馬 (◎EV 0.45 < 0.85))",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "weightsAnnounced": true,
       "coreSyntheticOdds": 1.17,
       "pivotType": "Pass",
       "isGraded": false,
       "maxEv": 0.94,
       "avgCoreWide": 2.35,
-      "passReason": "期待値不足新馬 (◎EV 0.45 < 0.85)"
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "maxOverlayRatio": 1.25
     },
     {
       "raceId": "202605050607",
@@ -2800,20 +2802,16 @@
         [
           12,
           15
-        ],
-        [
-          14,
-          6
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎14番破綻時は◯12-▲15のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "actualTop3": [
         {
           "rank": "1",
@@ -2904,14 +2902,15 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.51 < 0.85))",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "weightsAnnounced": true,
-      "coreSyntheticOdds": 0.88,
+      "coreSyntheticOdds": 1.3,
       "pivotType": "Pass",
       "isGraded": false,
       "maxEv": 0.76,
-      "avgCoreWide": 3.92,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.51 < 0.85)"
+      "avgCoreWide": 4.33,
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "maxOverlayRatio": 0.98
     },
     {
       "raceId": "202605050608",
@@ -3253,20 +3252,16 @@
         [
           16,
           3
-        ],
-        [
-          1,
-          13
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎1番破綻時は◯16-▲3のCore結線で元返し防衛。 危険視15番は単騎楽逃げ時のみ復活。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "actualTop3": [
         {
           "rank": "1",
@@ -3357,14 +3352,15 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.41 < 0.85))",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "weightsAnnounced": true,
-      "coreSyntheticOdds": 2.5,
+      "coreSyntheticOdds": 3.36,
       "isGraded": false,
       "maxEv": 1.13,
-      "avgCoreWide": 14.38,
+      "avgCoreWide": 15.9,
       "pivotType": "Pass",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.41 < 0.85)"
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "maxOverlayRatio": 1.55
     },
     {
       "raceId": "202605050609",
@@ -3645,13 +3641,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎5番破綻時は◯2-▲6のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "actualTop3": [
         {
           "rank": "1",
@@ -3742,14 +3738,15 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.43 < 0.85))",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "weightsAnnounced": true,
       "coreSyntheticOdds": 0.98,
       "pivotType": "Pass",
       "isGraded": false,
       "maxEv": 0.86,
       "avgCoreWide": 3.0,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.43 < 0.85)"
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "maxOverlayRatio": 1.15
     },
     {
       "raceId": "202605050610",
@@ -4091,20 +4088,16 @@
         [
           6,
           7
-        ],
-        [
-          14,
-          1
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎14番破綻時は◯6-▲7のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "actualTop3": [
         {
           "rank": "1",
@@ -4195,14 +4188,15 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.52 < 0.85))",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "weightsAnnounced": true,
-      "coreSyntheticOdds": 1.04,
+      "coreSyntheticOdds": 1.37,
       "pivotType": "Pass",
       "isGraded": false,
       "maxEv": 0.91,
-      "avgCoreWide": 4.6,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.52 < 0.85)"
+      "avgCoreWide": 4.7,
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "maxOverlayRatio": 1.21
     },
     {
       "raceId": "202605050611",
@@ -4483,13 +4477,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎10番破綻時は◯1-▲5のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "actualTop3": [
         {
           "rank": "1",
@@ -4580,14 +4574,15 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.4 < 0.85))",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "weightsAnnounced": true,
       "coreSyntheticOdds": 0.96,
       "pivotType": "Pass",
-      "isGraded": false,
+      "isGraded": true,
       "maxEv": 0.82,
       "avgCoreWide": 3.0,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.4 < 0.85)"
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "maxOverlayRatio": 1.09
     },
     {
       "raceId": "202605050612",
@@ -4961,20 +4956,16 @@
         [
           1,
           18
-        ],
-        [
-          4,
-          12
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯1-▲18のCore結線で元返し防衛。 危険視6番は単騎楽逃げ時のみ復活。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "actualTop3": [
         {
           "rank": "1",
@@ -5065,14 +5056,15 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.59 < 0.85))",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "weightsAnnounced": true,
-      "coreSyntheticOdds": 1.12,
+      "coreSyntheticOdds": 1.31,
       "pivotType": "Pass",
       "isGraded": false,
       "maxEv": 0.76,
-      "avgCoreWide": 5.33,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.59 < 0.85)"
+      "avgCoreWide": 4.5,
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "maxOverlayRatio": 0.96
     },
     {
       "raceId": "202603030601",
@@ -5418,13 +5410,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎12番破綻時は◯5-▲13のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "actualTop3": [
         {
           "rank": "1",
@@ -5515,13 +5507,14 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.47 < 0.85))",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "coreSyntheticOdds": 0.86,
       "pivotType": "Pass",
       "isGraded": false,
       "maxEv": 0.79,
       "avgCoreWide": 2.7,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.47 < 0.85)"
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "maxOverlayRatio": 1.02
     },
     {
       "raceId": "202603030602",
@@ -5847,13 +5840,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎5番破綻時は◯6-▲11のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "actualTop3": [
         {
           "rank": "1",
@@ -5944,13 +5937,14 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.37 < 0.85))",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "coreSyntheticOdds": 2.24,
       "isGraded": false,
       "maxEv": 1.2,
       "pivotType": "Pass",
       "avgCoreWide": 5.35,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.37 < 0.85)"
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "maxOverlayRatio": 1.78
     },
     {
       "raceId": "202603030603",
@@ -6280,13 +6274,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎11番破綻時は◯13-▲9のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "actualTop3": [
         {
           "rank": "1",
@@ -6377,13 +6371,14 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.41 < 0.85))",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "coreSyntheticOdds": 1.26,
       "pivotType": "Pass",
       "isGraded": false,
       "maxEv": 1.06,
       "avgCoreWide": 4.37,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.41 < 0.85)"
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "maxOverlayRatio": 1.48
     },
     {
       "raceId": "202603030605",
@@ -6726,20 +6721,16 @@
         [
           8,
           1
-        ],
-        [
-          10,
-          4
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎10番破綻時は◯8-▲1のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "actualTop3": [
         {
           "rank": "1",
@@ -6830,13 +6821,14 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値不足新馬 (◎EV 0.49 < 0.85))",
-      "coreSyntheticOdds": 1.07,
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "coreSyntheticOdds": 1.36,
       "pivotType": "Pass",
       "isGraded": false,
       "maxEv": 0.68,
-      "avgCoreWide": 4.4,
-      "passReason": "期待値不足新馬 (◎EV 0.49 < 0.85)"
+      "avgCoreWide": 4.2,
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "maxOverlayRatio": 0.85
     },
     {
       "raceId": "202603030606",
@@ -7178,13 +7170,13 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎3番破綻時は◯11-▲12のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "actualTop3": [
         {
           "rank": "1",
@@ -7275,13 +7267,14 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.32 < 0.85))",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "coreSyntheticOdds": 1.69,
       "isGraded": false,
       "maxEv": 1.11,
       "pivotType": "Pass",
       "avgCoreWide": 3.4,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.32 < 0.85)"
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "maxOverlayRatio": 1.62
     },
     {
       "raceId": "202603030607",
@@ -7623,20 +7616,16 @@
         [
           12,
           8
-        ],
-        [
-          10,
-          13
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎10番破綻時は◯12-▲8のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "actualTop3": [
         {
           "rank": "1",
@@ -7727,14 +7716,15 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.56 < 0.85))",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "weightsAnnounced": true,
-      "coreSyntheticOdds": 1.03,
+      "coreSyntheticOdds": 1.31,
       "pivotType": "Pass",
       "isGraded": false,
       "maxEv": 0.94,
-      "avgCoreWide": 4.22,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.56 < 0.85)"
+      "avgCoreWide": 4.07,
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "maxOverlayRatio": 1.22
     },
     {
       "raceId": "202603030608",
@@ -8076,20 +8066,16 @@
         [
           9,
           1
-        ],
-        [
-          14,
-          11
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎14番破綻時は◯9-▲1のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "actualTop3": [
         {
           "rank": "1",
@@ -8180,14 +8166,15 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.5 < 0.85))",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "weightsAnnounced": true,
-      "coreSyntheticOdds": 1.18,
+      "coreSyntheticOdds": 1.51,
       "pivotType": "Pass",
       "isGraded": false,
       "maxEv": 0.76,
-      "avgCoreWide": 5.17,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.5 < 0.85)"
+      "avgCoreWide": 5.07,
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "maxOverlayRatio": 0.96
     },
     {
       "raceId": "202603030609",
@@ -8529,20 +8516,16 @@
         [
           15,
           13
-        ],
-        [
-          7,
-          10
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎7番破綻時は◯15-▲13のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "actualTop3": [
         {
           "rank": "1",
@@ -8633,14 +8616,15 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.46 < 0.85))",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "weightsAnnounced": true,
-      "coreSyntheticOdds": 1.19,
+      "coreSyntheticOdds": 1.5,
       "pivotType": "Pass",
       "isGraded": false,
       "maxEv": 0.73,
-      "avgCoreWide": 4.83,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.46 < 0.85)"
+      "avgCoreWide": 4.53,
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "maxOverlayRatio": 0.94
     },
     {
       "raceId": "202603030610",
@@ -8982,20 +8966,16 @@
         [
           15,
           8
-        ],
-        [
-          3,
-          14
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎3番破綻時は◯8-▲14のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "actualTop3": [
         {
           "rank": "1",
@@ -9086,14 +9066,15 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.42 < 0.85))",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "weightsAnnounced": true,
-      "coreSyntheticOdds": 1.34,
+      "coreSyntheticOdds": 1.71,
       "pivotType": "Pass",
       "isGraded": false,
       "maxEv": 0.9,
       "avgCoreWide": 6.17,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.42 < 0.85)"
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "maxOverlayRatio": 1.16
     },
     {
       "raceId": "202603030611",
@@ -9419,20 +9400,16 @@
         [
           3,
           11
-        ],
-        [
-          8,
-          4
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎8番破綻時は◯3-▲11のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "actualTop3": [
         {
           "rank": "1",
@@ -9523,14 +9500,15 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.47 < 0.85))",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "weightsAnnounced": true,
-      "coreSyntheticOdds": 1.08,
+      "coreSyntheticOdds": 1.35,
       "pivotType": "Pass",
       "isGraded": false,
       "maxEv": 0.8,
-      "avgCoreWide": 4.83,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.47 < 0.85)"
+      "avgCoreWide": 4.6,
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "maxOverlayRatio": 1.02
     },
     {
       "raceId": "202603030612",
@@ -9872,20 +9850,16 @@
         [
           6,
           13
-        ],
-        [
-          4,
-          3
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯6-▲13のCore結線で元返し防衛。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "actualTop3": [
         {
           "rank": "1",
@@ -9976,14 +9950,15 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.6 < 0.85))",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "weightsAnnounced": true,
-      "coreSyntheticOdds": 1.58,
+      "coreSyntheticOdds": 2.16,
       "isGraded": false,
       "maxEv": 0.75,
       "pivotType": "Pass",
-      "avgCoreWide": 6.4,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.6 < 0.85)"
+      "avgCoreWide": 6.57,
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "maxOverlayRatio": 0.93
     }
   ],
   "trackBiases": [
@@ -10000,7 +9975,7 @@
       "consistentR": 12
     }
   ],
-  "engineVer": "v12.3-neon",
+  "engineVer": "v12.4-neon",
   "updatedAt": "2026-11-27 22:17 JST",
   "aiPlan": "free"
 }

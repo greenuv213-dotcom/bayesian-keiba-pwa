@@ -10,10 +10,10 @@
       "venueLabel": "船橋9R",
       "name": "クラーベセクレタ・...(2歳)",
       "surfaceDist": "ダ1500m",
-      "postTime": "18:55",
+      "postTime": "18:58",
       "isNew": false,
       "isGraded": false,
-      "rank": "Pass",
+      "rank": "S",
       "skill": "app-bayesian-nar",
       "predicted": true,
       "aiPredicted": true,
@@ -249,50 +249,133 @@
       ],
       "wR": 0.55,
       "hasLiveOdds": true,
-      "m3": 45.0,
+      "m3": 53.8,
       "coreConnections": [
         [
-          9,
+          2,
+          9
+        ],
+        [
+          2,
           7
         ],
         [
           9,
-          2
-        ],
-        [
-          7,
-          2
-        ],
-        [
-          9,
-          6
+          7
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "2番9番の先行激化で7番6番差し台頭も、上位人気過小配当で期待値0.79と0.85未満のため見送り。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "先行流・好位差し優勢",
-      "maxEv": 1.0,
-      "coreSyntheticOdds": 0.81,
-      "avgCoreWide": 3.42,
+      "maxEv": 0.94,
+      "coreSyntheticOdds": 0.97,
+      "avgCoreWide": 3.0,
       "pivotType": "Pass",
-      "passReason": "AI本推論のEV/妙味不足による見送り判定",
-      "investedYen": 0,
-      "returnYen": 0,
-      "actualRoi": 0.0,
-      "isHit": false,
-      "hitTickets": [],
-      "evalDone": false,
+      "investedYen": 10000,
+      "returnYen": 1840,
+      "actualRoi": 18.4,
+      "isHit": true,
+      "hitTickets": [
+        "単勝 2 (◎ メイクティアラ EV 0.73) (1,840円)"
+      ],
+      "evalDone": true,
       "usedModel": "gemini-4-hydrogen(MEDIUM)",
       "hitRate": 62.5,
       "breakEvenRate": 28.0,
       "expectedRoi": 78.5,
-      "intradayBiasConsistentR": 0
+      "intradayBiasConsistentR": 0,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 2,
+          "num": 2,
+          "name": "メイクティアラ",
+          "odds": "2.3"
+        },
+        {
+          "rank": "2",
+          "waku": 8,
+          "num": 12,
+          "name": "クーバランセ",
+          "odds": "8.5"
+        },
+        {
+          "rank": "3",
+          "waku": 6,
+          "num": 8,
+          "name": "ドッカンキャベツ",
+          "odds": "4.5"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              2
+            ],
+            "pay": 230
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              2,
+              12
+            ],
+            "pay": 1040
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              2,
+              12
+            ],
+            "pay": 340
+          },
+          {
+            "nums": [
+              2,
+              8
+            ],
+            "pay": 250
+          },
+          {
+            "nums": [
+              8,
+              12
+            ],
+            "pay": 750
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              2,
+              12
+            ],
+            "pay": 1720
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              2,
+              8,
+              12
+            ],
+            "pay": 1550
+          }
+        ]
+      },
+      "maxOverlayRatio": 1.22,
+      "resultStatus": "🎯 的中 払戻1,840円 (回収率18.4% / -8,160円)"
     },
     {
       "raceId": "202643121010",
@@ -302,10 +385,10 @@
       "venueLabel": "船橋10R",
       "name": "フェイスフルブーツ...(B2B3)",
       "surfaceDist": "ダ1800m",
-      "postTime": "19:35",
+      "postTime": "19:39",
       "isNew": false,
       "isGraded": false,
-      "rank": "Pass",
+      "rank": "S",
       "skill": "app-bayesian-nar",
       "predicted": true,
       "aiPredicted": true,
@@ -571,37 +654,118 @@
         [
           5,
           12
-        ],
-        [
-          7,
-          10
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "7番がインに包まれる展開時は5番の単騎残りと外枠12番の押し切りが防衛線となりカバーする",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "イルカンダとシドニーホバートの先行争いも船橋1800mでペース落ち着き好位〜中団差しが届く持続戦",
       "maxEv": 0.88,
-      "coreSyntheticOdds": 0.88,
+      "coreSyntheticOdds": 1.16,
       "avgCoreWide": 3.7,
       "pivotType": "Pass",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.61 < 0.85)",
-      "investedYen": 0,
+      "investedYen": 10000,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
-      "evalDone": false,
+      "evalDone": true,
       "usedModel": "gemini-3.8-flash(MEDIUM)",
       "hitRate": 63.4,
       "breakEvenRate": 51.2,
       "expectedRoi": 108.6,
-      "intradayBiasConsistentR": 0
+      "intradayBiasConsistentR": 0,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 6,
+          "num": 9,
+          "name": "レジェンドマスター",
+          "odds": "79.4"
+        },
+        {
+          "rank": "2",
+          "waku": 6,
+          "num": 10,
+          "name": "デリュージョン",
+          "odds": "8.6"
+        },
+        {
+          "rank": "3",
+          "waku": 3,
+          "num": 3,
+          "name": "カーマンライン",
+          "odds": "26.2"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              9
+            ],
+            "pay": 7940
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              9,
+              10
+            ],
+            "pay": 16800
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              9,
+              10
+            ],
+            "pay": 4050
+          },
+          {
+            "nums": [
+              3,
+              9
+            ],
+            "pay": 10020
+          },
+          {
+            "nums": [
+              3,
+              10
+            ],
+            "pay": 2630
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              9,
+              10
+            ],
+            "pay": 46620
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              3,
+              9,
+              10
+            ],
+            "pay": 86080
+          }
+        ]
+      },
+      "maxOverlayRatio": 1.11,
+      "resultStatus": "❌ 不的中 回収率0.0%"
     },
     {
       "raceId": "202643121011",
@@ -611,10 +775,10 @@
       "venueLabel": "船橋11R",
       "name": "クイーンズオーディ...(B1)",
       "surfaceDist": "ダ1700m",
-      "postTime": "20:15",
+      "postTime": "20:17",
       "isNew": false,
       "isGraded": false,
-      "rank": "Pass",
+      "rank": "S",
       "skill": "app-bayesian-nar",
       "predicted": true,
       "aiPredicted": true,
@@ -863,37 +1027,122 @@
         [
           9,
           11
-        ],
-        [
-          4,
-          3
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "4番が内枠で包まれ敗退時は9-11先行残りで防衛。1番は最内砂被り克服し差し届く展開なら浮上も割引。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "単騎逃げ9番を11番・6番が外から追い、直線スパイラルカーブから4番が安定差し切る平均〜やや先行有利展開（前残り45%・標準差し40%・波乱15%）。",
       "maxEv": 0.88,
-      "coreSyntheticOdds": 0.85,
-      "avgCoreWide": 3.53,
+      "coreSyntheticOdds": 1.09,
+      "avgCoreWide": 3.43,
       "pivotType": "Pass",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.79 < 0.85)",
-      "investedYen": 0,
-      "returnYen": 0,
-      "actualRoi": 0.0,
-      "isHit": false,
-      "hitTickets": [],
-      "evalDone": false,
+      "investedYen": 10000,
+      "returnYen": 14820,
+      "actualRoi": 148.2,
+      "isHit": true,
+      "hitTickets": [
+        "ワイド 4-9 (◎-◯ Core) (7,750円)",
+        "単勝 4 (◎ ナーサリーテイル EV 0.79) (1,760円)",
+        "馬連 4-9 (◎-◯ BOX) (5,310円)"
+      ],
+      "evalDone": true,
       "usedModel": "gemini-4-hydrogen(MEDIUM)",
       "hitRate": 62.5,
       "breakEvenRate": 48.0,
       "expectedRoi": 104.5,
-      "intradayBiasConsistentR": 0
+      "intradayBiasConsistentR": 0,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 4,
+          "num": 4,
+          "name": "ナーサリーテイル",
+          "odds": "2.2"
+        },
+        {
+          "rank": "2",
+          "waku": 6,
+          "num": 9,
+          "name": "プリンセスデイジー",
+          "odds": "4.4"
+        },
+        {
+          "rank": "3",
+          "waku": 1,
+          "num": 1,
+          "name": "リフレクトザムーン",
+          "odds": "18.3"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              4
+            ],
+            "pay": 220
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              4,
+              9
+            ],
+            "pay": 590
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              4,
+              9
+            ],
+            "pay": 310
+          },
+          {
+            "nums": [
+              1,
+              4
+            ],
+            "pay": 670
+          },
+          {
+            "nums": [
+              1,
+              9
+            ],
+            "pay": 1210
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              4,
+              9
+            ],
+            "pay": 990
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              1,
+              4,
+              9
+            ],
+            "pay": 2510
+          }
+        ]
+      },
+      "maxOverlayRatio": 1.09,
+      "resultStatus": "🎯 的中 払戻14,820円 (回収率148.2% / +4,820円)"
     },
     {
       "raceId": "202643121012",
@@ -906,7 +1155,7 @@
       "postTime": "20:50",
       "isNew": false,
       "isGraded": false,
-      "rank": "Pass",
+      "rank": "S",
       "skill": "app-bayesian-nar",
       "predicted": true,
       "aiPredicted": true,
@@ -1175,30 +1424,118 @@
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "13番が出遅れ砂被り被災時は12番軸○-▲へ防衛移行。消し馬は前崩れ極端展開時のみ浮上。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "平均ペース・外枠差し優位。1番逃げを4番が追走、13番・12番が4角好位から抜け出す",
       "maxEv": 0.88,
       "coreSyntheticOdds": 0.86,
       "avgCoreWide": 3.07,
       "pivotType": "Pass",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.79 < 0.85)",
-      "investedYen": 0,
-      "returnYen": 0,
-      "actualRoi": 0.0,
-      "isHit": false,
-      "hitTickets": [],
-      "evalDone": false,
+      "investedYen": 10000,
+      "returnYen": 6120,
+      "actualRoi": 61.2,
+      "isHit": true,
+      "hitTickets": [
+        "ワイド 13-4 (◎-☆ 3点Core) (4,440円)",
+        "単勝 13 (◎ ネイティヴプライド EV 0.79) (1,680円)"
+      ],
+      "evalDone": true,
       "usedModel": "gemini-3.8-flash(MEDIUM)",
       "hitRate": 63.5,
       "breakEvenRate": 51.0,
       "expectedRoi": 108.5,
-      "intradayBiasConsistentR": 0
+      "intradayBiasConsistentR": 0,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 8,
+          "num": 13,
+          "name": "ネイティヴプライド",
+          "odds": "2.1"
+        },
+        {
+          "rank": "2",
+          "waku": 3,
+          "num": 4,
+          "name": "テリオスボス",
+          "odds": "5.4"
+        },
+        {
+          "rank": "3",
+          "waku": 3,
+          "num": 3,
+          "name": "キタノマヒロ",
+          "odds": "45.7"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              13
+            ],
+            "pay": 210
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              4,
+              13
+            ],
+            "pay": 710
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              4,
+              13
+            ],
+            "pay": 370
+          },
+          {
+            "nums": [
+              3,
+              13
+            ],
+            "pay": 2660
+          },
+          {
+            "nums": [
+              3,
+              4
+            ],
+            "pay": 2250
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              13,
+              4
+            ],
+            "pay": 1210
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              3,
+              4,
+              13
+            ],
+            "pay": 10240
+          }
+        ]
+      },
+      "maxOverlayRatio": 1.2,
+      "resultStatus": "🎯 的中 払戻6,120円 (回収率61.2% / -3,880円)"
     },
     {
       "raceId": "202648121011",
@@ -1426,26 +1763,22 @@
         [
           6,
           8
-        ],
-        [
-          4,
-          9
         ]
       ],
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "4番が包まれ失速時は6-8軸にスライド。10番の外差し急襲時はワイド下限防衛で回収担保。",
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "scenario": "8番逃げ・4番6番9番の先行集団形成でミドルペース。外枠からスムーズに運べる6番が有利、内枠勢は砂被り被弾リスク。",
       "maxEv": 0.84,
-      "coreSyntheticOdds": 0.57,
-      "avgCoreWide": 2.42,
+      "coreSyntheticOdds": 0.7,
+      "avgCoreWide": 2.2,
       "pivotType": "Pass",
-      "passReason": "期待値(EV)不足Pass (◎EV 0.74 < 0.85)",
+      "passReason": "NAR低配当圧縮(3点合成0.7倍/平均W 2.2倍)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -1456,16 +1789,103 @@
       "hitRate": 64.2,
       "breakEvenRate": 51.0,
       "expectedRoi": 104.5,
-      "intradayBiasConsistentR": 0
+      "intradayBiasConsistentR": 0,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 7,
+          "num": 9,
+          "name": "ショウナンナスカ",
+          "odds": "4.3"
+        },
+        {
+          "rank": "2",
+          "waku": 5,
+          "num": 6,
+          "name": "ゴールデンリング",
+          "odds": "2.8"
+        },
+        {
+          "rank": "3",
+          "waku": 6,
+          "num": 8,
+          "name": "ブライトビギニング",
+          "odds": "3.8"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              9
+            ],
+            "pay": 430
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              6,
+              9
+            ],
+            "pay": 510
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              6,
+              9
+            ],
+            "pay": 280
+          },
+          {
+            "nums": [
+              8,
+              9
+            ],
+            "pay": 280
+          },
+          {
+            "nums": [
+              6,
+              8
+            ],
+            "pay": 250
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              9,
+              6
+            ],
+            "pay": 1200
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              6,
+              8,
+              9
+            ],
+            "pay": 820
+          }
+        ]
+      },
+      "maxOverlayRatio": 1.05,
+      "resultStatus": "💤 見送りPass (NAR低配当圧縮(3点合成0.7倍/平均W 2.2倍))"
     }
   ],
   "multiLeg": {
     "predicted": true,
     "aiPredicted": true,
     "usedModel": "gemini-3.8-flash(MEDIUM)",
+    "isNarMulti": true,
     "date": "2026-12-10",
-    "engineVer": "v12.3-neon",
-    "summary": "【2026-12-10 Neon v12.3 EV重視・ポートフォリオ大減量編成】",
+    "engineVer": "v12.4-neon",
+    "summary": "【2026-12-10 Neon v12.4 2-Stage融合編成（南関トリプル馬単50円・裏目マルチ対応）】",
     "legs": [
       {
         "leg": 1,
@@ -1473,7 +1893,7 @@
         "venue": "船橋10R",
         "name": "フェイスフルブーツ...(B2B3)",
         "cond": "ダ1800m",
-        "postTime": "19:35",
+        "postTime": "19:39",
         "wR": 0.55,
         "typeBPlus": true,
         "note": "イルカンダとシドニーホバートの先行争いも船橋1800mでペース落ち着き好位〜中団差しが届く持続戦",
@@ -1541,7 +1961,37 @@
             "odds": 15.0,
             "note": "F:父:マインドユアビス(H:血統適性)"
           }
-        ]
+        ],
+        "actualTop3": [
+          {
+            "rank": "1",
+            "waku": 6,
+            "num": 9,
+            "name": "レジェンドマスター",
+            "odds": "79.4"
+          },
+          {
+            "rank": "2",
+            "waku": 6,
+            "num": 10,
+            "name": "デリュージョン",
+            "odds": "8.6"
+          },
+          {
+            "rank": "3",
+            "waku": 3,
+            "num": 3,
+            "name": "カーマンライン",
+            "odds": "26.2"
+          }
+        ],
+        "actualWinner": {
+          "rank": "1",
+          "waku": 6,
+          "num": 9,
+          "name": "レジェンドマスター",
+          "odds": "79.4"
+        }
       },
       {
         "leg": 2,
@@ -1549,7 +1999,7 @@
         "venue": "船橋11R",
         "name": "クイーンズオーディ...(B1)",
         "cond": "ダ1700m",
-        "postTime": "20:15",
+        "postTime": "20:17",
         "wR": 0.55,
         "typeBPlus": true,
         "note": "単騎逃げ9番を11番・6番が外から追い、直線スパイラルカーブから4番が安定差し切る平均〜やや先行有利展開（前残",
@@ -1617,7 +2067,37 @@
             "odds": 12.3,
             "note": "5枠で中団差し。近走7.5着平均とやや決め手不足で押さえ。"
           }
-        ]
+        ],
+        "actualTop3": [
+          {
+            "rank": "1",
+            "waku": 4,
+            "num": 4,
+            "name": "ナーサリーテイル",
+            "odds": "2.2"
+          },
+          {
+            "rank": "2",
+            "waku": 6,
+            "num": 9,
+            "name": "プリンセスデイジー",
+            "odds": "4.4"
+          },
+          {
+            "rank": "3",
+            "waku": 1,
+            "num": 1,
+            "name": "リフレクトザムーン",
+            "odds": "18.3"
+          }
+        ],
+        "actualWinner": {
+          "rank": "1",
+          "waku": 4,
+          "num": 4,
+          "name": "ナーサリーテイル",
+          "odds": "2.2"
+        }
       },
       {
         "leg": 3,
@@ -1693,7 +2173,37 @@
             "odds": 43.0,
             "note": "近走勝時計優秀も単勝43倍は極端な過小評価。巻き返し反発筆頭。"
           }
-        ]
+        ],
+        "actualTop3": [
+          {
+            "rank": "1",
+            "waku": 8,
+            "num": 13,
+            "name": "ネイティヴプライド",
+            "odds": "2.1"
+          },
+          {
+            "rank": "2",
+            "waku": 3,
+            "num": 4,
+            "name": "テリオスボス",
+            "odds": "5.4"
+          },
+          {
+            "rank": "3",
+            "waku": 3,
+            "num": 3,
+            "name": "キタノマヒロ",
+            "odds": "45.7"
+          }
+        ],
+        "actualWinner": {
+          "rank": "1",
+          "waku": 8,
+          "num": 13,
+          "name": "ネイティヴプライド",
+          "odds": "2.1"
+        }
       }
     ],
     "hedges": [
@@ -1712,23 +2222,73 @@
         "hedge100k": 7000
       }
     ],
-    "finishedLegs": 0
+    "finishedLegs": 3
   },
   "trackBiases": [
     {
       "venue": "名古屋",
-      "surf": "v12.3 (NAR:free)",
-      "trend": "名古屋[ダ]: 前半確定なし（標準バイアス）",
-      "consistentR": 0
+      "surf": "v12.4 (NAR:free)",
+      "trend": "名古屋[ダ](1R参考・3R未満±5%上限): 内0/外1",
+      "consistentR": 1
     },
     {
       "venue": "船橋",
-      "surf": "v12.3 (NAR:free)",
-      "trend": "船橋[ダ]: 前半確定なし（標準バイアス）",
-      "consistentR": 0
+      "surf": "v12.4 (NAR:free)",
+      "trend": "船橋[ダ](12R一致検証済): 1着内3/外6 → 【外枠(6〜8枠)優勢】",
+      "consistentR": 12
     }
   ],
-  "engineVer": "v12.3-neon",
-  "aiPlan": "JRA:plan2_neon(v12.3 ROI最大化) ／ NAR:無料枠稼働",
-  "updatedAt": "2026-12-10 08:27 JST"
+  "engineVer": "v12.4-neon",
+  "aiPlan": "JRA:v12.4 Neon統一 ／ NAR:無料枠稼働",
+  "updatedAt": "2026-12-10 22:06 JST",
+  "narEarlyResults": {
+    "202643121001": {
+      "venue": "船橋",
+      "r": 1,
+      "waku": 2,
+      "num": 2
+    },
+    "202643121002": {
+      "venue": "船橋",
+      "r": 2,
+      "waku": 2,
+      "num": 2
+    },
+    "202643121003": {
+      "venue": "船橋",
+      "r": 3,
+      "waku": 4,
+      "num": 4
+    },
+    "202643121004": {
+      "venue": "船橋",
+      "r": 4,
+      "waku": 6,
+      "num": 8
+    },
+    "202643121005": {
+      "venue": "船橋",
+      "r": 5,
+      "waku": 6,
+      "num": 6
+    },
+    "202643121006": {
+      "venue": "船橋",
+      "r": 6,
+      "waku": 8,
+      "num": 10
+    },
+    "202643121007": {
+      "venue": "船橋",
+      "r": 7,
+      "waku": 8,
+      "num": 14
+    },
+    "202643121008": {
+      "venue": "船橋",
+      "r": 8,
+      "waku": 4,
+      "num": 4
+    }
+  }
 }

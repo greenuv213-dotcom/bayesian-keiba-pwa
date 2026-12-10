@@ -260,7 +260,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (期待値不足新馬 (◎EV 0.65 < 0.85))",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "payouts": {
         "win": [
           {
@@ -340,14 +340,15 @@
       ],
       "maxEv": 0.98,
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "avgCoreWide": 3.3,
-      "passReason": "期待値不足新馬 (◎EV 0.65 < 0.85)"
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "maxOverlayRatio": 1.38
     },
     {
       "raceId": "202608050506",
@@ -487,7 +488,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (少頭数(7頭)・低配当圧縮(平均W 2.4倍))",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "payouts": {
         "win": [
           {
@@ -554,36 +555,29 @@
       "evalDone": false,
       "isGraded": false,
       "m3": 67.8,
-      "coreSyntheticOdds": 0.59,
+      "coreSyntheticOdds": 1.28,
       "coreConnections": [
         [
           7,
-          5
-        ],
-        [
-          7,
-          1
-        ],
-        [
-          5,
-          1
-        ],
-        [
-          7,
           6
+        ],
+        [
+          7,
+          1
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "少頭数(7頭)・低配当圧縮(平均W 2.4倍)",
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
       "maxEv": 0.82,
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.3_roi_maximized",
-      "avgCoreWide": 2.4
+      "strategyProfile": "v12.4_box_overlay",
+      "avgCoreWide": 2.6,
+      "maxOverlayRatio": 1.02
     },
     {
       "raceId": "202608050509",
@@ -593,7 +587,7 @@
       "name": "秋明菊賞",
       "surfaceDist": "芝1400m",
       "postTime": "14:25",
-      "rank": "A",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -772,10 +766,10 @@
           "odds": "21.5"
         }
       ],
-      "investedYen": 10000,
+      "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "❌ 不不的中 回収率0.0%",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "payouts": {
         "win": [
           {
@@ -839,10 +833,10 @@
       },
       "actualRoi": 0.0,
       "hitTickets": [],
-      "evalDone": true,
+      "evalDone": false,
       "isGraded": false,
       "m3": 69.1,
-      "coreSyntheticOdds": 1.23,
+      "coreSyntheticOdds": 1.55,
       "coreConnections": [
         [
           4,
@@ -853,10 +847,6 @@
           8
         ],
         [
-          6,
-          8
-        ],
-        [
           4,
           3
         ]
@@ -864,13 +854,15 @@
       "pivotType": "Pass",
       "maxEv": 2.93,
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.3_roi_maximized",
-      "avgCoreWide": 5.33
+      "strategyProfile": "v12.4_box_overlay",
+      "avgCoreWide": 5.1,
+      "maxOverlayRatio": 1.18,
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外"
     },
     {
       "raceId": "202608050510",
@@ -1185,7 +1177,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (期待値(EV)不足Pass (◎EV 0.41 < 0.85))",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "payouts": {
         "win": [
           {
@@ -1252,7 +1244,7 @@
       "evalDone": false,
       "isGraded": false,
       "m3": 47.9,
-      "coreSyntheticOdds": 1.58,
+      "coreSyntheticOdds": 5.57,
       "coreConnections": [
         [
           7,
@@ -1265,22 +1257,19 @@
         [
           3,
           10
-        ],
-        [
-          7,
-          5
         ]
       ],
       "maxEv": 0.41,
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.3_roi_maximized",
-      "avgCoreWide": 33.45,
-      "passReason": "期待値(EV)不足Pass (◎EV 0.41 < 0.85)"
+      "strategyProfile": "v12.4_box_overlay",
+      "avgCoreWide": 43.87,
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "maxOverlayRatio": 1.14
     },
     {
       "raceId": "202608050511",
@@ -1290,7 +1279,7 @@
       "name": "シトリンS",
       "surfaceDist": "ダ1900m",
       "postTime": "15:40",
-      "rank": "A",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -1627,10 +1616,10 @@
           "odds": "20.2"
         }
       ],
-      "investedYen": 10000,
+      "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "❌ 不不的中 回収率0.0%",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "payouts": {
         "win": [
           {
@@ -1694,10 +1683,10 @@
       },
       "actualRoi": 0.0,
       "hitTickets": [],
-      "evalDone": true,
+      "evalDone": false,
       "isGraded": false,
       "m3": 54.9,
-      "coreSyntheticOdds": 1.64,
+      "coreSyntheticOdds": 2.07,
       "coreConnections": [
         [
           3,
@@ -1708,23 +1697,21 @@
           10
         ],
         [
-          4,
-          10
-        ],
-        [
           3,
           14
         ]
       ],
       "maxEv": 3.45,
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.3_roi_maximized",
-      "avgCoreWide": 7.9
+      "strategyProfile": "v12.4_box_overlay",
+      "avgCoreWide": 7.87,
+      "maxOverlayRatio": 1.07,
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外"
     },
     {
       "raceId": "202603030509",
@@ -1734,7 +1721,7 @@
       "name": "高湯温泉特別",
       "surfaceDist": "芝1800m",
       "postTime": "14:10",
-      "rank": "A",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -2004,10 +1991,10 @@
           "odds": "59.9"
         }
       ],
-      "investedYen": 10000,
+      "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "❌ 不不的中 回収率0.0%",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "payouts": {
         "win": [
           {
@@ -2071,10 +2058,10 @@
       },
       "actualRoi": 0.0,
       "hitTickets": [],
-      "evalDone": true,
+      "evalDone": false,
       "isGraded": false,
       "m3": 47.9,
-      "coreSyntheticOdds": 4.64,
+      "coreSyntheticOdds": 6.56,
       "coreConnections": [
         [
           17,
@@ -2087,22 +2074,20 @@
         [
           4,
           5
-        ],
-        [
-          17,
-          6
         ]
       ],
       "maxEv": 4.11,
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "pivotType": "Pass",
-      "avgCoreWide": 20.27
+      "avgCoreWide": 21.77,
+      "maxOverlayRatio": 0.99,
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外"
     },
     {
       "raceId": "202603030510",
@@ -2385,7 +2370,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (◎オッズ121.5倍(17人気)が上位軸適正帯(1.2-15.0)外)",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "payouts": {
         "win": [
           {
@@ -2452,7 +2437,7 @@
       "evalDone": false,
       "isGraded": false,
       "m3": 42.1,
-      "coreSyntheticOdds": 2.18,
+      "coreSyntheticOdds": 5.53,
       "coreConnections": [
         [
           12,
@@ -2463,25 +2448,22 @@
           7
         ],
         [
-          6,
-          7
-        ],
-        [
           12,
           1
         ]
       ],
       "maxEv": 0.91,
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.3_roi_maximized",
+      "strategyProfile": "v12.4_box_overlay",
       "pivotType": "Pass",
-      "passReason": "◎オッズ121.5倍(17人気)が上位軸適正帯(1.2-15.0)外",
-      "avgCoreWide": 13.4
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "avgCoreWide": 16.67,
+      "maxOverlayRatio": 1.02
     },
     {
       "raceId": "202603030511",
@@ -2491,7 +2473,7 @@
       "name": "福島記念",
       "surfaceDist": "芝2000m",
       "postTime": "15:20",
-      "rank": "S",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "horses": [
@@ -2819,10 +2801,10 @@
           "odds": "8.1"
         }
       ],
-      "investedYen": 10000,
+      "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "❌ 不不的中 回収率0.0%",
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
       "payouts": {
         "win": [
           {
@@ -2886,10 +2868,10 @@
       },
       "actualRoi": 0.0,
       "hitTickets": [],
-      "evalDone": true,
+      "evalDone": false,
       "isGraded": true,
       "m3": 44.7,
-      "coreSyntheticOdds": 2.8,
+      "coreSyntheticOdds": 3.56,
       "coreConnections": [
         [
           11,
@@ -2902,21 +2884,19 @@
         [
           5,
           9
-        ],
-        [
-          11,
-          6
         ]
       ],
       "maxEv": 2.31,
       "portfolioRules": {
-        "coreRatio": 0.7,
-        "alphaRatio": 0.3,
-        "coreLineCap": 4,
+        "coreRatio": 0.6,
+        "alphaRatio": 0.4,
+        "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.3_roi_maximized",
-      "avgCoreWide": 13.95
+      "strategyProfile": "v12.4_box_overlay",
+      "avgCoreWide": 14.23,
+      "maxOverlayRatio": 1.09,
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外"
     }
   ],
   "updatedAt": "2026-11-22 14:41 JST",
@@ -2933,5 +2913,5 @@
       "trend": "福島当日実測(3R集計): 1着内枠1回/外枠2回 → 【内外フラット】"
     }
   ],
-  "engineVer": "v12.3-neon"
+  "engineVer": "v12.4-neon"
 }
