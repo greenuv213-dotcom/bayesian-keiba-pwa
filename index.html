@@ -6,7 +6,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Bayesian競馬AI" />
-  <title>Bayesian Keiba AI — JRA/NAR 階層ベイズ予想PWA (Neon v12.1)</title>
+  <title>Bayesian Keiba AI — JRA/NAR 階層ベイズ予想PWA (Neon v12.4)</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     body {
@@ -77,7 +77,7 @@
         <div class="flex items-center justify-between gap-2">
           <div>
             <div class="flex items-center gap-1.5 flex-wrap">
-              <span id="multiLegSkillBadge" class="text-[11px] bg-indigo-500/20 border border-indigo-400/40 text-indigo-300 px-2 py-0.5 rounded font-semibold">app-bayesian-win5 (v11.3 Neon)</span>
+              <span id="multiLegSkillBadge" class="text-[11px] bg-indigo-500/20 border border-indigo-400/40 text-indigo-300 px-2 py-0.5 rounded font-semibold">app-bayesian-win5 (v11.5 Neon)</span>
               <span id="multiLegAiBadge" class="text-[10px] bg-slate-800 text-slate-300 px-2 py-0.5 rounded font-bold">読込中</span>
             </div>
             <h2 id="multiLegTitle" class="text-base font-bold text-white mt-1">JRA WIN5 2-Stage融合＆Plan C直交最適化</h2>
@@ -94,7 +94,7 @@
         <div class="bg-slate-950/80 border border-slate-800 rounded-xl p-3 space-y-2.5">
           <div class="flex items-center justify-between gap-2">
             <span class="text-xs text-slate-300 font-bold">💰 総予算変更（5,000円〜50,000円）</span>
-            <span class="text-[11px] text-emerald-400 whitespace-nowrap">Plan C(直交3枚)・A 同時計算</span>
+            <span id="multiLegPlanNote" class="text-[11px] text-emerald-400 whitespace-nowrap">Plan C(直交3枚)・A 同時計算</span>
           </div>
           <input id="win5BudgetSlider" type="range" min="5000" max="50000" step="1000" value="10000" oninput="updateWin5Budget(this.value)" class="w-full" />
           <div class="flex gap-1.5 flex-wrap">
@@ -137,7 +137,7 @@
 
       <div class="grid grid-cols-2 gap-2.5">
         <div class="bg-slate-900 border border-slate-800 rounded-xl p-3">
-          <div class="text-[11px] text-slate-400">総合回収率（厳選1万円基準）</div>
+          <div class="text-[11px] text-slate-400">総合回収率（AI厳選1万円基準）</div>
           <div id="statTotalRoi" class="text-2xl font-extrabold text-emerald-400 mt-0.5">--%</div>
           <div id="statTotalProfit" class="text-[11px] text-slate-400 mt-1">集計中...</div>
         </div>
@@ -151,7 +151,7 @@
       <div id="statSourceCompareBox" class="bg-slate-900 border border-slate-800 rounded-xl p-3 space-y-2">
         <div class="flex items-center justify-between">
           <h3 class="text-xs font-bold text-indigo-300">🧠 AI本推論 vs 📊 事前算出 精度比較</h3>
-          <span class="text-[10px] text-slate-400">モデル効果検証</span>
+          <span class="text-[10px] text-slate-400">v12.4はAI済のみ実購入評価</span>
         </div>
         <div id="statSourceCompare" class="grid grid-cols-2 gap-2 text-xs"></div>
       </div>
@@ -185,14 +185,14 @@
     <section id="view-skills" class="hidden space-y-3">
       <div class="bg-slate-900 border border-slate-800 rounded-xl p-3.5 space-y-2.5">
         <div class="flex items-center justify-between gap-2 flex-wrap">
-          <h2 class="text-sm font-bold text-white">🧬 Neon v12.1 厳密Benter融合エンジン</h2>
-          <span id="skillAiPlanBadge" class="text-[11px] bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 px-2 py-0.5 rounded font-bold">JRA:Neon統一 / NAR:無料枠稼働</span>
+          <h2 class="text-sm font-bold text-white">🧬 Neon v12.4 Core60/Alpha40馬連BOXエンジン</h2>
+          <span id="skillAiPlanBadge" class="text-[11px] bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 px-2 py-0.5 rounded font-bold">JRA:v12.4 Neon統一 ／ NAR:無料枠稼働</span>
         </div>
         <ul class="text-xs text-slate-300 space-y-1.5 leading-relaxed list-disc pl-4">
-          <li><b>点数別Pass校正 ＆ 芝ダ分離バイアス</b>：ワイド点数に応じた適正合成下限（2点<code>0.92</code>・3点<code>0.80</code>・4点<code>0.68</code>）と上位軸（<code>1.4〜5.5倍</code>）へ最適化。当日バイアスは芝・ダートを完全分離してAIへ連携。</li>
-          <li><b>スマートマネー急落自動検知</b>：朝オッズ比で <b>-25%以上急落</b> した馬を自動検出し、AI推論＋融合モデルへ反映（画面上にも <code>🔥急落</code> バッジ表示）。</li>
-          <li><b>Core 62% / Alpha 38% ＋ ◎単勝優先保護</b>：<code>◎-☆</code> 結線を維持したワイド2〜4点で防衛しつつ、Alphaでは <b>◎単勝を必ず保護</b>（<code>O◎ &lt; 2.0</code> 時のみ◎◯2段単勝）＋馬連2点＋少点数3連複を配分。</li>
-          <li><b>JRA有料Neon統一 ＆ NAR無料枠フル稼働</b>：JRAはWIN5・G1含め全面 <code>gemini-4-neon</code>、NARは南関9〜12R・交流重賞を専用無料キー（<code>GEMINI_FREE_API_KEY</code>）で最大5鞍/回自動予想。</li>
+          <li><b>逆選択EV足切り廃止 ＆ ◎適正軸上限厳守</b>：◎8倍以上の穴暴走を完全Pass化しつつ、<b>JRA 1.4〜7.0倍 / 新馬 1.2〜6.0倍 / NAR 1.3〜6.5倍</b>の上位実力軸 × 上位4頭オーバーレイ（<code>f/q ≥ 1.06</code>）を通過。<code>O ≤ 4.5倍</code>の1〜2人気保護と単一馬<code>f ≤ 45%</code>（WIN5は<code>42%</code>）クランプを実装。</li>
+          <li><b>Core 60%（ワイド最大3点）＋ Alpha 40%（◎◯▲馬連3点BOX）</b>：4点分散トリガミを廃止し8〜10頭はワイド2点・11頭以上は3点へ圧縮。Alphaに<b>◎-◯ / ◎-▲ / ◯-▲ の馬連3点BOX</b>を配置し、◯▲ワンツー＆裏決着を確実に回収。</li>
+          <li><b>WIN5最優先AI実行 ＆ NAR1R〜8R軽量バイアス収集</b>：WIN5へ最優先で<code>gemini-4-neon (HIGH)</code>を割り当て。NARは1R〜8R確定枠を自動集計して船橋外枠等の当日バイアスを9R〜12Rへ反映。</li>
+          <li><b>NARトリプル馬単「裏目・2着付けマルチ」対応</b>：◎の2着惜敗・▲の突き抜けに合わせ、2頭選択は裏表マルチ・3頭以上選択は上位3頭（◎◯▲）を1着欄へ自動拡張。</li>
         </ul>
       </div>
 
@@ -204,7 +204,7 @@
         </div>
         <label class="flex items-center gap-2 bg-slate-950/70 border border-slate-800 rounded-lg px-2.5 py-2 text-[11px] text-slate-300 cursor-pointer">
           <input id="auditAiOnlyCheck" type="checkbox" onchange="renderAuditCounts()" class="rounded accent-emerald-500 w-3.5 h-3.5" />
-          <span>🧠 <b>AI本推論のみ抽出</b>（OFF＝事前算出も含む全確定レース）</span>
+          <span>🧠 <b>AI本推論のみ抽出</b>（OFF＝全確定レース）</span>
         </label>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
           <button onclick="copyAllPostRaceAuditPrompt('jra')" class="w-full bg-emerald-500 hover:bg-emerald-400 active:scale-[0.99] text-slate-950 font-extrabold text-xs py-2.5 px-3 rounded-xl transition flex items-center justify-center gap-1.5">
@@ -255,7 +255,7 @@
 
         <div class="bg-slate-950 border border-slate-800 rounded-xl p-2.5 space-y-2">
           <div class="flex items-center justify-between text-[11px] gap-2">
-            <span class="text-emerald-400 font-bold">🧠 Neon v12.1 厳密2-Stage融合＆3シナリオ推論</span>
+            <span class="text-emerald-400 font-bold">🧠 Neon v12.4 厳密2-Stage融合＆3シナリオ推論</span>
             <span id="modalPivotInfo" class="text-slate-400 font-mono shrink-0"></span>
           </div>
           <div id="modalNeonMetaRow" class="flex flex-wrap gap-1 text-[10px]"></div>
@@ -271,8 +271,8 @@
         <div class="bg-gradient-to-br from-emerald-950/50 via-slate-900 to-slate-950 border border-emerald-500/40 rounded-xl p-3 space-y-2.5">
           <div class="flex items-center justify-between gap-2">
             <div class="min-w-0">
-              <div id="modalTicketHeaderTitle" class="text-xs text-emerald-300 font-bold">💰 Neon v12.1配分（Core62%・Alpha38%）</div>
-              <div id="modalOddsSourceLabel" class="text-[11px] text-slate-400">ワイド2-4点防衛（◎-☆維持）＋◎単勝優先保護・馬連2点・少点数3連複</div>
+              <div id="modalTicketHeaderTitle" class="text-xs text-emerald-300 font-bold">💰 Neon v12.4配分（Core60%・Alpha40%馬連BOX）</div>
+              <div id="modalOddsSourceLabel" class="text-[11px] text-slate-400">ワイド2-3点集中防衛＋◎◯▲馬連3点BOX・EV上位単勝・M3≥40%時3連複</div>
             </div>
             <span id="modalBudgetValue" class="shrink-0 text-lg font-extrabold text-amber-400 whitespace-nowrap">10,000円</span>
           </div>
@@ -373,9 +373,9 @@
       return keys[keys.length - 1];
     }
 
-    function getMinSynthForLines(lines, isNew = false) {
-      if (isNew) return lines <= 2 ? 0.88 : (lines === 3 ? 0.76 : 0.64);
-      return lines <= 2 ? 0.92 : (lines === 3 ? 0.80 : 0.68);
+    function getMinSynthForLines(lines, isAlt = false) {
+      if (isAlt) return lines <= 2 ? 0.85 : 0.72;
+      return lines <= 2 ? 0.90 : 0.78;
     }
 
     function normalizeProbScaleClient(horses) {
@@ -561,7 +561,8 @@
       document.getElementById("modeBtnJra").className = !isNar ? "text-xs font-extrabold px-2.5 py-1 rounded-md bg-emerald-500 text-slate-950 transition" : "text-xs font-bold px-2.5 py-1 rounded-md text-slate-400 transition";
       document.getElementById("modeBtnNar").className = isNar ? "text-xs font-extrabold px-2.5 py-1 rounded-md bg-amber-400 text-slate-950 transition" : "text-xs font-bold px-2.5 py-1 rounded-md text-slate-400 transition";
       document.getElementById("navMultiLegLabel").textContent = isNar ? "トリプル馬単" : "WIN5予想";
-      document.getElementById("multiLegSkillBadge").textContent = isNar ? "app-bayesian-nar (v7.2 Neon)" : "app-bayesian-win5 (v11.3 Neon)";
+      document.getElementById("multiLegSkillBadge").textContent = isNar ? "app-bayesian-nar (v7.4 裏目マルチ)" : "app-bayesian-win5 (v11.5 Neon)";
+      document.getElementById("multiLegPlanNote").textContent = isNar ? "裏目・2着付けマルチ対応(50円)" : "Plan C(直交3枚)・A 同時計算";
       document.getElementById("multiLegTitle").innerHTML = isNar ? "南関 トリプル馬単（10R・11R・12R）最適化" : "JRA WIN5 2-Stage融合＆Plan C直交最適化";
 
       state.selectedDate = pickDefaultDateKey(getActiveDB());
@@ -583,9 +584,9 @@
     function renderAiPlanBadge() {
       const el = document.getElementById("skillAiPlanBadge");
       if (!el) return;
-      const plan = (STATS_DATA && STATS_DATA.aiPlan) || "JRA:Neon統一 / NAR:無料枠稼働";
+      const plan = (STATS_DATA && STATS_DATA.aiPlan) || "JRA:v12.4 Neon統一 ／ NAR:無料枠稼働";
       const labels = {
-        plan2_neon: "JRA:Neon統一 / NAR:無料枠稼働",
+        plan2_neon: "JRA:v12.4 Neon統一 ／ NAR:無料枠稼働",
         plan1_hydrogen: "plan1_hydrogen (Hydrogen上限解除)",
         free: "free (Hydrogen + 3.8 Flash)"
       };
@@ -782,13 +783,14 @@
         const neonTag = r.m3 != null
           ? `<span class="text-[10px] bg-indigo-500/15 border border-indigo-400/30 text-indigo-300 px-1.5 py-0.5 rounded font-mono">M3:${Number(r.m3).toFixed(0)}%</span>`
           : "";
-        const lines = Number(r.portfolioRules?.coreLineCap) || 4;
-        const minSynth = getMinSynthForLines(lines, r.rank === "New");
+        const lines = Number(r.portfolioRules?.coreLineCap) || 3;
+        const isAlt = (r.rank === "New" || state.circuitMode === "nar");
+        const minSynth = getMinSynthForLines(lines, isAlt);
         const synthTag = r.coreSyntheticOdds != null
           ? `<span class="text-[10px] ${Number(r.coreSyntheticOdds) < minSynth ? "bg-rose-500/15 border-rose-400/30 text-rose-300" : "bg-sky-500/15 border-sky-400/30 text-sky-300"} border px-1.5 py-0.5 rounded font-mono">合${Number(r.coreSyntheticOdds).toFixed(2)}</span>`
           : "";
         const avgWTag = r.avgCoreWide != null
-          ? `<span class="text-[10px] ${Number(r.avgCoreWide) >= 3.4 ? "bg-emerald-500/20 border-emerald-400/40 text-emerald-300" : "bg-slate-800 border-slate-700 text-slate-300"} border px-1.5 py-0.5 rounded font-mono">W平均${Number(r.avgCoreWide).toFixed(1)}</span>`
+          ? `<span class="text-[10px] ${Number(r.avgCoreWide) >= 3.1 ? "bg-emerald-500/20 border-emerald-400/40 text-emerald-300" : "bg-slate-800 border-slate-700 text-slate-300"} border px-1.5 py-0.5 rounded font-mono">W平均${Number(r.avgCoreWide).toFixed(1)}</span>`
           : "";
         const dropHorse = sortedH.find(h => Number(h.oddsDropPct) >= 25);
         const dropTag = dropHorse
@@ -889,17 +891,22 @@
 
       const mRow = document.getElementById("modalNeonMetaRow");
       const metaBadges = [];
-      const lines = Number(race.portfolioRules?.coreLineCap) || 4;
-      const minSynth = getMinSynthForLines(lines, race.rank === "New");
-      metaBadges.push(`<span class="bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 px-1.5 py-0.5 rounded font-bold">💎 Core62/Alpha38</span>`);
+      const lines = Number(race.portfolioRules?.coreLineCap) || 3;
+      const isAlt = (race.rank === "New" || state.circuitMode === "nar");
+      const minSynth = getMinSynthForLines(lines, isAlt);
+      metaBadges.push(`<span class="bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 px-1.5 py-0.5 rounded font-bold">💎 Core60/Alpha40 BOX</span>`);
       if (race.m3 != null) metaBadges.push(`<span class="bg-indigo-500/20 text-indigo-300 border border-indigo-400/30 px-1.5 py-0.5 rounded font-mono">M3 ${Number(race.m3).toFixed(1)}%</span>`);
       if (race.coreSyntheticOdds != null) {
         const scCls = Number(race.coreSyntheticOdds) < minSynth ? "bg-rose-500/20 text-rose-300 border-rose-400/40" : "bg-sky-500/20 text-sky-300 border-sky-400/30";
         metaBadges.push(`<span class="${scCls} border px-1.5 py-0.5 rounded font-mono">${lines}点合成 ${Number(race.coreSyntheticOdds).toFixed(2)}倍</span>`);
       }
       if (race.avgCoreWide != null) {
-        const awCls = Number(race.avgCoreWide) >= 3.4 ? "bg-emerald-500/25 text-emerald-200 border-emerald-400/50" : (Number(race.avgCoreWide) >= 2.5 ? "bg-amber-500/20 text-amber-200 border-amber-400/40" : "bg-rose-500/20 text-rose-300 border-rose-400/40");
+        const awCls = Number(race.avgCoreWide) >= 3.1 ? "bg-emerald-500/25 text-emerald-200 border-emerald-400/50" : (Number(race.avgCoreWide) >= 2.2 ? "bg-amber-500/20 text-amber-200 border-amber-400/40" : "bg-rose-500/20 text-rose-300 border-rose-400/40");
         metaBadges.push(`<span class="${awCls} border px-1.5 py-0.5 rounded font-mono font-bold">平均W ${Number(race.avgCoreWide).toFixed(1)}倍</span>`);
+      }
+      if (race.maxOverlayRatio != null) {
+        const ovCls = Number(race.maxOverlayRatio) >= 1.10 ? "bg-emerald-500/20 text-emerald-200 border-emerald-400/40" : "bg-slate-800 text-slate-300 border-slate-700";
+        metaBadges.push(`<span class="${ovCls} border px-1.5 py-0.5 rounded font-mono">最大f/q ${Number(race.maxOverlayRatio).toFixed(2)}</span>`);
       }
       if (race.wR != null) metaBadges.push(`<span class="bg-slate-800 text-slate-300 border border-slate-700 px-1.5 py-0.5 rounded font-mono">融合wR ${Number(race.wR).toFixed(2)}</span>`);
       if (race.intradayBiasConsistentR != null) {
@@ -969,7 +976,7 @@
           : "";
         const evVal = ((Number(h.f) || 0) / 100.0) * (Number(h.odds) || 0);
         const evSpan = (Number(h.odds) > 1.0 && Number(h.odds) < 50.0)
-          ? `<span class="text-[10px] font-mono ${evVal >= 1.00 ? "text-emerald-300 font-bold" : (evVal >= 0.88 ? "text-amber-300" : "text-slate-500")}">EV:${evVal.toFixed(2)}</span>`
+          ? `<span class="text-[10px] font-mono ${evVal >= 1.00 ? "text-emerald-300 font-bold" : (evVal >= 0.85 ? "text-amber-300" : "text-slate-500")}">EV:${evVal.toFixed(2)}</span>`
           : "";
         const clampBadge = (h.wUsed != null && Number(h.wUsed) <= 0.20)
           ? `<span class="text-[9px] bg-rose-500/20 border border-rose-400/40 text-rose-300 px-1 py-0.5 rounded font-mono">w=${Number(h.wUsed).toFixed(2)}</span>`
@@ -1061,10 +1068,11 @@
       return { val: fallback, isLive: false };
     }
 
-    // auto_predict.py (v12.1-neon) と100%同期: Core 62% (◎-☆維持・2〜4点) + Alpha 38% (◎単勝優先保護・馬連2点・少点数3連複)
+    // auto_predict.py (v12.4-neon) と100%同期: Core 60% (ワイド最大3点・少頭数/低オッズ2点) + Alpha 40% (◎◯▲馬連3点BOX + EV単勝1点 + M3>=40%時3連複)
     function buildFullSkillTickets(race, B = 10000) {
       const effHorses = getEffectiveHorses(race);
-      const sorted = [...effHorses].sort((a, b) => ((Number(b.f) || 0) * 0.55 + (Number(b.top3) || 0) * 0.45) - ((Number(a.f) || 0) * 0.55 + (Number(a.top3) || 0) * 0.45));
+      const nActive = effHorses.length;
+      const sorted = [...effHorses].sort((a, b) => ((Number(b.f) || 0) * 0.56 + (Number(b.top3) || 0) * 0.44) - ((Number(a.f) || 0) * 0.56 + (Number(a.top3) || 0) * 0.44));
       const valid = sorted.filter(h => !["消", "危", "無"].includes(h.mark));
       const pool = valid.length >= 4 ? valid : sorted.filter(h => h.mark !== "消");
       const h1 = pool[0], h2 = pool[1], h3 = pool[2] || h2;
@@ -1092,45 +1100,40 @@
       const w14 = lookupWideOddsClient(wm, h1.num, h4.num, Math.max(1.9, Number((Math.sqrt(o1*o4)*0.75).toFixed(1))));
       const liveWideUsed = w12.isLive || w13.isLive;
 
-      const coreBudget = Math.round((B * 0.62) / 100) * 100;
+      const coreBudget = Math.round((B * 0.60) / 100) * 100;
       const alphaBudget = Math.max(500, B - coreBudget);
-      const maxLongshot = Math.floor(B * 0.30);
+      const maxLongshot = Math.floor(B * 0.25);
 
       let coreDefs = [];
-      let coreModeLabel = "4点Core(◎-☆維持)";
-      if (o1 <= 1.8) {
-        coreModeLabel = "O◎≤1.8 2点圧縮Core";
+      let coreModeLabel = "3点集中Core";
+      if (nActive <= 10 || o1 <= 1.8) {
+        coreModeLabel = nActive <= 10 ? `少頭数(${nActive}頭) 2点圧縮Core` : "O◎≤1.8 2点圧縮Core";
         const candPartners = [
-          { h: h2, w: w12, o: o2, comb: `${h1.num} － ${h2.num} (◎－◯ 2点Core)` },
-          { h: h3, w: w13, o: o3, comb: `${h1.num} － ${h3.num} (◎－▲ 2点Core)` }
+          { h: h2, w: w12, o: o2, comb: `${h1.num} － ${h2.num} (◎－◯ 2点Core)`, prio: false },
+          { h: h3, w: w13, o: o3, comb: `${h1.num} － ${h3.num} (◎－▲ 2点Core)`, prio: false }
         ];
         if (h4.num !== h3.num) {
-          candPartners.push({ h: h4, w: w14, o: o4, comb: `${h1.num} － ${h4.num} (◎－${forcedFav ? "人気" : "☆"} 2点Core)` });
+          candPartners.push({ h: h4, w: w14, o: o4, comb: `${h1.num} － ${h4.num} (◎－${forcedFav ? "人気馬" : "☆"} 2点Core)`, prio: forcedFav });
         }
-        candPartners.sort((a, b) => ((b.w.val >= 2.6 ? 1 : 0) - (a.w.val >= 2.6 ? 1 : 0)) || (b.w.val - a.w.val));
+        candPartners.sort((a, b) => ((b.prio ? 1 : 0) - (a.prio ? 1 : 0)) || ((b.w.val >= 2.5 ? 1 : 0) - (a.w.val >= 2.5 ? 1 : 0)) || (b.w.val - a.w.val));
         coreDefs = candPartners.slice(0, 2).map(p => ({
           poolKey: "wide", nums: [h1.num, p.h.num], comb: p.comb,
           hitProb: Math.max(15, pl.probWide(h1.num, p.h.num)),
           baseOdds: p.w.val, isLiveOdds: p.w.isLive, isLs: (o1 >= 10 || p.o >= 10)
         }));
-      } else if (o1 <= 2.2) {
-        coreModeLabel = "O◎≤2.2 3点軸Core";
-        coreDefs = [
-          { poolKey: "wide", nums: [h1.num, h2.num], comb: `${h1.num} － ${h2.num} (◎－◯ 3点Core)`, hitProb: Math.max(18, pl.probWide(h1.num, h2.num)), baseOdds: w12.val, isLiveOdds: w12.isLive, isLs: (o1 >= 10 || o2 >= 10) },
-          { poolKey: "wide", nums: [h1.num, h3.num], comb: `${h1.num} － ${h3.num} (◎－▲ 3点Core)`, hitProb: Math.max(15, pl.probWide(h1.num, h3.num)), baseOdds: w13.val, isLiveOdds: w13.isLive, isLs: (o1 >= 10 || o3 >= 10) }
-        ];
-        if (h4.num !== h3.num) {
-          coreDefs.push({ poolKey: "wide", nums: [h1.num, h4.num], comb: `${h1.num} － ${h4.num} (◎－${forcedFav ? "人気馬" : "☆"} 3点Core)`, hitProb: Math.max(12, pl.probWide(h1.num, h4.num)), baseOdds: w14.val, isLiveOdds: w14.isLive, isLs: (o1 >= 10 || o4 >= 10) });
-        }
       } else {
         coreDefs = [
           { poolKey: "wide", nums: [h1.num, h2.num], comb: `${h1.num} － ${h2.num} (◎－◯ Core)`, hitProb: Math.max(18, pl.probWide(h1.num, h2.num)), baseOdds: w12.val, isLiveOdds: w12.isLive, isLs: (o1 >= 10 || o2 >= 10) },
-          { poolKey: "wide", nums: [h1.num, h3.num], comb: `${h1.num} － ${h3.num} (◎－▲ Core)`, hitProb: Math.max(15, pl.probWide(h1.num, h3.num)), baseOdds: w13.val, isLiveOdds: w13.isLive, isLs: (o1 >= 10 || o3 >= 10) },
-          { poolKey: "wide", nums: [h2.num, h3.num], comb: `${h2.num} － ${h3.num} (◯－▲ タテ目防衛)`, hitProb: Math.max(13, pl.probWide(h2.num, h3.num)), baseOdds: w23.val, isLiveOdds: w23.isLive, isLs: (o2 >= 10 || o3 >= 10) }
+          { poolKey: "wide", nums: [h1.num, h3.num], comb: `${h1.num} － ${h3.num} (◎－▲ Core)`, hitProb: Math.max(15, pl.probWide(h1.num, h3.num)), baseOdds: w13.val, isLiveOdds: w13.isLive, isLs: (o1 >= 10 || o3 >= 10) }
         ];
-        if (h4.num !== h3.num) {
-          const tag4 = forcedFav ? "◎－人気馬 強制Core" : "◎－☆ 強制Core";
-          coreDefs.push({ poolKey: "wide", nums: [h1.num, h4.num], comb: `${h1.num} － ${h4.num} (${tag4})`, hitProb: Math.max(12, pl.probWide(h1.num, h4.num)), baseOdds: w14.val, isLiveOdds: w14.isLive, isLs: (o1 >= 10 || o4 >= 10) });
+        if (forcedFav && ![h1.num, h2.num, h3.num].includes(h4.num)) {
+          coreDefs.push({ poolKey: "wide", nums: [h1.num, h4.num], comb: `${h1.num} － ${h4.num} (◎－人気馬 強制Core)`, hitProb: Math.max(12, pl.probWide(h1.num, h4.num)), baseOdds: w14.val, isLiveOdds: w14.isLive, isLs: (o1 >= 10 || o4 >= 10) });
+        } else if (o1 >= 2.4) {
+          coreDefs.push({ poolKey: "wide", nums: [h2.num, h3.num], comb: `${h2.num} － ${h3.num} (◯－▲ タテ目防衛)`, hitProb: Math.max(13, pl.probWide(h2.num, h3.num)), baseOdds: w23.val, isLiveOdds: w23.isLive, isLs: (o2 >= 10 || o3 >= 10) });
+        } else if (h4.num !== h3.num) {
+          coreDefs.push({ poolKey: "wide", nums: [h1.num, h4.num], comb: `${h1.num} － ${h4.num} (◎－☆ 3点Core)`, hitProb: Math.max(12, pl.probWide(h1.num, h4.num)), baseOdds: w14.val, isLiveOdds: w14.isLive, isLs: (o1 >= 10 || o4 >= 10) });
+        } else {
+          coreDefs.push({ poolKey: "wide", nums: [h2.num, h3.num], comb: `${h2.num} － ${h3.num} (◯－▲ タテ目防衛)`, hitProb: Math.max(13, pl.probWide(h2.num, h3.num)), baseOdds: w23.val, isLiveOdds: w23.isLive, isLs: (o2 >= 10 || o3 >= 10) });
         }
       }
 
@@ -1138,10 +1141,10 @@
       const coreSynthOdds = Number((1.0 / Math.max(0.05, invSum)).toFixed(2));
       const avgCoreWide = Number((coreDefs.reduce((s, d) => s + d.baseOdds, 0) / Math.max(1, coreDefs.length)).toFixed(1));
 
-      document.getElementById("modalTicketHeaderTitle").textContent = `💰 Neon v12.1配分（${coreModeLabel} 62% ＋ Alpha 38%）`;
+      document.getElementById("modalTicketHeaderTitle").textContent = `💰 Neon v12.4配分（${coreModeLabel} 60% ＋ Alpha 40%馬連BOX）`;
       document.getElementById("modalOddsSourceLabel").textContent = liveWideUsed
-        ? `✅ 実ワイドオッズ連動（${coreDefs.length}点合成 ${coreSynthOdds}倍 / 平均W ${avgCoreWide}倍）＋◎単勝保護`
-        : `Core 62%（${coreDefs.length}点合成 ${coreSynthOdds}倍 / 平均W ${avgCoreWide}倍）＋ Alpha 38%`;
+        ? `✅ 実ワイドオッズ連動（${coreDefs.length}点合成 ${coreSynthOdds}倍 / 平均W ${avgCoreWide}倍）＋◎◯▲馬連BOX`
+        : `Core 60%（${coreDefs.length}点合成 ${coreSynthOdds}倍 / 平均W ${avgCoreWide}倍）＋ Alpha 40%馬連3点BOX`;
 
       const rawW = coreDefs.map(d => 1.0 / Math.max(1.1, d.baseOdds));
       const sumRw = Math.max(1e-6, rawW.reduce((s, x) => s + x, 0));
@@ -1150,45 +1153,60 @@
         let amt = Math.max(100, Math.round((rawW[i] / sumRw * coreBudget) / 100) * 100);
         if (d.isLs) amt = Math.min(amt, maxLongshot);
         usedCore += amt;
-        return { ...d, zone: "Core (基礎防衛 62%)", type: "ワイド", points: 1, amt, isSynthetic: false };
+        return { ...d, zone: "Core (基礎防衛 60%)", type: "ワイド", points: 1, amt, isSynthetic: false };
       });
       if (usedCore !== coreBudget && coreRows.length > 0 && coreRows[0].amt + (coreBudget - usedCore) >= 100) {
         coreRows[0].amt += (coreBudget - usedCore);
       }
 
-      const row1 = [h1.num, h2.num];
-      const row2 = [...new Set([h2.num, h3.num])].sort((a,b)=>a-b);
-      const row3 = [...new Set([h3.num, h4.num, ...himos.map(x => x.num)])].sort((a,b)=>a-b);
-      const trio = pl.evalTrio(row1, row2, row3);
-      const trioCap = Math.round((alphaBudget * 0.22) / 100) * 100;
-      const trioAmt = Math.min(Math.max(400, trioCap), trio.points * 100);
-
-      const winBudget = Math.max(400, Math.round((alphaBudget * 0.37) / 100) * 100);
-      const winRows = [];
-      if (o1 >= 2.0 || o2 < 2.8) {
-        winRows.push({ poolKey: "win", nums: [h1.num], zone: "Alpha (◎単勝保護)", type: "単勝", comb: `${h1.num} (◎ ${h1.name})`, points: 1, amt: winBudget, hitProb: Math.max(4, Number(h1.f) || 20), baseOdds: o1, isSynthetic: false });
-      } else {
-        const w1Amt = Math.max(300, Math.round((winBudget * (o1 >= 1.5 ? 0.58 : 0.45)) / 100) * 100);
-        const w2Amt = Math.max(100, winBudget - w1Amt);
-        winRows.push({ poolKey: "win", nums: [h1.num], zone: "Alpha (◎単勝保護)", type: "単勝", comb: `${h1.num} (◎ ${h1.name})`, points: 1, amt: w1Amt, hitProb: Math.max(4, Number(h1.f) || 25), baseOdds: o1, isSynthetic: false });
-        winRows.push({ poolKey: "win", nums: [h2.num], zone: "Alpha (◯逆転単勝)", type: "単勝", comb: `${h2.num} (◯ ${h2.name})`, points: 1, amt: w2Amt, hitProb: Math.max(4, Number(h2.f) || 14), baseOdds: o2, isSynthetic: false });
+      // Alpha 40%: M3>=40%時のみ3連複F + EV上位単勝1点 + ◎◯▲馬連3点BOX
+      const m3Cur = [...effHorses].map(h => Number(h.f) || 0).sort((a, b) => b - a).slice(0, 3).reduce((s, x) => s + x, 0);
+      let trioRow = null;
+      let trioAmt = 0;
+      if (m3Cur >= 40.0) {
+        const row1 = [h1.num, h2.num];
+        const row2 = [...new Set([h2.num, h3.num])].sort((a,b)=>a-b);
+        const row3 = [...new Set([h3.num, h4.num, ...himos.map(x => x.num)])].sort((a,b)=>a-b);
+        const trio = pl.evalTrio(row1, row2, row3);
+        const trioCap = Math.round((alphaBudget * 0.25) / 100) * 100;
+        trioAmt = Math.min(Math.max(400, trioCap), trio.points * 100);
+        trioRow = { poolKey: "sanrenpuku", row1, row2, row3, zone: "Alpha (高回収 40%)", type: "3連複F", comb: `(${row1.join(",")}) － (${row2.join(",")}) － (${row3.join(",")})`, points: trio.points, amt: trioAmt, hitProb: trio.hitProb, baseOdds: Number((240.0 / trio.hitProb).toFixed(1)), isSynthetic: true };
       }
 
-      const remUmaren = Math.max(200, alphaBudget - trioAmt - winBudget);
-      const u2Partner = (forcedFav && h4.num !== h2.num) ? h4 : h3;
-      const u2Tag = (forcedFav && h4.num !== h2.num) ? "人気馬" : "▲";
-      const u2Wide = (forcedFav && h4.num !== h2.num) ? w14.val : w13.val;
-      const u12 = Math.max(100, Math.round((remUmaren * 0.56) / 100) * 100);
-      const u13 = Math.max(100, remUmaren - u12);
+      const f1Val = (Number(h1.f) || 18.0) / 100.0;
+      const f2Val = (Number(h2.f) || 14.0) / 100.0;
+      const h1Ev = Number((f1Val * o1).toFixed(2));
+      const h2Ev = Number((f2Val * o2).toFixed(2));
+
+      const remAfterTrio = Math.max(600, alphaBudget - trioAmt);
+      let winAmt = Math.max(400, Math.round((remAfterTrio * 0.28) / 100) * 100);
+      let winTarget = h1, winEv = h1Ev, winOdds = o1;
+      if (o1 >= 2.2 && h1Ev >= (h2Ev * 0.90)) {
+        winTarget = h1; winEv = h1Ev; winOdds = o1;
+      } else if (o2 >= 2.5) {
+        winTarget = h2; winEv = h2Ev; winOdds = o2;
+      }
+      if (winOdds >= 10.0) winAmt = Math.min(winAmt, Math.max(400, Math.floor(maxLongshot / 2)));
+      const winRow = {
+        poolKey: "win", nums: [winTarget.num], zone: "Alpha (EV上位単勝)", type: "単勝",
+        comb: `${winTarget.num} (${winTarget.mark || "◎"} ${winTarget.name} EV ${winEv})`,
+        points: 1, amt: winAmt, hitProb: Math.max(4, Number(winTarget.f) || 16), baseOdds: winOdds, isSynthetic: false
+      };
+
+      const remUmaren = Math.max(300, remAfterTrio - winAmt);
+      let u12 = Math.max(100, Math.round((remUmaren * 0.40) / 100) * 100);
+      const u13 = Math.max(100, Math.round((remUmaren * 0.32) / 100) * 100);
+      const u23 = Math.max(100, remUmaren - u12 - u13);
+      if (u12 + u13 + u23 !== remUmaren) u12 += (remUmaren - (u12 + u13 + u23));
+
+      const umarenRows = [
+        { poolKey: "umaren", nums: [h1.num, h2.num], zone: "Alpha (馬連3点BOX)", type: "馬連", comb: `${h1.num} － ${h2.num} (◎－◯ BOX)`, points: 1, amt: u12, hitProb: Math.max(7, pl.probQuinella(h1.num, h2.num)), baseOdds: Number((w12.val * 2.4).toFixed(1)), isSynthetic: false },
+        { poolKey: "umaren", nums: [h1.num, h3.num], zone: "Alpha (馬連3点BOX)", type: "馬連", comb: `${h1.num} － ${h3.num} (◎－▲ BOX)`, points: 1, amt: u13, hitProb: Math.max(5.5, pl.probQuinella(h1.num, h3.num)), baseOdds: Number((w13.val * 2.5).toFixed(1)), isSynthetic: false },
+        { poolKey: "umaren", nums: [h2.num, h3.num], zone: "Alpha (馬連3点BOX)", type: "馬連", comb: `${h2.num} － ${h3.num} (◯－▲ 裏目BOX)`, points: 1, amt: u23, hitProb: Math.max(4.5, pl.probQuinella(h2.num, h3.num)), baseOdds: Number((w23.val * 2.6).toFixed(1)), isSynthetic: false }
+      ];
 
       const coreAnyHit = pl.calcCoreAnyHit(coreRows.map(c => c.nums));
-      const allRows = [
-        ...coreRows,
-        ...winRows,
-        { poolKey: "umaren", nums: [h1.num, h2.num], zone: "Alpha (高回収 38%)", type: "馬連", comb: `${h1.num} － ${h2.num} (◎－◯)`, points: 1, amt: u12, hitProb: Math.max(7, pl.probQuinella(h1.num, h2.num)), baseOdds: Number((w12.val * 2.4).toFixed(1)), isSynthetic: false },
-        { poolKey: "umaren", nums: [h1.num, u2Partner.num], zone: "Alpha (高回収 38%)", type: "馬連", comb: `${h1.num} － ${u2Partner.num} (◎－${u2Tag})`, points: 1, amt: u13, hitProb: Math.max(5.5, pl.probQuinella(h1.num, u2Partner.num)), baseOdds: Number((u2Wide * 2.5).toFixed(1)), isSynthetic: false },
-        { poolKey: "sanrenpuku", row1, row2, row3, zone: "Alpha (高回収 38%)", type: "3連複F", comb: `(${row1.join(",")}) － (${row2.join(",")}) － (${row3.join(",")})`, points: trio.points, amt: trioAmt, hitProb: trio.hitProb, baseOdds: Number((240.0 / trio.hitProb).toFixed(1)), isSynthetic: true }
-      ];
+      const allRows = [...coreRows, winRow, ...umarenRows, ...(trioRow ? [trioRow] : [])];
       return { rows: allRows, coreRows, coreAnyHit, coreSynthOdds, avgCoreWide, coreLines: coreDefs.length };
     }
 
@@ -1196,7 +1214,7 @@
       const race = state.activeRace;
       if (!race || !LAST_MODAL_TICKETS.length) return;
       const lines = [
-        `【${race.venue}${race.r}R ${race.name}】予算 ${state.modalBudget.toLocaleString()}円 (Neon v12.1 Core62/Alpha38${race.rank === "Pass" ? "・参考" : ""})`,
+        `【${race.venue}${race.r}R ${race.name}】予算 ${state.modalBudget.toLocaleString()}円 (Neon v12.4 Core60/Alpha40馬連BOX${race.rank === "Pass" ? "・参考" : ""})`,
         ...LAST_MODAL_TICKETS.map(t => {
           const perPt = Math.max(100, Math.round((t.amt / t.points) / 100) * 100);
           const ptStr = t.points > 1 ? ` (${t.points}点×${perPt}円=計${t.amt.toLocaleString()}円)` : ` ${t.amt.toLocaleString()}円`;
@@ -1331,7 +1349,8 @@
       }
 
       const overallRoi = ((totalExpectedReturn / Math.max(1, totalInvest)) * 100).toFixed(1);
-      const minSynth = getMinSynthForLines(built.coreLines, race.rank === "New");
+      const isAlt = (race.rank === "New" || state.circuitMode === "nar");
+      const minSynth = getMinSynthForLines(built.coreLines, isAlt);
       const synthWarn = built.coreSynthOdds < minSynth
         ? `<span class="text-rose-300 font-bold">⚠️ ${built.coreLines}点合成${built.coreSynthOdds}倍(&lt;${minSynth}) 低配当圧縮</span>`
         : `<span class="text-sky-300">🛡️ ${built.coreLines}点合成${built.coreSynthOdds}倍 / ワイド単発目安 ${minCoreReturn.toLocaleString()}円 (${minCorePct}%)</span>`;
@@ -1343,7 +1362,7 @@
         </div>
         <div class="pt-1 border-t border-slate-800/80 flex items-center justify-between flex-wrap gap-1 text-[10px]">
           ${synthWarn}
-          <span class="text-slate-400">◎単勝優先保護・◎-☆維持</span>
+          <span class="text-slate-400">ワイド3点上限・◎◯▲馬連BOX</span>
         </div>
       `;
     }
@@ -1355,17 +1374,34 @@
       onModalBudgetChange(state.modalBudget);
     }
 
-    // ===== WIN5 / トリプル馬単 =====
-    function computeOptimalCounts(legs, maxPoints, weightFn, initCounts) {
+    // ===== WIN5 / トリプル馬単（v12.4 Patch P17: トリプル馬単の裏目・2着付けマルチ厳密点数対応） =====
+    function getLegUnitPoints(k, isTriple) {
+      if (!isTriple) return Math.max(1, k);
+      if (k <= 1) return 1;
+      if (k === 2) return 2; // 2頭マルチ裏表
+      const firstCnt = Math.min(3, k); // 上位3頭(◎◯▲)を1着欄へ自動拡張
+      return firstCnt * (k - 1);
+    }
+
+    function getTotalFormationPoints(counts, isTriple) {
+      return counts.reduce((acc, k) => acc * getLegUnitPoints(k, isTriple), 1);
+    }
+
+    function computeOptimalCounts(legs, maxPoints, weightFn, initCounts, isTriple = false) {
       const nLegs = legs.length, counts = initCounts.slice(0, nLegs);
       while (true) {
         let bestLeg = -1, bestScore = -1;
+        const curProd = getTotalFormationPoints(counts, isTriple);
         for (let r = 0; r < nLegs; r++) {
           const leg = legs[r], nextIdx = counts[r];
           if (!leg.horses || nextIdx >= leg.horses.length) continue;
-          const newProd = (counts.reduce((a, b) => a * b, 1) / counts[r]) * (counts[r] + 1);
+          const oldLegPts = getLegUnitPoints(counts[r], isTriple);
+          const newLegPts = getLegUnitPoints(counts[r] + 1, isTriple);
+          const newProd = (curProd / oldLegPts) * newLegPts;
           if (newProd <= maxPoints) {
-            const score = weightFn(leg, r, nextIdx, Number(leg.horses[nextIdx].f) || 8);
+            const gain = Number(leg.horses[nextIdx].f) || 8;
+            const costRatio = Math.max(1, newLegPts - oldLegPts);
+            const score = weightFn(leg, r, nextIdx, gain / costRatio);
             if (score > bestScore) { bestScore = score; bestLeg = r; }
           }
         }
@@ -1375,13 +1411,16 @@
       return counts;
     }
 
-    function buildOrthogonalPlanC(legs, totalMaxPts) {
+    function buildOrthogonalPlanC(legs, totalMaxPts, isTriple = false) {
       const nLegs = legs.length;
-      const initArr = new Array(nLegs).fill(1);
-      const t1Cap = Math.max(4, Math.floor(totalMaxPts * 0.45));
-      const c1 = computeOptimalCounts(legs, t1Cap, (l, r, i, f) => f, initArr);
+      const initArr = new Array(nLegs).fill(isTriple ? 2 : 1);
+      if (getTotalFormationPoints(initArr, isTriple) > totalMaxPts) {
+        initArr.fill(1);
+      }
+      const t1Cap = Math.max(isTriple ? 8 : 4, Math.floor(totalMaxPts * 0.45));
+      const c1 = computeOptimalCounts(legs, t1Cap, (l, r, i, s) => s, initArr, isTriple);
       const t1Slices = legs.map((lg, r) => (lg.horses || []).slice(0, c1[r]));
-      const pts1 = t1Slices.reduce((a, s) => a * Math.max(1, s.length), 1);
+      const pts1 = getTotalFormationPoints(t1Slices.map(s => s.length), isTriple);
 
       const remAfterT1 = Math.max(0, totalMaxPts - pts1);
       const rankedWingLegs = legs
@@ -1394,7 +1433,7 @@
         .sort((a, b) => b.score - a.score);
 
       const tickets = [{
-        id: "T1", role: "最密核Core (45%上限)", slices: t1Slices, points: pts1
+        id: "T1", role: isTriple ? "最密核Core (裏目マルチ)" : "最密核Core (45%上限)", slices: t1Slices, points: pts1
       }];
 
       if (rankedWingLegs.length >= 1 && remAfterT1 >= 2) {
@@ -1403,63 +1442,88 @@
         const t2Budget = hasW2 ? Math.max(2, Math.floor(remAfterT1 * 0.55)) : remAfterT1;
 
         const w1Count = Math.min(rankedWingLegs[0].avail, Math.max(1, Math.min(3, Math.floor(t2Budget / 2) || 1)));
-        const t2Counts = c1.map((c, r) => r === w1Leg ? w1Count : 1);
+        const t2Counts = c1.map((c, r) => r === w1Leg ? w1Count : (isTriple ? Math.min(2, c) : 1));
         const t2Expanded = computeOptimalCounts(
           legs.map((lg, r) => ({ ...lg, horses: r === w1Leg ? lg.horses.slice(c1[r], c1[r] + w1Count) : lg.horses.slice(0, c1[r]) })),
           t2Budget,
-          (l, r, i, f) => (r === w1Leg ? -1 : f),
-          t2Counts
+          (l, r, i, s) => (r === w1Leg ? -1 : s),
+          t2Counts,
+          isTriple
         );
         const t2Slices = legs.map((lg, r) => r === w1Leg ? lg.horses.slice(c1[r], c1[r] + w1Count) : lg.horses.slice(0, t2Expanded[r]));
-        const pts2 = t2Slices.reduce((a, s) => a * Math.max(1, s.length), 1);
-        tickets.push({
-          id: "T2", role: `第1直交翼 (Leg${w1Leg + 1}波乱拡張)`, slices: t2Slices, points: pts2, wingLeg: w1Leg
-        });
+        const pts2 = getTotalFormationPoints(t2Slices.map(s => s.length), isTriple);
+        if (pts2 <= remAfterT1) {
+          tickets.push({
+            id: "T2", role: `第1直交翼 (Leg${w1Leg + 1}波乱拡張)`, slices: t2Slices, points: pts2, wingLeg: w1Leg
+          });
+        }
 
-        const remAfterT2 = Math.max(0, totalMaxPts - pts1 - pts2);
+        const usedPts = tickets.reduce((s, t) => s + t.points, 0);
+        const remAfterT2 = Math.max(0, totalMaxPts - usedPts);
         if (hasW2 && remAfterT2 >= 2) {
           const w2Leg = rankedWingLegs[1].r;
           const w2Count = Math.min(rankedWingLegs[1].avail, Math.max(1, Math.min(3, Math.floor(remAfterT2 / 2) || 1)));
-          const t3Counts = c1.map((c, r) => r === w2Leg ? w2Count : 1);
+          const t3Counts = c1.map((c, r) => r === w2Leg ? w2Count : (isTriple ? Math.min(2, c) : 1));
           const t3Expanded = computeOptimalCounts(
             legs.map((lg, r) => ({ ...lg, horses: r === w2Leg ? lg.horses.slice(c1[r], c1[r] + w2Count) : lg.horses.slice(0, c1[r]) })),
             remAfterT2,
-            (l, r, i, f) => (r === w2Leg ? -1 : f),
-            t3Counts
+            (l, r, i, s) => (r === w2Leg ? -1 : s),
+            t3Counts,
+            isTriple
           );
           const t3Slices = legs.map((lg, r) => r === w2Leg ? lg.horses.slice(c1[r], c1[r] + w2Count) : lg.horses.slice(0, t3Expanded[r]));
-          const pts3 = t3Slices.reduce((a, s) => a * Math.max(1, s.length), 1);
-          tickets.push({
-            id: "T3", role: `第2直交翼 (Leg${w2Leg + 1}波乱拡張)`, slices: t3Slices, points: pts3, wingLeg: w2Leg
-          });
+          const pts3 = getTotalFormationPoints(t3Slices.map(s => s.length), isTriple);
+          if (pts3 <= remAfterT2) {
+            tickets.push({
+              id: "T3", role: `第2直交翼 (Leg${w2Leg + 1}波乱拡張)`, slices: t3Slices, points: pts3, wingLeg: w2Leg
+            });
+          }
         }
       }
       return tickets;
     }
 
-    function calcTicketHitProb(slices) {
+    function calcTicketHitProb(slices, isTriple = false) {
       let p = 1.0;
       for (const hs of slices) {
-        p *= Math.min(0.99, hs.reduce((s, h) => s + (Number(h.f) || 8), 0) / 100);
+        const sumF = Math.min(0.99, hs.reduce((s, h) => s + (Number(h.f) || 8), 0) / 100);
+        p *= isTriple ? Math.min(0.85, sumF * Math.min(0.95, 0.35 + 0.14 * hs.length)) : sumF;
       }
       return p * 100;
     }
 
-    function formatSliceNums(hs, isTriple) {
+    function formatSliceNums(hs, isTriple, allLegHorses = []) {
       if (!isTriple) return hs.map(h => `${h.num}番`).join(", ");
       const k = hs.length;
-      return `1着(${hs.slice(0, Math.max(1, Math.ceil(k/2))).map(h=>h.num).join(",")})→2着(${hs.map(h=>h.num).join(",")})`;
+      if (k === 1) {
+        const sec = allLegHorses.find(x => Number(x.num) !== Number(hs[0].num));
+        return `1着(${hs[0].num})→2着(${sec ? sec.num : "?"})`;
+      }
+      if (k === 2) {
+        return `裏表マルチ(${hs[0].num}⇄${hs[1].num})`;
+      }
+      const firsts = hs.slice(0, Math.min(3, k)).map(h => h.num).join(",");
+      const seconds = hs.map(h => h.num).join(",");
+      return `1着(${firsts})→2着(${seconds})`;
     }
 
-    function isSlicePickedHit(hs, actualTop3, isTriple) {
+    function isSlicePickedHit(hs, actualTop3, isTriple, allLegHorses = []) {
       if (!actualTop3 || actualTop3.length === 0) return null;
       const w1 = Number(actualTop3[0].num);
       if (!isTriple) return hs.some(h => Number(h.num) === w1);
       if (actualTop3.length < 2) return null;
       const w2 = Number(actualTop3[1].num);
-      const firsts = hs.slice(0, Math.max(1, Math.ceil(hs.length / 2))).map(h => Number(h.num));
+      if (hs.length === 1) {
+        const sec = allLegHorses.find(x => Number(x.num) !== Number(hs[0].num));
+        return Number(hs[0].num) === w1 && sec && Number(sec.num) === w2;
+      }
+      if (hs.length === 2) {
+        const pair = [Number(hs[0].num), Number(hs[1].num)];
+        return pair.includes(w1) && pair.includes(w2) && w1 !== w2;
+      }
+      const firsts = hs.slice(0, Math.min(3, hs.length)).map(h => Number(h.num));
       const seconds = hs.map(h => Number(h.num));
-      return firsts.includes(w1) && seconds.includes(w2);
+      return firsts.includes(w1) && seconds.includes(w2) && w1 !== w2;
     }
 
     function findActiveMultiLegWithDay() {
@@ -1510,7 +1574,7 @@
           ? "南関 トリプル馬単（10R・11R・12R）最適化"
           : "JRA WIN5 2-Stage融合＆Plan C直交最適化";
         document.getElementById("win5SummaryText").textContent = isNar
-          ? "南関4場開催日の最終10R〜12R出馬表を取得するとトリプル馬単が自動編成されます。"
+          ? "南関4場開催日の最終10R〜12R出馬表を取得するとトリプル馬単（裏目マルチ対応）が自動編成されます。"
           : "WIN5対象5レースの出馬表を取得すると自動編成されます。";
         document.getElementById("win5PlansAllocationBox").innerHTML = "";
         document.getElementById("win5LegsContainer").innerHTML = "";
@@ -1531,32 +1595,34 @@
       const unitYen = isNar ? 50 : 100;
       const dateLbl = dayRef.label || dataObj.date || "";
       document.getElementById("multiLegTitle").innerHTML = isNar
-        ? `${dateLbl} 南関 トリプル馬単（10R・11R・12R）`
+        ? `${dateLbl} 南関 トリプル馬単（裏目マルチ対応）`
         : `${dateLbl} JRA WIN5 2-Stage融合＆Plan C直交最適化`;
       const fbNote = found.isFallback
         ? `※ 選択中の ${state.selectedDate.replace("_nar", "")} にはデータがないため、${dateLbl} を表示中です。\n`
         : "";
       document.getElementById("win5SummaryText").textContent = fbNote + (dataObj.summary || "");
 
-      const totalMaxPts = Math.floor(budget / unitYen), initArr = new Array(nLegs).fill(1);
+      const totalMaxPts = Math.floor(budget / unitYen);
+      const initArrA = new Array(nLegs).fill(isNar ? 2 : 1);
+      if (getTotalFormationPoints(initArrA, isNar) > totalMaxPts) initArrA.fill(1);
 
-      const countsA = computeOptimalCounts(legs, totalMaxPts, (l, r, i, f) => f, initArr);
+      const countsA = computeOptimalCounts(legs, totalMaxPts, (l, r, i, s) => s, initArrA, isNar);
       const slicesA = legs.map((lg, r) => (lg.horses || []).slice(0, countsA[r]));
-      const ptsA = slicesA.reduce((a, s) => a * Math.max(1, s.length), 1);
-      const probA = calcTicketHitProb(slicesA);
+      const ptsA = getTotalFormationPoints(slicesA.map(s => s.length), isNar);
+      const probA = calcTicketHitProb(slicesA, isNar);
 
-      const planCTickets = buildOrthogonalPlanC(legs, totalMaxPts);
+      const planCTickets = buildOrthogonalPlanC(legs, totalMaxPts, isNar);
       const ptsC = planCTickets.reduce((s, t) => s + t.points, 0);
-      const probC = planCTickets.reduce((s, t) => s + calcTicketHitProb(t.slices), 0);
+      const probC = planCTickets.reduce((s, t) => s + calcTicketHitProb(t.slices, isNar), 0);
 
       const actualPerLeg = legs.map(lg => resolveLegActualTop3(lg, dayRef));
       const doneCnt = actualPerLeg.filter(x => x.length > 0).length;
-      const hitsA = legs.map((_, r) => isSlicePickedHit(slicesA[r], actualPerLeg[r], isNar));
+      const hitsA = legs.map((lg, r) => isSlicePickedHit(slicesA[r], actualPerLeg[r], isNar, lg.horses || []));
       const hitCntA = hitsA.filter(x => x === true).length;
       const winA = (doneCnt === nLegs && hitCntA === nLegs);
 
       const ticketResultsC = planCTickets.map(t => {
-        const legHits = t.slices.map((sl, r) => isSlicePickedHit(sl, actualPerLeg[r], isNar));
+        const legHits = t.slices.map((sl, r) => isSlicePickedHit(sl, actualPerLeg[r], isNar, legs[r].horses || []));
         const cnt = legHits.filter(x => x === true).length;
         return { ...t, legHits, hitCnt: cnt, won: (doneCnt === nLegs && cnt === nLegs) };
       });
@@ -1567,7 +1633,7 @@
         `【${dataObj.date || ""} ${labelName} Plan C（合計 ${(ptsC*unitYen).toLocaleString()}円 / ${ptsC}組）】`,
         ...planCTickets.map(t =>
           `${t.id} ${t.role} (${(t.points*unitYen).toLocaleString()}円/${t.points}組)\n` +
-          t.slices.map((sl, r) => `  Leg${r+1}(${legs[r].venue}): [${formatSliceNums(sl, isNar)}]`).join("\n")
+          t.slices.map((sl, r) => `  Leg${r+1}(${legs[r].venue}): [${formatSliceNums(sl, isNar, legs[r].horses || [])}]`).join("\n")
         )
       ].join("\n\n");
 
@@ -1603,7 +1669,7 @@
         <div class="bg-slate-900 border ${winC ? "border-emerald-400" : "border-amber-500/40"} rounded-xl p-3 space-y-2.5">
           <div class="flex items-center justify-between gap-2 flex-wrap">
             <div>
-              <span class="bg-amber-500/20 text-amber-300 text-[11px] font-extrabold px-2 py-0.5 rounded">Plan C（完全直交${ticketResultsC.length}枚・T1≤45%）</span>
+              <span class="bg-amber-500/20 text-amber-300 text-[11px] font-extrabold px-2 py-0.5 rounded">Plan C（完全直交${ticketResultsC.length}枚・${isNar ? "裏目マルチ" : "T1≤45%"}）</span>
               <span class="text-xs text-emerald-300 font-bold ml-1">合算突破 ${probC.toFixed(2)}%</span>
             </div>
             <div class="flex items-center gap-1.5">
@@ -1614,22 +1680,22 @@
           ${ticketResultsC.map((t, ti) => `
             <div class="bg-slate-950 border ${t.won ? "border-emerald-400" : "border-slate-800"} rounded-lg p-2.5 space-y-1">
               <div class="flex items-center justify-between text-xs font-bold gap-2">
-                <span class="${tColors[ti % 3]}">🎫 ${t.id} ${t.role} (${t.slices.map(s=>s.length).join("×")})</span>
+                <span class="${tColors[ti % 3]}">🎫 ${t.id} ${t.role} (${t.slices.map(s=>getLegUnitPoints(s.length, isNar)).join("×")}組)</span>
                 <span class="text-amber-300 whitespace-nowrap">${(t.points*unitYen).toLocaleString()}円 (${t.points}組)</span>
               </div>
               <div class="text-xs font-mono text-slate-200 space-y-0.5 break-words">
-                ${t.slices.map((sl, r) => `<div><span class="text-slate-400">Leg${r+1}:</span> <b class="${t.wingLeg === r ? "text-rose-300" : tColors[ti % 3]}">[${formatSliceNums(sl, isNar)}]</b>${markIcon(t.legHits[r])}</div>`).join("")}
+                ${t.slices.map((sl, r) => `<div><span class="text-slate-400">Leg${r+1}:</span> <b class="${t.wingLeg === r ? "text-rose-300" : tColors[ti % 3]}">[${formatSliceNums(sl, isNar, legs[r].horses || [])}]</b>${markIcon(t.legHits[r])}</div>`).join("")}
               </div>
             </div>
           `).join("")}
         </div>
         <div class="bg-slate-900 border ${winA ? "border-emerald-400" : "border-emerald-500/40"} rounded-xl p-3 space-y-2">
           <div class="flex items-center justify-between gap-2 flex-wrap">
-            <div><span class="bg-emerald-500/20 text-emerald-300 text-[11px] font-extrabold px-2 py-0.5 rounded">Plan A（標準・1枚構成）</span> <span class="text-xs text-slate-300 font-bold ml-1">突破指標 ${probA.toFixed(2)}%</span></div>
+            <div><span class="bg-emerald-500/20 text-emerald-300 text-[11px] font-extrabold px-2 py-0.5 rounded">Plan A（標準・1枚構成${isNar ? "マルチ" : ""}）</span> <span class="text-xs text-slate-300 font-bold ml-1">突破指標 ${probA.toFixed(2)}%</span></div>
             <span class="text-sm font-extrabold text-amber-300 whitespace-nowrap">${(ptsA*unitYen).toLocaleString()}円 (${ptsA}組×${unitYen}円)</span>
           </div>
           <div class="bg-slate-950 border border-slate-800 rounded-lg p-2.5 text-xs space-y-1 font-mono leading-relaxed break-words">
-            ${legs.map((lg, r) => `<div><span class="text-slate-400">Leg${r+1}(${lg.venue} ${lg.postTime||""}):</span> <b class="text-emerald-300">[${formatSliceNums(slicesA[r], isNar)}]</b>${markIcon(hitsA[r])}</div>`).join("")}
+            ${legs.map((lg, r) => `<div><span class="text-slate-400">Leg${r+1}(${lg.venue} ${lg.postTime||""}):</span> <b class="text-emerald-300">[${formatSliceNums(slicesA[r], isNar, lg.horses || [])}]</b>${markIcon(hitsA[r])}</div>`).join("")}
           </div>
         </div>
       `;
@@ -1836,9 +1902,9 @@
 
       const br = sc.byRank || {};
       const rankDefs = [
-        { k: "S", label: "🔥 S：最優先勝負（◎1.4-5.0 / 平均W 3.4+ / M3 38%+）", cls: "text-rose-300" },
-        { k: "A", label: "✨ A：厳選好機（◎1.4-5.5 / 点数別合成＆平均W基準済）", cls: "text-amber-300" },
-        { k: "New", label: "🔰 新馬戦（Make Debut・◎1.2-5.5）", cls: "text-sky-300" }
+        { k: "S", label: "🔥 S：最優先勝負（◎1.4-6.8 / 平均W 3.1+ / M3 38%+）", cls: "text-rose-300" },
+        { k: "A", label: "✨ A：厳選好機（◎1.4-7.0 / ワイド2-3点合成基準済）", cls: "text-amber-300" },
+        { k: "New", label: "🔰 新馬戦（Make Debut・◎1.2-6.0）", cls: "text-sky-300" }
       ];
       document.getElementById("statRankBreakdown").innerHTML = rankDefs.map(rd => {
         const d = br[rd.k] || { races: 0, hits: 0, invest: 0, ret: 0 };
@@ -1942,19 +2008,20 @@
 
       const unitYen = isNar ? 50 : 100;
       const totalMaxPts = Math.floor(10000 / unitYen);
-      const initArr = new Array(legs.length).fill(1);
-      const countsA = computeOptimalCounts(legs, totalMaxPts, (l, r, i, f) => f, initArr);
+      const initArr = new Array(legs.length).fill(isNar ? 2 : 1);
+      if (getTotalFormationPoints(initArr, isNar) > totalMaxPts) initArr.fill(1);
+      const countsA = computeOptimalCounts(legs, totalMaxPts, (l, r, i, s) => s, initArr, isNar);
       const slicesA = legs.map((lg, r) => (lg.horses || []).slice(0, countsA[r]));
-      const hitsA = legs.map((_, r) => isSlicePickedHit(slicesA[r], actualPerLeg[r], isNar));
+      const hitsA = legs.map((lg, r) => isSlicePickedHit(slicesA[r], actualPerLeg[r], isNar, lg.horses || []));
       const hitCntA = hitsA.filter(x => x === true).length;
 
-      const planCTickets = buildOrthogonalPlanC(legs, totalMaxPts);
+      const planCTickets = buildOrthogonalPlanC(legs, totalMaxPts, isNar);
       const resC = planCTickets.map(t => {
-        const lh = t.slices.map((sl, r) => isSlicePickedHit(sl, actualPerLeg[r], isNar));
+        const lh = t.slices.map((sl, r) => isSlicePickedHit(sl, actualPerLeg[r], isNar, legs[r].horses || []));
         return `${t.id}:${lh.filter(x => x === true).length}/${doneCnt}`;
       }).join(", ");
 
-      const labelName = isNar ? "トリプル馬単" : "WIN5";
+      const labelName = isNar ? "トリプル馬単(裏目マルチ)" : "WIN5";
       const payStr = Number(ml.officialPayout) > 0 ? ` ｜ 公式払戻:${Number(ml.officialPayout).toLocaleString()}円` : "";
       const out = [
         `★ ${labelName} [${ml.aiPredicted ? `AI:${ml.usedModel || "Neon"}` : "事前"}] (${doneCnt}/${legs.length}R確定) PlanC(${resC}) / PlanA(${hitCntA}/${doneCnt})${payStr}`
@@ -1995,7 +2062,7 @@
       const lines = [
         `以下の ${scopeTitle} 確定結果（${dateRange} / 全${entries.length}日・${totalRaces}レース${aiOnly ? "・AI本推論のみ" : "・厳選全件"}）を横断的に事後検証（シナリオ・レーティング/2-Stage融合・ポートフォリオの3要因分解）し、再現性のある構造課題と具体的なスキル改善パッチを提案してください。`,
         "",
-        "【期間集計サマリー（1万円購入基準・Core62%/Alpha38%）】",
+        "【期間集計サマリー（1万円購入基準・Core60%/Alpha40% 馬連BOX）】",
         `・総合: ${totalHits}/${totalRaces}R的中 (的中率 ${pct(totalHits, totalRaces)}) ｜ 投資 ${totalInv.toLocaleString()}円 → 払戻 ${totalRet.toLocaleString()}円 (回収率 ${pct(totalRet, totalInv)} / 収支 ${(totalRet - totalInv >= 0 ? "+" : "")}${(totalRet - totalInv).toLocaleString()}円) ｜ Pass見送り ${passCount}R`,
         `・推論元別: AI本推論 ${bySrc.ai.h}/${bySrc.ai.r}R (ROI ${pct(bySrc.ai.ret, bySrc.ai.inv)}) ／ 事前算出 ${bySrc.base.h}/${bySrc.base.r}R (ROI ${pct(bySrc.base.ret, bySrc.base.inv)})`,
         `・ランク別: S:${byRank.S.h}/${byRank.S.r}R(${pct(byRank.S.ret, byRank.S.inv)}) / A:${byRank.A.h}/${byRank.A.r}R(${pct(byRank.A.ret, byRank.A.inv)}) / 新馬:${byRank.New.h}/${byRank.New.r}R(${pct(byRank.New.ret, byRank.New.inv)})`,
@@ -2096,7 +2163,7 @@
             status: "live",
             biases: Array.isArray(liveDay.trackBiases) && liveDay.trackBiases.length > 0
               ? liveDay.trackBiases
-              : venues.map(v => ({ venue: v, surf: "Neon v12.1・芝ダ分離バイアス", trend: "3シナリオ混合推論" })),
+              : venues.map(v => ({ venue: v, surf: "Neon v12.4・Core60/Alpha40 BOX", trend: "3シナリオ混合推論" })),
             multiLeg: isWin5Day || isNar ? (liveDay.multiLeg || null) : null,
             races: liveDay.races.map((r, i) => {
               const hs = Array.isArray(r.horses) ? r.horses : [];
@@ -2110,6 +2177,7 @@
                 coreSyntheticOdds: r.coreSyntheticOdds ?? null,
                 avgCoreWide: r.avgCoreWide ?? null,
                 maxEv: r.maxEv ?? null,
+                maxOverlayRatio: r.maxOverlayRatio ?? null,
                 portfolioRules: r.portfolioRules || null,
                 skill: r.skill || (isNar ? "app-bayesian-nar" : "app-bayesian-horse-racing-text"),
                 usedModel: r.usedModel || "", aiPredicted: !!r.aiPredicted,
@@ -2124,14 +2192,14 @@
                 intradayBiasConsistentR: r.intradayBiasConsistentR ?? null,
                 coreConnections: r.coreConnections || [],
                 counterfactualAudit: r.counterfactualAudit || "",
-                strategyProfile: r.strategyProfile || "v12_balanced_roi",
+                strategyProfile: r.strategyProfile || "v12.4_box_overlay",
                 predicted: hs.length > 0,
                 actualTop3: r.actualTop3 || [], payouts: r.payouts || null,
                 evalDone: !!r.evalDone, isHit: !!r.isHit,
                 investedYen: r.investedYen || 10000, returnYen: r.returnYen || 0,
                 actualRoi: r.actualRoi || 0, hitTickets: r.hitTickets || [],
                 status: r.resultStatus || "",
-                scenario: r.scenario || r.summary || "厳密2-Stage融合＆3シナリオ混合Plackett-Luceモデルから全頭確率とCore62/Alpha38配分を算出。",
+                scenario: r.scenario || r.summary || "厳密2-Stage融合＆3シナリオ混合Plackett-Luceモデルから全頭確率とCore60/Alpha40馬連BOXを算出。",
                 horses: hs
               };
             })
