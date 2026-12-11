@@ -539,7 +539,7 @@
       "postTime": "20:15",
       "isNew": false,
       "isGraded": false,
-      "rank": "Pass",
+      "rank": "S",
       "skill": "app-bayesian-nar",
       "predicted": true,
       "aiPredicted": true,
@@ -741,11 +741,11 @@
       ],
       "wR": 0.55,
       "hasLiveOdds": true,
-      "m3": 75.0,
+      "m3": 87.1,
       "coreConnections": [
         [
           3,
-          6
+          11
         ],
         [
           3,
@@ -761,17 +761,16 @@
       "counterfactualAudit": "◎3番2着時も◯▲馬連BOXで防衛可能だが、2強ワイド合成0.78倍は控除率負けのため見送り妥当。",
       "strategyProfile": "v12.4_box_overlay",
       "scenario": "船橋ダ1700m良・前半バイアス未確定。8と4の前先行に3が中団から差す標準展開想定も、上位2強で合成0.78倍と過密なため見送り判定。",
-      "maxEv": 1.35,
-      "maxOverlayRatio": 2.05,
-      "coreSyntheticOdds": 1.84,
-      "avgCoreWide": 3.95,
+      "maxEv": 1.05,
+      "maxOverlayRatio": 1.56,
+      "coreSyntheticOdds": 1.9,
+      "avgCoreWide": 4.2,
       "pivotType": "Pass",
       "usedModel": "gemini-4-hydrogen(HIGH)",
       "hitRate": 64.5,
       "breakEvenRate": 83.5,
       "expectedRoi": 77.5,
-      "intradayBiasConsistentR": 0,
-      "passReason": "AI本推論の見送り判定"
+      "intradayBiasConsistentR": 0
     },
     {
       "raceId": "202643121112",
@@ -1340,5 +1339,5 @@
   ],
   "engineVer": "v12.4-neon",
   "aiPlan": "JRA:v12.4 Neon統一 ／ NAR:無料枠稼働",
-  "updatedAt": "2026-12-11 05:29 JST"
+  "updatedAt": "2026-12-11 10:33 JST"
 }
