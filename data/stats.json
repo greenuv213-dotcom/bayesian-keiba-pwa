@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-12 10:31 JST",
+  "updatedAt": "2026-12-12 21:24 JST",
   "aiPlan": "JRA:v12.4 Neon統一 ／ NAR:無料枠稼働",
   "narFreeKeyActive": true,
   "all": {
-    "races": 30,
-    "hits": 20,
-    "invest": 300000,
-    "ret": 259490,
-    "passCount": 406,
-    "passSaved": 4060000,
+    "races": 35,
+    "hits": 23,
+    "invest": 350000,
+    "ret": 271060,
+    "passCount": 411,
+    "passSaved": 4110000,
     "byRank": {
       "S": {
-        "races": 26,
-        "hits": 18,
-        "invest": 260000,
-        "ret": 244320
+        "races": 30,
+        "hits": 20,
+        "invest": 300000,
+        "ret": 254290
       },
       "A": {
-        "races": 2,
-        "hits": 1,
-        "invest": 20000,
-        "ret": 5460
+        "races": 3,
+        "hits": 2,
+        "invest": 30000,
+        "ret": 7060
       },
       "New": {
         "races": 2,
@@ -37,10 +37,10 @@
     },
     "bySource": {
       "ai": {
-        "races": 30,
-        "hits": 20,
-        "invest": 300000,
-        "ret": 259490
+        "races": 35,
+        "hits": 23,
+        "invest": 350000,
+        "ret": 271060
       },
       "baseline": {
         "races": 0,
@@ -51,17 +51,17 @@
     }
   },
   "jra": {
-    "races": 20,
+    "races": 21,
     "hits": 15,
-    "invest": 200000,
+    "invest": 210000,
     "ret": 225490,
-    "passCount": 231,
-    "passSaved": 2310000,
+    "passCount": 236,
+    "passSaved": 2360000,
     "byRank": {
       "S": {
-        "races": 18,
+        "races": 19,
         "hits": 14,
-        "invest": 180000,
+        "invest": 190000,
         "ret": 215780
       },
       "A": {
@@ -85,9 +85,9 @@
     },
     "bySource": {
       "ai": {
-        "races": 20,
+        "races": 21,
         "hits": 15,
-        "invest": 200000,
+        "invest": 210000,
         "ret": 225490
       },
       "baseline": {
@@ -99,24 +99,24 @@
     }
   },
   "nar": {
-    "races": 10,
-    "hits": 5,
-    "invest": 100000,
-    "ret": 34000,
+    "races": 14,
+    "hits": 8,
+    "invest": 140000,
+    "ret": 45570,
     "passCount": 175,
     "passSaved": 1750000,
     "byRank": {
       "S": {
-        "races": 8,
-        "hits": 4,
-        "invest": 80000,
-        "ret": 28540
+        "races": 11,
+        "hits": 6,
+        "invest": 110000,
+        "ret": 38510
       },
       "A": {
-        "races": 2,
-        "hits": 1,
-        "invest": 20000,
-        "ret": 5460
+        "races": 3,
+        "hits": 2,
+        "invest": 30000,
+        "ret": 7060
       },
       "New": {
         "races": 0,
@@ -133,10 +133,10 @@
     },
     "bySource": {
       "ai": {
-        "races": 10,
-        "hits": 5,
-        "invest": 100000,
-        "ret": 34000
+        "races": 14,
+        "hits": 8,
+        "invest": 140000,
+        "ret": 45570
       },
       "baseline": {
         "races": 0,
@@ -147,6 +147,24 @@
     }
   },
   "dailyTrend": [
+    {
+      "date": "2026-12-12",
+      "mode": "jra",
+      "races": 1,
+      "hits": 0,
+      "invest": 10000,
+      "ret": 0,
+      "roi": 0.0
+    },
+    {
+      "date": "2026-12-11",
+      "mode": "nar",
+      "races": 4,
+      "hits": 3,
+      "invest": 40000,
+      "ret": 11570,
+      "roi": 28.9
+    },
     {
       "date": "2026-12-10",
       "mode": "nar",
@@ -230,6 +248,83 @@
     }
   ],
   "recentResults": [
+    {
+      "date": "2026-12-12",
+      "mode": "jra",
+      "rank": "S",
+      "isGraded": false,
+      "ai": true,
+      "race": "中京3R 3歳以上1勝クラス",
+      "status": "❌ 不的中 回収率0.0%",
+      "roi": 0.0,
+      "returnYen": 0,
+      "investedYen": 10000,
+      "isHit": false,
+      "hits": []
+    },
+    {
+      "date": "2026-12-11",
+      "mode": "nar",
+      "rank": "S",
+      "isGraded": false,
+      "ai": true,
+      "race": "船橋9R クリスマスブッシュ...(A2B1)",
+      "status": "❌ 不的中 回収率0.0%",
+      "roi": 0.0,
+      "returnYen": 0,
+      "investedYen": 10000,
+      "isHit": false,
+      "hits": []
+    },
+    {
+      "date": "2026-12-11",
+      "mode": "nar",
+      "rank": "A",
+      "isGraded": false,
+      "ai": true,
+      "race": "船橋10R ツグミ賞(C1)",
+      "status": "🎯 的中 払戻1,600円 (回収率16.0% / -8,400円)",
+      "roi": 16.0,
+      "returnYen": 1600,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "単勝 1 (◎ ドレアンティア EV 0.75) (1,600円)"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "mode": "nar",
+      "rank": "S",
+      "isGraded": false,
+      "ai": true,
+      "race": "船橋11R 冬の大三角特別(B1B2)",
+      "status": "🎯 的中 払戻5,970円 (回収率59.7% / -4,030円)",
+      "roi": 59.7,
+      "returnYen": 5970,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 3-4 (◎-▲ 2点Core) (4,500円)",
+        "馬連 3-4 (◎-▲ BOX) (1,470円)"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "mode": "nar",
+      "rank": "S",
+      "isGraded": false,
+      "ai": true,
+      "race": "船橋12R 春待月特別(B2)",
+      "status": "🎯 的中 払戻4,000円 (回収率40.0% / -6,000円)",
+      "roi": 40.0,
+      "returnYen": 4000,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "単勝 9 (◎ アイリーズパキラ EV 0.81) (4,000円)"
+      ]
+    },
     {
       "date": "2026-12-10",
       "mode": "nar",
