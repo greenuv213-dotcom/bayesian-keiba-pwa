@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-13 09:07 JST",
+  "updatedAt": "2026-12-13 19:08 JST",
   "aiPlan": "JRA:v12.4 Neon統一 ／ NAR:無料枠稼働",
   "narFreeKeyActive": true,
   "all": {
-    "races": 35,
-    "hits": 23,
-    "invest": 350000,
-    "ret": 271060,
-    "passCount": 410,
-    "passSaved": 4100000,
+    "races": 36,
+    "hits": 24,
+    "invest": 360000,
+    "ret": 281080,
+    "passCount": 439,
+    "passSaved": 4390000,
     "byRank": {
       "S": {
-        "races": 30,
-        "hits": 20,
-        "invest": 300000,
-        "ret": 254290
+        "races": 31,
+        "hits": 21,
+        "invest": 310000,
+        "ret": 264310
       },
       "A": {
         "races": 3,
@@ -37,10 +37,10 @@
     },
     "bySource": {
       "ai": {
-        "races": 35,
-        "hits": 23,
-        "invest": 350000,
-        "ret": 271060
+        "races": 36,
+        "hits": 24,
+        "invest": 360000,
+        "ret": 281080
       },
       "baseline": {
         "races": 0,
@@ -51,18 +51,18 @@
     }
   },
   "jra": {
-    "races": 21,
-    "hits": 15,
-    "invest": 210000,
-    "ret": 225490,
-    "passCount": 235,
-    "passSaved": 2350000,
+    "races": 22,
+    "hits": 16,
+    "invest": 220000,
+    "ret": 235510,
+    "passCount": 264,
+    "passSaved": 2640000,
     "byRank": {
       "S": {
-        "races": 19,
-        "hits": 14,
-        "invest": 190000,
-        "ret": 215780
+        "races": 20,
+        "hits": 15,
+        "invest": 200000,
+        "ret": 225800
       },
       "A": {
         "races": 0,
@@ -85,10 +85,10 @@
     },
     "bySource": {
       "ai": {
-        "races": 21,
-        "hits": 15,
-        "invest": 210000,
-        "ret": 225490
+        "races": 22,
+        "hits": 16,
+        "invest": 220000,
+        "ret": 235510
       },
       "baseline": {
         "races": 0,
@@ -147,6 +147,15 @@
     }
   },
   "dailyTrend": [
+    {
+      "date": "2026-12-13",
+      "mode": "jra",
+      "races": 1,
+      "hits": 1,
+      "invest": 10000,
+      "ret": 10020,
+      "roi": 100.2
+    },
     {
       "date": "2026-12-12",
       "mode": "jra",
@@ -248,6 +257,23 @@
     }
   ],
   "recentResults": [
+    {
+      "date": "2026-12-13",
+      "mode": "jra",
+      "rank": "S",
+      "isGraded": true,
+      "ai": true,
+      "race": "阪神11R 阪神JF",
+      "status": "🎯 的中 払戻10,020円 (回収率100.2% / +20円)",
+      "roi": 100.2,
+      "returnYen": 10020,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 1-9 (◎-◯ Core) (7,540円)",
+        "3連複F (2,480円)"
+      ]
+    },
     {
       "date": "2026-12-12",
       "mode": "jra",
