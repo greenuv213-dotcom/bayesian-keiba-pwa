@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-14 08:47 JST",
+  "updatedAt": "2026-12-15 04:51 JST",
   "aiPlan": "JRA:v12.4 Neon統一 ／ NAR:無料枠稼働",
   "narFreeKeyActive": true,
   "all": {
-    "races": 36,
-    "hits": 24,
-    "invest": 360000,
-    "ret": 281080,
-    "passCount": 450,
-    "passSaved": 4500000,
+    "races": 40,
+    "hits": 27,
+    "invest": 400000,
+    "ret": 291210,
+    "passCount": 460,
+    "passSaved": 4600000,
     "byRank": {
       "S": {
-        "races": 31,
-        "hits": 21,
-        "invest": 310000,
-        "ret": 264310
+        "races": 33,
+        "hits": 22,
+        "invest": 330000,
+        "ret": 267240
       },
       "A": {
-        "races": 3,
-        "hits": 2,
-        "invest": 30000,
-        "ret": 7060
+        "races": 5,
+        "hits": 4,
+        "invest": 50000,
+        "ret": 14260
       },
       "New": {
         "races": 2,
@@ -37,10 +37,10 @@
     },
     "bySource": {
       "ai": {
-        "races": 36,
-        "hits": 24,
-        "invest": 360000,
-        "ret": 281080
+        "races": 40,
+        "hits": 27,
+        "invest": 400000,
+        "ret": 291210
       },
       "baseline": {
         "races": 0,
@@ -55,8 +55,8 @@
     "hits": 16,
     "invest": 220000,
     "ret": 235510,
-    "passCount": 274,
-    "passSaved": 2740000,
+    "passCount": 285,
+    "passSaved": 2850000,
     "byRank": {
       "S": {
         "races": 20,
@@ -99,24 +99,24 @@
     }
   },
   "nar": {
-    "races": 14,
-    "hits": 8,
-    "invest": 140000,
-    "ret": 45570,
-    "passCount": 176,
-    "passSaved": 1760000,
+    "races": 18,
+    "hits": 11,
+    "invest": 180000,
+    "ret": 55700,
+    "passCount": 175,
+    "passSaved": 1750000,
     "byRank": {
       "S": {
-        "races": 11,
-        "hits": 6,
-        "invest": 110000,
-        "ret": 38510
+        "races": 13,
+        "hits": 7,
+        "invest": 130000,
+        "ret": 41440
       },
       "A": {
-        "races": 3,
-        "hits": 2,
-        "invest": 30000,
-        "ret": 7060
+        "races": 5,
+        "hits": 4,
+        "invest": 50000,
+        "ret": 14260
       },
       "New": {
         "races": 0,
@@ -133,10 +133,10 @@
     },
     "bySource": {
       "ai": {
-        "races": 14,
-        "hits": 8,
-        "invest": 140000,
-        "ret": 45570
+        "races": 18,
+        "hits": 11,
+        "invest": 180000,
+        "ret": 55700
       },
       "baseline": {
         "races": 0,
@@ -147,6 +147,15 @@
     }
   },
   "dailyTrend": [
+    {
+      "date": "2026-12-14",
+      "mode": "nar",
+      "races": 4,
+      "hits": 3,
+      "invest": 40000,
+      "ret": 10130,
+      "roi": 25.3
+    },
     {
       "date": "2026-12-13",
       "mode": "jra",
@@ -257,6 +266,69 @@
     }
   ],
   "recentResults": [
+    {
+      "date": "2026-12-14",
+      "mode": "nar",
+      "rank": "A",
+      "isGraded": false,
+      "ai": true,
+      "race": "川崎9R C2一二",
+      "status": "🎯 的中 払戻2,700円 (回収率27.0% / -7,300円)",
+      "roi": 27.0,
+      "returnYen": 2700,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "馬連 8-6 (◎-◯ BOX) (2,700円)"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "mode": "nar",
+      "rank": "S",
+      "isGraded": false,
+      "ai": true,
+      "race": "川崎10R 闘魂賞(C1)",
+      "status": "❌ 不的中 回収率0.0%",
+      "roi": 0.0,
+      "returnYen": 0,
+      "investedYen": 10000,
+      "isHit": false,
+      "hits": []
+    },
+    {
+      "date": "2026-12-14",
+      "mode": "nar",
+      "rank": "A",
+      "isGraded": false,
+      "ai": true,
+      "race": "川崎11R 川崎市青年工業経営...(B2)",
+      "status": "🎯 的中 払戻4,500円 (回収率45.0% / -5,500円)",
+      "roi": 45.0,
+      "returnYen": 4500,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 12-1 (◎-◯ Core) (4,500円)"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "mode": "nar",
+      "rank": "S",
+      "isGraded": false,
+      "ai": true,
+      "race": "川崎12R 雪模様特別(B3)",
+      "status": "🎯 的中 払戻2,930円 (回収率29.3% / -7,070円)",
+      "roi": 29.3,
+      "returnYen": 2930,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "単勝 7 (◎ フランキングライン EV 0.8) (1,600円)",
+        "3連複F (1,330円)"
+      ]
+    },
     {
       "date": "2026-12-13",
       "mode": "jra",

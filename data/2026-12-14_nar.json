@@ -10,10 +10,10 @@
       "venueLabel": "川崎9R",
       "name": "C2一二",
       "surfaceDist": "ダ1400m",
-      "postTime": "19:05",
+      "postTime": "19:08",
       "isNew": false,
       "isGraded": false,
-      "rank": "Pass",
+      "rank": "A",
       "skill": "app-bayesian-nar",
       "predicted": true,
       "aiPredicted": true,
@@ -198,7 +198,7 @@
       ],
       "wR": 0.55,
       "hasLiveOdds": true,
-      "m3": 69.8,
+      "m3": 68.3,
       "coreConnections": [
         [
           8,
@@ -218,17 +218,109 @@
       "counterfactualAudit": "単勝1.3倍被りでCore合成0.81倍・平均ワイド1.95倍とオッズ妙味不足のためPass防衛が至適。",
       "strategyProfile": "v12.4_box_overlay",
       "scenario": "タントレーベルが番手から抜け出し濃厚。同型シュヴェスターが先行し、外からドナソラーレが差す隊列。展開紛れ少なく平穏決着が濃厚。",
-      "maxEv": 1.9,
-      "maxOverlayRatio": 2.58,
-      "coreSyntheticOdds": 1.4,
-      "avgCoreWide": 2.8,
+      "maxEv": 1.26,
+      "maxOverlayRatio": 1.72,
+      "coreSyntheticOdds": 1.41,
+      "avgCoreWide": 2.85,
       "pivotType": "Pass",
       "usedModel": "gemini-3.8-flash(MEDIUM)",
       "hitRate": 64.1,
       "breakEvenRate": 55.0,
       "expectedRoi": 88.2,
       "intradayBiasConsistentR": 0,
-      "passReason": "AI本推論の見送り判定"
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 7,
+          "num": 8,
+          "name": "タントレーベル",
+          "odds": "1.1"
+        },
+        {
+          "rank": "2",
+          "waku": 6,
+          "num": 6,
+          "name": "シュヴェスター",
+          "odds": "8.3"
+        },
+        {
+          "rank": "3",
+          "waku": 5,
+          "num": 5,
+          "name": "ルージュメアート",
+          "odds": "13.6"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              8
+            ],
+            "pay": 110
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              6,
+              8
+            ],
+            "pay": 300
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              6,
+              8
+            ],
+            "pay": 160
+          },
+          {
+            "nums": [
+              5,
+              8
+            ],
+            "pay": 240
+          },
+          {
+            "nums": [
+              5,
+              6
+            ],
+            "pay": 410
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              8,
+              6
+            ],
+            "pay": 410
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              5,
+              6,
+              8
+            ],
+            "pay": 820
+          }
+        ]
+      },
+      "investedYen": 10000,
+      "returnYen": 2700,
+      "actualRoi": 27.0,
+      "isHit": true,
+      "hitTickets": [
+        "馬連 8-6 (◎-◯ BOX) (2,700円)"
+      ],
+      "evalDone": true,
+      "resultStatus": "🎯 的中 払戻2,700円 (回収率27.0% / -7,300円)"
     },
     {
       "raceId": "202645121410",
@@ -455,7 +547,98 @@
       "hitRate": 54.2,
       "breakEvenRate": 50.0,
       "expectedRoi": 108.4,
-      "intradayBiasConsistentR": 0
+      "intradayBiasConsistentR": 0,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 2,
+          "num": 2,
+          "name": "ラックナシェード",
+          "odds": "5.4"
+        },
+        {
+          "rank": "2",
+          "waku": 8,
+          "num": 9,
+          "name": "ハーイバービー",
+          "odds": "19.0"
+        },
+        {
+          "rank": "3",
+          "waku": 3,
+          "num": 3,
+          "name": "マロンデプティ",
+          "odds": "15.7"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              2
+            ],
+            "pay": 540
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              2,
+              9
+            ],
+            "pay": 2610
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              2,
+              9
+            ],
+            "pay": 790
+          },
+          {
+            "nums": [
+              2,
+              3
+            ],
+            "pay": 780
+          },
+          {
+            "nums": [
+              3,
+              9
+            ],
+            "pay": 1520
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              2,
+              9
+            ],
+            "pay": 6020
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              2,
+              3,
+              9
+            ],
+            "pay": 8330
+          }
+        ]
+      },
+      "investedYen": 10000,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
+      "evalDone": true,
+      "resultStatus": "❌ 不的中 回収率0.0%"
     },
     {
       "raceId": "202645121411",
@@ -720,7 +903,100 @@
       "hitRate": 61.2,
       "breakEvenRate": 53.2,
       "expectedRoi": 112.4,
-      "intradayBiasConsistentR": 0
+      "intradayBiasConsistentR": 0,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 1,
+          "num": 1,
+          "name": "メイショウマヒロ",
+          "odds": "3.1"
+        },
+        {
+          "rank": "2",
+          "waku": 5,
+          "num": 5,
+          "name": "オングライドパス",
+          "odds": "22.5"
+        },
+        {
+          "rank": "3",
+          "waku": 8,
+          "num": 12,
+          "name": "ファリードゥーン",
+          "odds": "1.6"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              1
+            ],
+            "pay": 310
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              1,
+              5
+            ],
+            "pay": 4060
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              1,
+              5
+            ],
+            "pay": 720
+          },
+          {
+            "nums": [
+              1,
+              12
+            ],
+            "pay": 150
+          },
+          {
+            "nums": [
+              5,
+              12
+            ],
+            "pay": 330
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              1,
+              5
+            ],
+            "pay": 5750
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              1,
+              5,
+              12
+            ],
+            "pay": 1130
+          }
+        ]
+      },
+      "investedYen": 10000,
+      "returnYen": 4500,
+      "actualRoi": 45.0,
+      "isHit": true,
+      "hitTickets": [
+        "ワイド 12-1 (◎-◯ Core) (4,500円)"
+      ],
+      "evalDone": true,
+      "resultStatus": "🎯 的中 払戻4,500円 (回収率45.0% / -5,500円)"
     },
     {
       "raceId": "202645121412",
@@ -930,10 +1206,153 @@
       "hitRate": 68.5,
       "breakEvenRate": 50.0,
       "expectedRoi": 106.5,
-      "intradayBiasConsistentR": 0
+      "intradayBiasConsistentR": 0,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 7,
+          "num": 7,
+          "name": "フランキングライン",
+          "odds": "2.0"
+        },
+        {
+          "rank": "2",
+          "waku": 5,
+          "num": 5,
+          "name": "タケノロイヤル",
+          "odds": "21.2"
+        },
+        {
+          "rank": "3",
+          "waku": 1,
+          "num": 1,
+          "name": "ペッパーミル",
+          "odds": "3.1"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              7
+            ],
+            "pay": 200
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              5,
+              7
+            ],
+            "pay": 2070
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              5,
+              7
+            ],
+            "pay": 570
+          },
+          {
+            "nums": [
+              1,
+              7
+            ],
+            "pay": 240
+          },
+          {
+            "nums": [
+              1,
+              5
+            ],
+            "pay": 550
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              7,
+              5
+            ],
+            "pay": 2300
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              1,
+              5,
+              7
+            ],
+            "pay": 1330
+          }
+        ]
+      },
+      "investedYen": 10000,
+      "returnYen": 2930,
+      "actualRoi": 29.3,
+      "isHit": true,
+      "hitTickets": [
+        "単勝 7 (◎ フランキングライン EV 0.8) (1,600円)",
+        "3連複F (1,330円)"
+      ],
+      "evalDone": true,
+      "resultStatus": "🎯 的中 払戻2,930円 (回収率29.3% / -7,070円)"
     }
   ],
-  "narEarlyResults": {},
+  "narEarlyResults": {
+    "202645121401": {
+      "venue": "川崎",
+      "r": 1,
+      "waku": 7,
+      "num": 7
+    },
+    "202645121402": {
+      "venue": "川崎",
+      "r": 2,
+      "waku": 7,
+      "num": 7
+    },
+    "202645121403": {
+      "venue": "川崎",
+      "r": 3,
+      "waku": 4,
+      "num": 4
+    },
+    "202645121404": {
+      "venue": "川崎",
+      "r": 4,
+      "waku": 5,
+      "num": 5
+    },
+    "202645121405": {
+      "venue": "川崎",
+      "r": 5,
+      "waku": 4,
+      "num": 4
+    },
+    "202645121406": {
+      "venue": "川崎",
+      "r": 6,
+      "waku": 8,
+      "num": 12
+    },
+    "202645121407": {
+      "venue": "川崎",
+      "r": 7,
+      "waku": 7,
+      "num": 10
+    },
+    "202645121408": {
+      "venue": "川崎",
+      "r": 8,
+      "waku": 6,
+      "num": 7
+    }
+  },
   "multiLeg": {
     "predicted": true,
     "aiPredicted": true,
@@ -1017,7 +1436,37 @@
             "odds": 8.8,
             "note": "1400m中心の差し馬で900m初挑戦。大外枠も忙しく割引き。"
           }
-        ]
+        ],
+        "actualTop3": [
+          {
+            "rank": "1",
+            "waku": 2,
+            "num": 2,
+            "name": "ラックナシェード",
+            "odds": "5.4"
+          },
+          {
+            "rank": "2",
+            "waku": 8,
+            "num": 9,
+            "name": "ハーイバービー",
+            "odds": "19.0"
+          },
+          {
+            "rank": "3",
+            "waku": 3,
+            "num": 3,
+            "name": "マロンデプティ",
+            "odds": "15.7"
+          }
+        ],
+        "actualWinner": {
+          "rank": "1",
+          "waku": 2,
+          "num": 2,
+          "name": "ラックナシェード",
+          "odds": "5.4"
+        }
       },
       {
         "leg": 2,
@@ -1093,7 +1542,37 @@
             "odds": 31.3,
             "note": "休み明けマイル短縮が鍵も、地力は通用。内枠立ち回りで一角崩し。"
           }
-        ]
+        ],
+        "actualTop3": [
+          {
+            "rank": "1",
+            "waku": 1,
+            "num": 1,
+            "name": "メイショウマヒロ",
+            "odds": "3.1"
+          },
+          {
+            "rank": "2",
+            "waku": 5,
+            "num": 5,
+            "name": "オングライドパス",
+            "odds": "22.5"
+          },
+          {
+            "rank": "3",
+            "waku": 8,
+            "num": 12,
+            "name": "ファリードゥーン",
+            "odds": "1.6"
+          }
+        ],
+        "actualWinner": {
+          "rank": "1",
+          "waku": 1,
+          "num": 1,
+          "name": "メイショウマヒロ",
+          "odds": "3.1"
+        }
       },
       {
         "leg": 3,
@@ -1169,7 +1648,37 @@
             "odds": 53.5,
             "note": "前走同条件1:34.8大敗。B3の壁厚く終い甘く見送り。"
           }
-        ]
+        ],
+        "actualTop3": [
+          {
+            "rank": "1",
+            "waku": 7,
+            "num": 7,
+            "name": "フランキングライン",
+            "odds": "2.0"
+          },
+          {
+            "rank": "2",
+            "waku": 5,
+            "num": 5,
+            "name": "タケノロイヤル",
+            "odds": "21.2"
+          },
+          {
+            "rank": "3",
+            "waku": 1,
+            "num": 1,
+            "name": "ペッパーミル",
+            "odds": "3.1"
+          }
+        ],
+        "actualWinner": {
+          "rank": "1",
+          "waku": 7,
+          "num": 7,
+          "name": "フランキングライン",
+          "odds": "2.0"
+        }
       }
     ],
     "hedges": [
@@ -1188,17 +1697,17 @@
         "hedge100k": 10500
       }
     ],
-    "finishedLegs": 0
+    "finishedLegs": 3
   },
   "trackBiases": [
     {
       "venue": "川崎",
       "surf": "v12.4 (NAR:free)",
-      "trend": "川崎[ダ]: 前半確定なし（標準バイアス・±5%上限）",
-      "consistentR": 0
+      "trend": "川崎[ダ](12R一致検証済): 1着内2/外7 → 【外枠(6〜8枠)優勢】",
+      "consistentR": 12
     }
   ],
   "engineVer": "v12.4-neon",
   "aiPlan": "JRA:v12.4 Neon統一 ／ NAR:無料枠稼働",
-  "updatedAt": "2026-12-14 08:47 JST"
+  "updatedAt": "2026-12-15 04:51 JST"
 }
