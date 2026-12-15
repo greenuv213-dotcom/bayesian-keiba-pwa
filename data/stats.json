@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-15 14:06 JST",
+  "updatedAt": "2026-12-16 08:37 JST",
   "aiPlan": "JRA:v12.4 Neon統一 ／ NAR:無料枠稼働",
   "narFreeKeyActive": true,
   "all": {
-    "races": 40,
-    "hits": 27,
-    "invest": 400000,
-    "ret": 291210,
-    "passCount": 460,
-    "passSaved": 4600000,
+    "races": 41,
+    "hits": 28,
+    "invest": 410000,
+    "ret": 297410,
+    "passCount": 464,
+    "passSaved": 4640000,
     "byRank": {
       "S": {
-        "races": 33,
-        "hits": 22,
-        "invest": 330000,
-        "ret": 267240
+        "races": 34,
+        "hits": 23,
+        "invest": 340000,
+        "ret": 273440
       },
       "A": {
         "races": 5,
@@ -37,10 +37,10 @@
     },
     "bySource": {
       "ai": {
-        "races": 40,
-        "hits": 27,
-        "invest": 400000,
-        "ret": 291210
+        "races": 41,
+        "hits": 28,
+        "invest": 410000,
+        "ret": 297410
       },
       "baseline": {
         "races": 0,
@@ -99,18 +99,18 @@
     }
   },
   "nar": {
-    "races": 18,
-    "hits": 11,
-    "invest": 180000,
-    "ret": 55700,
-    "passCount": 175,
-    "passSaved": 1750000,
+    "races": 19,
+    "hits": 12,
+    "invest": 190000,
+    "ret": 61900,
+    "passCount": 179,
+    "passSaved": 1790000,
     "byRank": {
       "S": {
-        "races": 13,
-        "hits": 7,
-        "invest": 130000,
-        "ret": 41440
+        "races": 14,
+        "hits": 8,
+        "invest": 140000,
+        "ret": 47640
       },
       "A": {
         "races": 5,
@@ -133,10 +133,10 @@
     },
     "bySource": {
       "ai": {
-        "races": 18,
-        "hits": 11,
-        "invest": 180000,
-        "ret": 55700
+        "races": 19,
+        "hits": 12,
+        "invest": 190000,
+        "ret": 61900
       },
       "baseline": {
         "races": 0,
@@ -147,6 +147,15 @@
     }
   },
   "dailyTrend": [
+    {
+      "date": "2026-12-15",
+      "mode": "nar",
+      "races": 1,
+      "hits": 1,
+      "invest": 10000,
+      "ret": 6200,
+      "roi": 62.0
+    },
     {
       "date": "2026-12-14",
       "mode": "nar",
@@ -266,6 +275,23 @@
     }
   ],
   "recentResults": [
+    {
+      "date": "2026-12-15",
+      "mode": "nar",
+      "rank": "S",
+      "isGraded": true,
+      "ai": true,
+      "race": "川崎11R スパーキングマイラ...(OP)(3",
+      "status": "🎯 的中 払戻6,200円 (回収率62.0% / -3,800円)",
+      "roi": 62.0,
+      "returnYen": 6200,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 11-12 (◎-◯ Core) (4,940円)",
+        "3連複F (1,260円)"
+      ]
+    },
     {
       "date": "2026-12-14",
       "mode": "nar",
