@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-16 12:44 JST",
+  "updatedAt": "2026-12-16 23:42 JST",
   "aiPlan": "JRA:v12.4 Neon統一 ／ NAR:無料枠稼働",
   "narFreeKeyActive": true,
   "all": {
-    "races": 41,
-    "hits": 28,
-    "invest": 410000,
-    "ret": 297410,
-    "passCount": 464,
-    "passSaved": 4640000,
+    "races": 44,
+    "hits": 30,
+    "invest": 440000,
+    "ret": 320220,
+    "passCount": 502,
+    "passSaved": 5020000,
     "byRank": {
       "S": {
-        "races": 34,
-        "hits": 23,
-        "invest": 340000,
-        "ret": 273440
+        "races": 36,
+        "hits": 24,
+        "invest": 360000,
+        "ret": 285630
       },
       "A": {
-        "races": 5,
-        "hits": 4,
-        "invest": 50000,
-        "ret": 14260
+        "races": 6,
+        "hits": 5,
+        "invest": 60000,
+        "ret": 24880
       },
       "New": {
         "races": 2,
@@ -37,10 +37,10 @@
     },
     "bySource": {
       "ai": {
-        "races": 41,
-        "hits": 28,
-        "invest": 410000,
-        "ret": 297410
+        "races": 44,
+        "hits": 30,
+        "invest": 440000,
+        "ret": 320220
       },
       "baseline": {
         "races": 0,
@@ -55,8 +55,8 @@
     "hits": 16,
     "invest": 220000,
     "ret": 235510,
-    "passCount": 285,
-    "passSaved": 2850000,
+    "passCount": 323,
+    "passSaved": 3230000,
     "byRank": {
       "S": {
         "races": 20,
@@ -99,24 +99,24 @@
     }
   },
   "nar": {
-    "races": 19,
-    "hits": 12,
-    "invest": 190000,
-    "ret": 61900,
+    "races": 22,
+    "hits": 14,
+    "invest": 220000,
+    "ret": 84710,
     "passCount": 179,
     "passSaved": 1790000,
     "byRank": {
       "S": {
-        "races": 14,
-        "hits": 8,
-        "invest": 140000,
-        "ret": 47640
+        "races": 16,
+        "hits": 9,
+        "invest": 160000,
+        "ret": 59830
       },
       "A": {
-        "races": 5,
-        "hits": 4,
-        "invest": 50000,
-        "ret": 14260
+        "races": 6,
+        "hits": 5,
+        "invest": 60000,
+        "ret": 24880
       },
       "New": {
         "races": 0,
@@ -133,10 +133,10 @@
     },
     "bySource": {
       "ai": {
-        "races": 19,
-        "hits": 12,
-        "invest": 190000,
-        "ret": 61900
+        "races": 22,
+        "hits": 14,
+        "invest": 220000,
+        "ret": 84710
       },
       "baseline": {
         "races": 0,
@@ -147,6 +147,15 @@
     }
   },
   "dailyTrend": [
+    {
+      "date": "2026-12-16",
+      "mode": "nar",
+      "races": 3,
+      "hits": 2,
+      "invest": 30000,
+      "ret": 22810,
+      "roi": 76.0
+    },
     {
       "date": "2026-12-15",
       "mode": "nar",
@@ -275,6 +284,54 @@
     }
   ],
   "recentResults": [
+    {
+      "date": "2026-12-16",
+      "mode": "nar",
+      "rank": "A",
+      "isGraded": true,
+      "ai": true,
+      "race": "川崎9R 開設16周年記念 ...(B1B2)",
+      "status": "🎯 的中 払戻10,620円 (回収率106.2% / +620円)",
+      "roi": 106.2,
+      "returnYen": 10620,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 1-12 (◎-◯ Core) (6,300円)",
+        "馬連 1-12 (◎-◯ BOX) (4,320円)"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "mode": "nar",
+      "rank": "S",
+      "isGraded": false,
+      "ai": true,
+      "race": "川崎10R チャーチルダウンズ...(B3)",
+      "status": "❌ 不的中 回収率0.0%",
+      "roi": 0.0,
+      "returnYen": 0,
+      "investedYen": 10000,
+      "isHit": false,
+      "hits": []
+    },
+    {
+      "date": "2026-12-16",
+      "mode": "nar",
+      "rank": "S",
+      "isGraded": false,
+      "ai": true,
+      "race": "川崎12R 2026 川崎ジョ...(C1)",
+      "status": "🎯 的中 払戻12,190円 (回収率121.9% / +2,190円)",
+      "roi": 121.9,
+      "returnYen": 12190,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 1-4 (◯-▲ タテ目防衛) (6,970円)",
+        "馬連 1-4 (◯-▲ 裏目BOX) (5,220円)"
+      ]
+    },
     {
       "date": "2026-12-15",
       "mode": "nar",

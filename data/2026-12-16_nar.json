@@ -265,7 +265,101 @@
       "hitRate": 64.2,
       "breakEvenRate": 55.0,
       "expectedRoi": 106.5,
-      "intradayBiasConsistentR": 0
+      "intradayBiasConsistentR": 0,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 1,
+          "num": 1,
+          "name": "ララアヴリル",
+          "odds": "1.3"
+        },
+        {
+          "rank": "2",
+          "waku": 8,
+          "num": 12,
+          "name": "モンゲースパイ",
+          "odds": "8.7"
+        },
+        {
+          "rank": "3",
+          "waku": 5,
+          "num": 6,
+          "name": "クリスタライズ",
+          "odds": "15.8"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              1
+            ],
+            "pay": 130
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              1,
+              12
+            ],
+            "pay": 480
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              1,
+              12
+            ],
+            "pay": 210
+          },
+          {
+            "nums": [
+              1,
+              6
+            ],
+            "pay": 320
+          },
+          {
+            "nums": [
+              6,
+              12
+            ],
+            "pay": 960
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              1,
+              12
+            ],
+            "pay": 600
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              1,
+              6,
+              12
+            ],
+            "pay": 1650
+          }
+        ]
+      },
+      "investedYen": 10000,
+      "returnYen": 10620,
+      "actualRoi": 106.2,
+      "isHit": true,
+      "hitTickets": [
+        "ワイド 1-12 (◎-◯ Core) (6,300円)",
+        "馬連 1-12 (◎-◯ BOX) (4,320円)"
+      ],
+      "evalDone": true,
+      "resultStatus": "🎯 的中 払戻10,620円 (回収率106.2% / +620円)"
     },
     {
       "raceId": "202645121610",
@@ -475,7 +569,98 @@
       "hitRate": 68.5,
       "breakEvenRate": 62.0,
       "expectedRoi": 108.4,
-      "intradayBiasConsistentR": 0
+      "intradayBiasConsistentR": 0,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 8,
+          "num": 10,
+          "name": "ライヴドライバー",
+          "odds": "2.9"
+        },
+        {
+          "rank": "2",
+          "waku": 2,
+          "num": 2,
+          "name": "ルパピヨンブラン",
+          "odds": "12.5"
+        },
+        {
+          "rank": "3",
+          "waku": 4,
+          "num": 4,
+          "name": "トウマ",
+          "odds": "18.6"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              10
+            ],
+            "pay": 290
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              2,
+              10
+            ],
+            "pay": 2230
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              2,
+              10
+            ],
+            "pay": 660
+          },
+          {
+            "nums": [
+              4,
+              10
+            ],
+            "pay": 760
+          },
+          {
+            "nums": [
+              2,
+              4
+            ],
+            "pay": 1450
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              10,
+              2
+            ],
+            "pay": 3620
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              2,
+              4,
+              10
+            ],
+            "pay": 5680
+          }
+        ]
+      },
+      "investedYen": 10000,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
+      "evalDone": true,
+      "resultStatus": "❌ 不的中 回収率0.0%"
     },
     {
       "raceId": "202645121611",
@@ -777,7 +962,92 @@
       "hitRate": 64.2,
       "breakEvenRate": 72.5,
       "expectedRoi": 81.2,
-      "intradayBiasConsistentR": 0
+      "intradayBiasConsistentR": 0,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 4,
+          "num": 5,
+          "name": "ウィンターブリーズ",
+          "odds": "1.5"
+        },
+        {
+          "rank": "2",
+          "waku": 8,
+          "num": 13,
+          "name": "ルースアグレッシブ",
+          "odds": "14.3"
+        },
+        {
+          "rank": "3",
+          "waku": 3,
+          "num": 4,
+          "name": "アペリティーヴォ",
+          "odds": "135.5"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              5
+            ],
+            "pay": 150
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              5,
+              13
+            ],
+            "pay": 1270
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              5,
+              13
+            ],
+            "pay": 500
+          },
+          {
+            "nums": [
+              4,
+              5
+            ],
+            "pay": 2300
+          },
+          {
+            "nums": [
+              4,
+              13
+            ],
+            "pay": 10360
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              5,
+              13
+            ],
+            "pay": 1690
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              4,
+              5,
+              13
+            ],
+            "pay": 22790
+          }
+        ]
+      },
+      "resultStatus": "💤 見送りPass (NAR◎オッズ1.1倍が適正軸帯(1.3-6.5)外)"
     },
     {
       "raceId": "202645121612",
@@ -1076,10 +1346,153 @@
       "hitRate": 56.8,
       "breakEvenRate": 50.0,
       "expectedRoi": 118.4,
-      "intradayBiasConsistentR": 0
+      "intradayBiasConsistentR": 0,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 1,
+          "num": 1,
+          "name": "シエルラビクトア",
+          "odds": "3.2"
+        },
+        {
+          "rank": "2",
+          "waku": 3,
+          "num": 4,
+          "name": "アウェイクサード",
+          "odds": "5.8"
+        },
+        {
+          "rank": "3",
+          "waku": 8,
+          "num": 14,
+          "name": "ボルドーダゲール",
+          "odds": "49.1"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              1
+            ],
+            "pay": 320
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              1,
+              4
+            ],
+            "pay": 870
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              1,
+              4
+            ],
+            "pay": 410
+          },
+          {
+            "nums": [
+              1,
+              14
+            ],
+            "pay": 1850
+          },
+          {
+            "nums": [
+              4,
+              14
+            ],
+            "pay": 2310
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              1,
+              4
+            ],
+            "pay": 1520
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              1,
+              4,
+              14
+            ],
+            "pay": 7790
+          }
+        ]
+      },
+      "investedYen": 10000,
+      "returnYen": 12190,
+      "actualRoi": 121.9,
+      "isHit": true,
+      "hitTickets": [
+        "ワイド 1-4 (◯-▲ タテ目防衛) (6,970円)",
+        "馬連 1-4 (◯-▲ 裏目BOX) (5,220円)"
+      ],
+      "evalDone": true,
+      "resultStatus": "🎯 的中 払戻12,190円 (回収率121.9% / +2,190円)"
     }
   ],
-  "narEarlyResults": {},
+  "narEarlyResults": {
+    "202645121601": {
+      "venue": "川崎",
+      "r": 1,
+      "waku": 5,
+      "num": 5
+    },
+    "202645121602": {
+      "venue": "川崎",
+      "r": 2,
+      "waku": 8,
+      "num": 11
+    },
+    "202645121603": {
+      "venue": "川崎",
+      "r": 3,
+      "waku": 3,
+      "num": 3
+    },
+    "202645121604": {
+      "venue": "川崎",
+      "r": 4,
+      "waku": 4,
+      "num": 5
+    },
+    "202645121605": {
+      "venue": "川崎",
+      "r": 5,
+      "waku": 1,
+      "num": 1
+    },
+    "202645121606": {
+      "venue": "川崎",
+      "r": 6,
+      "waku": 3,
+      "num": 3
+    },
+    "202645121607": {
+      "venue": "川崎",
+      "r": 7,
+      "waku": 6,
+      "num": 8
+    },
+    "202645121608": {
+      "venue": "川崎",
+      "r": 8,
+      "waku": 1,
+      "num": 1
+    }
+  },
   "multiLeg": {
     "predicted": true,
     "aiPredicted": true,
@@ -1163,7 +1576,37 @@
             "odds": 66.7,
             "note": "F:B3で二桁着順続き展開不向き。50倍超で評価下げ"
           }
-        ]
+        ],
+        "actualTop3": [
+          {
+            "rank": "1",
+            "waku": 8,
+            "num": 10,
+            "name": "ライヴドライバー",
+            "odds": "2.9"
+          },
+          {
+            "rank": "2",
+            "waku": 2,
+            "num": 2,
+            "name": "ルパピヨンブラン",
+            "odds": "12.5"
+          },
+          {
+            "rank": "3",
+            "waku": 4,
+            "num": 4,
+            "name": "トウマ",
+            "odds": "18.6"
+          }
+        ],
+        "actualWinner": {
+          "rank": "1",
+          "waku": 8,
+          "num": 10,
+          "name": "ライヴドライバー",
+          "odds": "2.9"
+        }
       },
       {
         "leg": 2,
@@ -1239,7 +1682,37 @@
             "odds": 112.4,
             "note": "水沢重賞勝利も中央・南関上位相手に荷が重い"
           }
-        ]
+        ],
+        "actualTop3": [
+          {
+            "rank": "1",
+            "waku": 4,
+            "num": 5,
+            "name": "ウィンターブリーズ",
+            "odds": "1.5"
+          },
+          {
+            "rank": "2",
+            "waku": 8,
+            "num": 13,
+            "name": "ルースアグレッシブ",
+            "odds": "14.3"
+          },
+          {
+            "rank": "3",
+            "waku": 3,
+            "num": 4,
+            "name": "アペリティーヴォ",
+            "odds": "135.5"
+          }
+        ],
+        "actualWinner": {
+          "rank": "1",
+          "waku": 4,
+          "num": 5,
+          "name": "ウィンターブリーズ",
+          "odds": "1.5"
+        }
       },
       {
         "leg": 3,
@@ -1315,7 +1788,37 @@
             "odds": 13.1,
             "note": "川崎1400mで1:32秒台安定。前崩れ時の3着押さえ"
           }
-        ]
+        ],
+        "actualTop3": [
+          {
+            "rank": "1",
+            "waku": 1,
+            "num": 1,
+            "name": "シエルラビクトア",
+            "odds": "3.2"
+          },
+          {
+            "rank": "2",
+            "waku": 3,
+            "num": 4,
+            "name": "アウェイクサード",
+            "odds": "5.8"
+          },
+          {
+            "rank": "3",
+            "waku": 8,
+            "num": 14,
+            "name": "ボルドーダゲール",
+            "odds": "49.1"
+          }
+        ],
+        "actualWinner": {
+          "rank": "1",
+          "waku": 1,
+          "num": 1,
+          "name": "シエルラビクトア",
+          "odds": "3.2"
+        }
       }
     ],
     "hedges": [
@@ -1334,17 +1837,17 @@
         "hedge100k": 13900
       }
     ],
-    "finishedLegs": 0
+    "finishedLegs": 3
   },
   "trackBiases": [
     {
       "venue": "川崎",
       "surf": "v12.4 (NAR:free)",
-      "trend": "川崎[ダ]: 前半確定なし（標準バイアス・±5%上限）",
-      "consistentR": 0
+      "trend": "川崎[ダ](12R一致検証済): 1着内6/外3 → 【内枠(1〜3枠)優勢】",
+      "consistentR": 12
     }
   ],
   "engineVer": "v12.4-neon",
   "aiPlan": "JRA:v12.4 Neon統一 ／ NAR:無料枠稼働",
-  "updatedAt": "2026-12-16 12:44 JST"
+  "updatedAt": "2026-12-16 23:42 JST"
 }
