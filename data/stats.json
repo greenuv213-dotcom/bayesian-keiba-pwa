@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-18 00:04 JST",
+  "updatedAt": "2026-12-18 02:16 JST",
   "aiPlan": "JRA:v12.4 Neon統一 ／ NAR:無料枠稼働",
   "narFreeKeyActive": true,
   "all": {
-    "races": 47,
+    "races": 48,
     "hits": 32,
-    "invest": 470000,
+    "invest": 480000,
     "ret": 336730,
-    "passCount": 502,
-    "passSaved": 5020000,
+    "passCount": 503,
+    "passSaved": 5030000,
     "byRank": {
       "S": {
-        "races": 39,
+        "races": 40,
         "hits": 26,
-        "invest": 390000,
+        "invest": 400000,
         "ret": 302140
       },
       "A": {
@@ -37,9 +37,9 @@
     },
     "bySource": {
       "ai": {
-        "races": 47,
+        "races": 48,
         "hits": 32,
-        "invest": 470000,
+        "invest": 480000,
         "ret": 336730
       },
       "baseline": {
@@ -99,17 +99,17 @@
     }
   },
   "nar": {
-    "races": 25,
+    "races": 26,
     "hits": 16,
-    "invest": 250000,
+    "invest": 260000,
     "ret": 101220,
-    "passCount": 179,
-    "passSaved": 1790000,
+    "passCount": 180,
+    "passSaved": 1800000,
     "byRank": {
       "S": {
-        "races": 19,
+        "races": 20,
         "hits": 11,
-        "invest": 190000,
+        "invest": 200000,
         "ret": 76340
       },
       "A": {
@@ -133,9 +133,9 @@
     },
     "bySource": {
       "ai": {
-        "races": 25,
+        "races": 26,
         "hits": 16,
-        "invest": 250000,
+        "invest": 260000,
         "ret": 101220
       },
       "baseline": {
@@ -150,11 +150,11 @@
     {
       "date": "2026-12-17",
       "mode": "nar",
-      "races": 3,
+      "races": 4,
       "hits": 2,
-      "invest": 30000,
+      "invest": 40000,
       "ret": 16510,
-      "roi": 55.0
+      "roi": 41.3
     },
     {
       "date": "2026-12-16",
@@ -340,6 +340,20 @@
       "hits": [
         "3連複F (1,490円)"
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "mode": "nar",
+      "rank": "S",
+      "isGraded": false,
+      "ai": true,
+      "race": "川崎12R 湯河原梅林「梅の宴...(B3)",
+      "status": "❌ 不的中 回収率0.0%",
+      "roi": 0.0,
+      "returnYen": 0,
+      "investedYen": 10000,
+      "isHit": false,
+      "hits": []
     },
     {
       "date": "2026-12-16",

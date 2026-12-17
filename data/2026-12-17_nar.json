@@ -1225,7 +1225,98 @@
       "breakEvenRate": 50.0,
       "expectedRoi": 112.4,
       "intradayBiasConsistentR": 0,
-      "weightsAnnounced": true
+      "weightsAnnounced": true,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 7,
+          "num": 11,
+          "name": "ブルーオーシャン",
+          "odds": "6.2"
+        },
+        {
+          "rank": "2",
+          "waku": 8,
+          "num": 14,
+          "name": "ベアアスムイ",
+          "odds": "23.3"
+        },
+        {
+          "rank": "3",
+          "waku": 2,
+          "num": 2,
+          "name": "サヨノビッグホープ",
+          "odds": "170.8"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              11
+            ],
+            "pay": 620
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              11,
+              14
+            ],
+            "pay": 4510
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              11,
+              14
+            ],
+            "pay": 1700
+          },
+          {
+            "nums": [
+              2,
+              11
+            ],
+            "pay": 8370
+          },
+          {
+            "nums": [
+              2,
+              14
+            ],
+            "pay": 19910
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              11,
+              14
+            ],
+            "pay": 7490
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              2,
+              11,
+              14
+            ],
+            "pay": 115820
+          }
+        ]
+      },
+      "investedYen": 10000,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
+      "evalDone": true,
+      "resultStatus": "❌ 不的中 回収率0.0%"
     }
   ],
   "narEarlyResults": {
@@ -1573,7 +1664,37 @@
             "odds": 18.6,
             "note": "パイロ産駒の砂適性。差し脚あるが展開と枠順の助けが必要"
           }
-        ]
+        ],
+        "actualTop3": [
+          {
+            "rank": "1",
+            "waku": 7,
+            "num": 11,
+            "name": "ブルーオーシャン",
+            "odds": "6.2"
+          },
+          {
+            "rank": "2",
+            "waku": 8,
+            "num": 14,
+            "name": "ベアアスムイ",
+            "odds": "23.3"
+          },
+          {
+            "rank": "3",
+            "waku": 2,
+            "num": 2,
+            "name": "サヨノビッグホープ",
+            "odds": "170.8"
+          }
+        ],
+        "actualWinner": {
+          "rank": "1",
+          "waku": 7,
+          "num": 11,
+          "name": "ブルーオーシャン",
+          "odds": "6.2"
+        }
       }
     ],
     "hedges": [
@@ -1592,17 +1713,17 @@
         "hedge100k": 15000
       }
     ],
-    "finishedLegs": 2
+    "finishedLegs": 3
   },
   "trackBiases": [
     {
       "venue": "川崎",
       "surf": "v12.4 (NAR:free)",
-      "trend": "川崎[ダ](11R一致検証済): 1着内2/外6 → 【外枠(6〜8枠)優勢】",
-      "consistentR": 11
+      "trend": "川崎[ダ](12R一致検証済): 1着内2/外7 → 【外枠(6〜8枠)優勢】",
+      "consistentR": 12
     }
   ],
   "engineVer": "v12.4-neon",
   "aiPlan": "JRA:v12.4 Neon統一 ／ NAR:無料枠稼働",
-  "updatedAt": "2026-12-17 20:22 JST"
+  "updatedAt": "2026-12-18 02:16 JST"
 }
