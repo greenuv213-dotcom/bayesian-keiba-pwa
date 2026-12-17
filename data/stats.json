@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-17 03:56 JST",
+  "updatedAt": "2026-12-17 19:16 JST",
   "aiPlan": "JRA:v12.4 Neon統一 ／ NAR:無料枠稼働",
   "narFreeKeyActive": true,
   "all": {
-    "races": 44,
-    "hits": 30,
-    "invest": 440000,
-    "ret": 320220,
-    "passCount": 503,
-    "passSaved": 5030000,
+    "races": 45,
+    "hits": 31,
+    "invest": 450000,
+    "ret": 335240,
+    "passCount": 502,
+    "passSaved": 5020000,
     "byRank": {
       "S": {
-        "races": 36,
-        "hits": 24,
-        "invest": 360000,
-        "ret": 285630
+        "races": 37,
+        "hits": 25,
+        "invest": 370000,
+        "ret": 300650
       },
       "A": {
         "races": 6,
@@ -37,10 +37,10 @@
     },
     "bySource": {
       "ai": {
-        "races": 44,
-        "hits": 30,
-        "invest": 440000,
-        "ret": 320220
+        "races": 45,
+        "hits": 31,
+        "invest": 450000,
+        "ret": 335240
       },
       "baseline": {
         "races": 0,
@@ -99,18 +99,18 @@
     }
   },
   "nar": {
-    "races": 22,
-    "hits": 14,
-    "invest": 220000,
-    "ret": 84710,
-    "passCount": 180,
-    "passSaved": 1800000,
+    "races": 23,
+    "hits": 15,
+    "invest": 230000,
+    "ret": 99730,
+    "passCount": 179,
+    "passSaved": 1790000,
     "byRank": {
       "S": {
-        "races": 16,
-        "hits": 9,
-        "invest": 160000,
-        "ret": 59830
+        "races": 17,
+        "hits": 10,
+        "invest": 170000,
+        "ret": 74850
       },
       "A": {
         "races": 6,
@@ -133,10 +133,10 @@
     },
     "bySource": {
       "ai": {
-        "races": 22,
-        "hits": 14,
-        "invest": 220000,
-        "ret": 84710
+        "races": 23,
+        "hits": 15,
+        "invest": 230000,
+        "ret": 99730
       },
       "baseline": {
         "races": 0,
@@ -147,6 +147,15 @@
     }
   },
   "dailyTrend": [
+    {
+      "date": "2026-12-17",
+      "mode": "nar",
+      "races": 1,
+      "hits": 1,
+      "invest": 10000,
+      "ret": 15020,
+      "roi": 150.2
+    },
     {
       "date": "2026-12-16",
       "mode": "nar",
@@ -284,6 +293,24 @@
     }
   ],
   "recentResults": [
+    {
+      "date": "2026-12-17",
+      "mode": "nar",
+      "rank": "S",
+      "isGraded": false,
+      "ai": true,
+      "race": "川崎9R シャイニングドリー...(OP)(2",
+      "status": "🎯 的中 払戻15,020円 (回収率150.2% / +5,020円)",
+      "roi": 150.2,
+      "returnYen": 15020,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 7-4 (◎-▲ 2点Core) (12,090円)",
+        "馬連 6-4 (◯-▲ 裏目BOX) (2,580円)",
+        "3連複F (350円)"
+      ]
+    },
     {
       "date": "2026-12-16",
       "mode": "nar",
