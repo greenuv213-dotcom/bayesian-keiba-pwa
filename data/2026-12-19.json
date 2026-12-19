@@ -3303,7 +3303,7 @@
       "postTime": "13:35",
       "isNew": false,
       "isGraded": false,
-      "rank": "S",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -3664,7 +3664,100 @@
       "maxEv": 0.71,
       "maxOverlayRatio": 0.87,
       "coreSyntheticOdds": 2.88,
-      "avgCoreWide": 9.93
+      "avgCoreWide": 9.93,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 1,
+          "num": 1,
+          "name": "ウインヘリオドール",
+          "odds": "28.4"
+        },
+        {
+          "rank": "2",
+          "waku": 2,
+          "num": 4,
+          "name": "レッドレグルス",
+          "odds": "2.9"
+        },
+        {
+          "rank": "3",
+          "waku": 5,
+          "num": 9,
+          "name": "シュプリームレルム",
+          "odds": "3.7"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              1
+            ],
+            "pay": 2840
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              1,
+              4
+            ],
+            "pay": 2680
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              1,
+              4
+            ],
+            "pay": 890
+          },
+          {
+            "nums": [
+              1,
+              9
+            ],
+            "pay": 1190
+          },
+          {
+            "nums": [
+              4,
+              9
+            ],
+            "pay": 290
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              1,
+              4
+            ],
+            "pay": 7640
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              1,
+              4,
+              9
+            ],
+            "pay": 2630
+          }
+        ]
+      },
+      "pivotType": "Pass",
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
+      "evalDone": false,
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)"
     },
     {
       "raceId": "202607040509",
@@ -3959,14 +4052,99 @@
       "coreSyntheticOdds": 0.94,
       "avgCoreWide": 2.9,
       "pivotType": "Pass",
-      "passReason": "上位妙味不足(最大f/q=0.97/平均W 2.9倍)",
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "weightsAnnounced": true
+      "weightsAnnounced": true,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 8,
+          "num": 11,
+          "name": "ジャスパートレノ",
+          "odds": "2.4"
+        },
+        {
+          "rank": "2",
+          "waku": 6,
+          "num": 7,
+          "name": "ダイシンドラゴン",
+          "odds": "4.5"
+        },
+        {
+          "rank": "3",
+          "waku": 1,
+          "num": 1,
+          "name": "タイフーンナイン",
+          "odds": "21.0"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              11
+            ],
+            "pay": 240
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              7,
+              11
+            ],
+            "pay": 510
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              7,
+              11
+            ],
+            "pay": 230
+          },
+          {
+            "nums": [
+              1,
+              11
+            ],
+            "pay": 750
+          },
+          {
+            "nums": [
+              1,
+              7
+            ],
+            "pay": 820
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              11,
+              7
+            ],
+            "pay": 840
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              1,
+              7,
+              11
+            ],
+            "pay": 2520
+          }
+        ]
+      },
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)"
     },
     {
       "raceId": "202607040510",
@@ -3979,7 +4157,7 @@
       "postTime": "14:45",
       "isNew": false,
       "isGraded": false,
-      "rank": "A",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -4317,7 +4495,7 @@
       ],
       "wR": 0.65,
       "hasLiveOdds": true,
-      "m3": 39.8,
+      "m3": 44.7,
       "coreConnections": [
         [
           5,
@@ -4344,7 +4522,100 @@
       "maxEv": 0.79,
       "maxOverlayRatio": 0.98,
       "coreSyntheticOdds": 1.75,
-      "avgCoreWide": 5.7
+      "avgCoreWide": 5.7,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 3,
+          "num": 5,
+          "name": "ピコテンダー",
+          "odds": "3.9"
+        },
+        {
+          "rank": "2",
+          "waku": 8,
+          "num": 16,
+          "name": "ダイシンリンク",
+          "odds": "2.9"
+        },
+        {
+          "rank": "3",
+          "waku": 1,
+          "num": 1,
+          "name": "サンコンクエスト",
+          "odds": "36.1"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              5
+            ],
+            "pay": 390
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              5,
+              16
+            ],
+            "pay": 820
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              5,
+              16
+            ],
+            "pay": 370
+          },
+          {
+            "nums": [
+              1,
+              5
+            ],
+            "pay": 1760
+          },
+          {
+            "nums": [
+              1,
+              16
+            ],
+            "pay": 1700
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              5,
+              16
+            ],
+            "pay": 1710
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              1,
+              5,
+              16
+            ],
+            "pay": 6050
+          }
+        ]
+      },
+      "pivotType": "Pass",
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
+      "evalDone": false,
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)"
     },
     {
       "raceId": "202607040511",
@@ -4357,7 +4628,7 @@
       "postTime": "15:20",
       "isNew": false,
       "isGraded": false,
-      "rank": "S",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -4650,7 +4921,100 @@
       "maxEv": 1.19,
       "maxOverlayRatio": 1.62,
       "coreSyntheticOdds": 15.08,
-      "avgCoreWide": 3369.77
+      "avgCoreWide": 3369.77,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 2,
+          "num": 2,
+          "name": "ミスタージーティー",
+          "odds": "21.9"
+        },
+        {
+          "rank": "2",
+          "waku": 1,
+          "num": 1,
+          "name": "アラレタバシル",
+          "odds": "4.7"
+        },
+        {
+          "rank": "3",
+          "waku": 5,
+          "num": 5,
+          "name": "タマモキャリコ",
+          "odds": "15.9"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              2
+            ],
+            "pay": 2190
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              1,
+              2
+            ],
+            "pay": 7280
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              1,
+              2
+            ],
+            "pay": 2130
+          },
+          {
+            "nums": [
+              2,
+              5
+            ],
+            "pay": 3900
+          },
+          {
+            "nums": [
+              1,
+              5
+            ],
+            "pay": 890
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              2,
+              1
+            ],
+            "pay": 14950
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              1,
+              2,
+              5
+            ],
+            "pay": 26120
+          }
+        ]
+      },
+      "pivotType": "Pass",
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
+      "evalDone": false,
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)"
     },
     {
       "raceId": "202607040512",
@@ -4660,10 +5024,10 @@
       "venueLabel": "中京12R",
       "name": "3歳以上1勝クラス",
       "surfaceDist": "芝1400m",
-      "postTime": "16:00",
+      "postTime": "16:01",
       "isNew": false,
       "isGraded": false,
-      "rank": "A",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -5058,7 +5422,100 @@
       "maxEv": 0.85,
       "maxOverlayRatio": 1.06,
       "coreSyntheticOdds": 3.92,
-      "avgCoreWide": 13.27
+      "avgCoreWide": 13.27,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 7,
+          "num": 14,
+          "name": "フロンティエール",
+          "odds": "4.8"
+        },
+        {
+          "rank": "2",
+          "waku": 6,
+          "num": 11,
+          "name": "ベルサ",
+          "odds": "4.8"
+        },
+        {
+          "rank": "3",
+          "waku": 4,
+          "num": 7,
+          "name": "ホーリーステップ",
+          "odds": "11.2"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              14
+            ],
+            "pay": 480
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              11,
+              14
+            ],
+            "pay": 1410
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              11,
+              14
+            ],
+            "pay": 570
+          },
+          {
+            "nums": [
+              7,
+              14
+            ],
+            "pay": 1170
+          },
+          {
+            "nums": [
+              7,
+              11
+            ],
+            "pay": 1250
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              14,
+              11
+            ],
+            "pay": 2370
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              7,
+              11,
+              14
+            ],
+            "pay": 7610
+          }
+        ]
+      },
+      "pivotType": "Pass",
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
+      "evalDone": false,
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)"
     },
     {
       "raceId": "202606050501",
@@ -8314,7 +8771,7 @@
       "postTime": "13:55",
       "isNew": false,
       "isGraded": false,
-      "rank": "S",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -8679,7 +9136,100 @@
       "maxOverlayRatio": 1.11,
       "coreSyntheticOdds": 1.24,
       "avgCoreWide": 3.97,
-      "weightsAnnounced": true
+      "weightsAnnounced": true,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 7,
+          "num": 13,
+          "name": "マーガレットクレア",
+          "odds": "5.7"
+        },
+        {
+          "rank": "2",
+          "waku": 1,
+          "num": 2,
+          "name": "シスター",
+          "odds": "25.8"
+        },
+        {
+          "rank": "3",
+          "waku": 8,
+          "num": 16,
+          "name": "チケットトゥヘブン",
+          "odds": "5.4"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              13
+            ],
+            "pay": 570
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              2,
+              13
+            ],
+            "pay": 6580
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              2,
+              13
+            ],
+            "pay": 1900
+          },
+          {
+            "nums": [
+              13,
+              16
+            ],
+            "pay": 590
+          },
+          {
+            "nums": [
+              2,
+              16
+            ],
+            "pay": 2160
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              13,
+              2
+            ],
+            "pay": 10000
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              2,
+              13,
+              16
+            ],
+            "pay": 9900
+          }
+        ]
+      },
+      "pivotType": "Pass",
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
+      "evalDone": false,
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)"
     },
     {
       "raceId": "202606050509",
@@ -8901,14 +9451,99 @@
       "coreSyntheticOdds": 1.07,
       "avgCoreWide": 2.15,
       "pivotType": "Pass",
-      "passReason": "少頭数(8頭)・低配当圧縮(平均W 2.15倍)",
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "weightsAnnounced": true
+      "weightsAnnounced": true,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 5,
+          "num": 5,
+          "name": "レッドシーカー",
+          "odds": "3.7"
+        },
+        {
+          "rank": "2",
+          "waku": 1,
+          "num": 1,
+          "name": "アヴィアトーレ",
+          "odds": "34.2"
+        },
+        {
+          "rank": "3",
+          "waku": 7,
+          "num": 7,
+          "name": "サトノフルーク",
+          "odds": "8.8"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              5
+            ],
+            "pay": 370
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              1,
+              5
+            ],
+            "pay": 4800
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              1,
+              5
+            ],
+            "pay": 1120
+          },
+          {
+            "nums": [
+              5,
+              7
+            ],
+            "pay": 510
+          },
+          {
+            "nums": [
+              1,
+              7
+            ],
+            "pay": 1360
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              5,
+              1
+            ],
+            "pay": 7870
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              1,
+              5,
+              7
+            ],
+            "pay": 9860
+          }
+        ]
+      },
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)"
     },
     {
       "raceId": "202606050510",
@@ -8921,7 +9556,7 @@
       "postTime": "15:05",
       "isNew": false,
       "isGraded": false,
-      "rank": "S",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -9153,7 +9788,100 @@
       "maxEv": 1.02,
       "maxOverlayRatio": 1.42,
       "coreSyntheticOdds": 1.73,
-      "avgCoreWide": 3.65
+      "avgCoreWide": 3.65,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 7,
+          "num": 7,
+          "name": "タケルムサシ",
+          "odds": "1.9"
+        },
+        {
+          "rank": "2",
+          "waku": 1,
+          "num": 1,
+          "name": "シャローファースト",
+          "odds": "2.6"
+        },
+        {
+          "rank": "3",
+          "waku": 8,
+          "num": 9,
+          "name": "ホークライト",
+          "odds": "8.3"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              7
+            ],
+            "pay": 190
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              1,
+              7
+            ],
+            "pay": 240
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              1,
+              7
+            ],
+            "pay": 140
+          },
+          {
+            "nums": [
+              7,
+              9
+            ],
+            "pay": 270
+          },
+          {
+            "nums": [
+              1,
+              9
+            ],
+            "pay": 290
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              7,
+              1
+            ],
+            "pay": 430
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              1,
+              7,
+              9
+            ],
+            "pay": 500
+          }
+        ]
+      },
+      "pivotType": "Pass",
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
+      "evalDone": false,
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)"
     },
     {
       "raceId": "202606050511",
@@ -9166,7 +9894,7 @@
       "postTime": "15:45",
       "isNew": false,
       "isGraded": false,
-      "rank": "S",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -9523,7 +10251,100 @@
       "maxEv": 1.14,
       "maxOverlayRatio": 1.65,
       "coreSyntheticOdds": 2.9,
-      "avgCoreWide": 5.8
+      "avgCoreWide": 5.8,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 6,
+          "num": 12,
+          "name": "ジョイフルニュース",
+          "odds": "1.9"
+        },
+        {
+          "rank": "2",
+          "waku": 8,
+          "num": 15,
+          "name": "ワタシマツワ",
+          "odds": "49.8"
+        },
+        {
+          "rank": "3",
+          "waku": 1,
+          "num": 2,
+          "name": "エリカエクスプレス",
+          "odds": "5.3"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              12
+            ],
+            "pay": 190
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              12,
+              15
+            ],
+            "pay": 5850
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              12,
+              15
+            ],
+            "pay": 2130
+          },
+          {
+            "nums": [
+              2,
+              12
+            ],
+            "pay": 300
+          },
+          {
+            "nums": [
+              2,
+              15
+            ],
+            "pay": 3320
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              12,
+              15
+            ],
+            "pay": 8110
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              2,
+              12,
+              15
+            ],
+            "pay": 9240
+          }
+        ]
+      },
+      "pivotType": "Pass",
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
+      "evalDone": false,
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)"
     },
     {
       "raceId": "202606050512",
@@ -9536,7 +10357,7 @@
       "postTime": "16:20",
       "isNew": false,
       "isGraded": false,
-      "rank": "S",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -9893,7 +10714,100 @@
       "maxEv": 0.85,
       "maxOverlayRatio": 1.15,
       "coreSyntheticOdds": 2.24,
-      "avgCoreWide": 12.0
+      "avgCoreWide": 12.0,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 2,
+          "num": 3,
+          "name": "エコロシード",
+          "odds": "1.8"
+        },
+        {
+          "rank": "2",
+          "waku": 4,
+          "num": 7,
+          "name": "タイセイディアマン",
+          "odds": "3.5"
+        },
+        {
+          "rank": "3",
+          "waku": 5,
+          "num": 10,
+          "name": "エンプレスフレーム",
+          "odds": "280.0"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              3
+            ],
+            "pay": 180
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              3,
+              7
+            ],
+            "pay": 250
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              3,
+              7
+            ],
+            "pay": 190
+          },
+          {
+            "nums": [
+              3,
+              10
+            ],
+            "pay": 3430
+          },
+          {
+            "nums": [
+              7,
+              10
+            ],
+            "pay": 4200
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              3,
+              7
+            ],
+            "pay": 310
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              3,
+              7,
+              10
+            ],
+            "pay": 5890
+          }
+        ]
+      },
+      "pivotType": "Pass",
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
+      "evalDone": false,
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)"
     },
     {
       "raceId": "202609050501",
@@ -12623,7 +13537,7 @@
       "postTime": "13:45",
       "isNew": false,
       "isGraded": false,
-      "rank": "S",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -12878,7 +13792,100 @@
       "maxEv": 0.87,
       "maxOverlayRatio": 1.11,
       "coreSyntheticOdds": 2.42,
-      "avgCoreWide": 4.85
+      "avgCoreWide": 4.85,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 5,
+          "num": 5,
+          "name": "ココロヅヨサ",
+          "odds": "3.2"
+        },
+        {
+          "rank": "2",
+          "waku": 8,
+          "num": 9,
+          "name": "クラックショット",
+          "odds": "4.7"
+        },
+        {
+          "rank": "3",
+          "waku": 4,
+          "num": 4,
+          "name": "アメリカンバー",
+          "odds": "5.3"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              5
+            ],
+            "pay": 320
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              5,
+              9
+            ],
+            "pay": 930
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              5,
+              9
+            ],
+            "pay": 340
+          },
+          {
+            "nums": [
+              4,
+              5
+            ],
+            "pay": 310
+          },
+          {
+            "nums": [
+              4,
+              9
+            ],
+            "pay": 500
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              5,
+              9
+            ],
+            "pay": 2010
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              4,
+              5,
+              9
+            ],
+            "pay": 1480
+          }
+        ]
+      },
+      "pivotType": "Pass",
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
+      "evalDone": false,
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)"
     },
     {
       "raceId": "202609050509",
@@ -12891,7 +13898,7 @@
       "postTime": "14:20",
       "isNew": false,
       "isGraded": false,
-      "rank": "A",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -13164,7 +14171,7 @@
       ],
       "wR": 0.65,
       "hasLiveOdds": true,
-      "m3": 38.2,
+      "m3": 46.7,
       "coreConnections": [
         [
           8,
@@ -13192,7 +14199,100 @@
       "maxOverlayRatio": 1.22,
       "coreSyntheticOdds": 1.77,
       "avgCoreWide": 5.37,
-      "weightsAnnounced": true
+      "weightsAnnounced": true,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 6,
+          "num": 8,
+          "name": "エピドゥブレ",
+          "odds": "3.7"
+        },
+        {
+          "rank": "2",
+          "waku": 8,
+          "num": 12,
+          "name": "ユイノリュウギ",
+          "odds": "10.0"
+        },
+        {
+          "rank": "3",
+          "waku": 6,
+          "num": 7,
+          "name": "エコロヴァルド",
+          "odds": "26.4"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              8
+            ],
+            "pay": 370
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              8,
+              12
+            ],
+            "pay": 1530
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              8,
+              12
+            ],
+            "pay": 580
+          },
+          {
+            "nums": [
+              7,
+              8
+            ],
+            "pay": 1180
+          },
+          {
+            "nums": [
+              7,
+              12
+            ],
+            "pay": 2480
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              8,
+              12
+            ],
+            "pay": 2720
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              7,
+              8,
+              12
+            ],
+            "pay": 7350
+          }
+        ]
+      },
+      "pivotType": "Pass",
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
+      "evalDone": false,
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)"
     },
     {
       "raceId": "202609050510",
@@ -13205,7 +14305,7 @@
       "postTime": "14:55",
       "isNew": false,
       "isGraded": false,
-      "rank": "S",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -13435,7 +14535,100 @@
       "maxEv": 0.91,
       "maxOverlayRatio": 1.21,
       "coreSyntheticOdds": 1.17,
-      "avgCoreWide": 2.35
+      "avgCoreWide": 2.35,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 1,
+          "num": 1,
+          "name": "ニュークレド",
+          "odds": "5.3"
+        },
+        {
+          "rank": "2",
+          "waku": 3,
+          "num": 3,
+          "name": "メディテラニアン",
+          "odds": "3.3"
+        },
+        {
+          "rank": "3",
+          "waku": 2,
+          "num": 2,
+          "name": "シホノペルフェット",
+          "odds": "26.9"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              1
+            ],
+            "pay": 530
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              1,
+              3
+            ],
+            "pay": 650
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              1,
+              3
+            ],
+            "pay": 280
+          },
+          {
+            "nums": [
+              1,
+              2
+            ],
+            "pay": 1200
+          },
+          {
+            "nums": [
+              2,
+              3
+            ],
+            "pay": 930
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              1,
+              3
+            ],
+            "pay": 1850
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              1,
+              2,
+              3
+            ],
+            "pay": 3110
+          }
+        ]
+      },
+      "pivotType": "Pass",
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
+      "evalDone": false,
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)"
     },
     {
       "raceId": "202609050511",
@@ -13448,7 +14641,7 @@
       "postTime": "15:30",
       "isNew": false,
       "isGraded": false,
-      "rank": "S",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -13809,7 +15002,100 @@
       "maxEv": 1.07,
       "maxOverlayRatio": 1.44,
       "coreSyntheticOdds": 2.77,
-      "avgCoreWide": 13.67
+      "avgCoreWide": 13.67,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 3,
+          "num": 5,
+          "name": "ジャスパーディビネ",
+          "odds": "2.5"
+        },
+        {
+          "rank": "2",
+          "waku": 8,
+          "num": 16,
+          "name": "アクートゥス",
+          "odds": "39.7"
+        },
+        {
+          "rank": "3",
+          "waku": 4,
+          "num": 8,
+          "name": "ベイビーキッス",
+          "odds": "10.3"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              5
+            ],
+            "pay": 250
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              5,
+              16
+            ],
+            "pay": 6940
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              5,
+              16
+            ],
+            "pay": 1490
+          },
+          {
+            "nums": [
+              5,
+              8
+            ],
+            "pay": 550
+          },
+          {
+            "nums": [
+              8,
+              16
+            ],
+            "pay": 4060
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              5,
+              16
+            ],
+            "pay": 7470
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              5,
+              8,
+              16
+            ],
+            "pay": 16220
+          }
+        ]
+      },
+      "pivotType": "Pass",
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
+      "evalDone": false,
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)"
     },
     {
       "raceId": "202609050512",
@@ -13822,7 +15108,7 @@
       "postTime": "16:10",
       "isNew": false,
       "isGraded": false,
-      "rank": "S",
+      "rank": "Pass",
       "skill": "app-bayesian-horse-racing-text",
       "predicted": true,
       "aiPredicted": false,
@@ -14183,32 +15469,125 @@
       "maxEv": 0.76,
       "maxOverlayRatio": 0.96,
       "coreSyntheticOdds": 5.84,
-      "avgCoreWide": 32.1
+      "avgCoreWide": 32.1,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 2,
+          "num": 3,
+          "name": "メランコリニスタ",
+          "odds": "5.6"
+        },
+        {
+          "rank": "2",
+          "waku": 1,
+          "num": 2,
+          "name": "マナボニート",
+          "odds": "6.0"
+        },
+        {
+          "rank": "3",
+          "waku": 3,
+          "num": 6,
+          "name": "グッドピース",
+          "odds": "7.4"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              3
+            ],
+            "pay": 560
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              2,
+              3
+            ],
+            "pay": 1910
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              2,
+              3
+            ],
+            "pay": 820
+          },
+          {
+            "nums": [
+              3,
+              6
+            ],
+            "pay": 1090
+          },
+          {
+            "nums": [
+              2,
+              6
+            ],
+            "pay": 1130
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              3,
+              2
+            ],
+            "pay": 3790
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              2,
+              3,
+              6
+            ],
+            "pay": 6650
+          }
+        ]
+      },
+      "pivotType": "Pass",
+      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "investedYen": 0,
+      "returnYen": 0,
+      "actualRoi": 0.0,
+      "isHit": false,
+      "hitTickets": [],
+      "evalDone": false,
+      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)"
     }
   ],
   "trackBiases": [
     {
       "venue": "中京",
       "surf": "v12.4 (JRA:plan2_neon)",
-      "trend": "中京[芝](2R参考・3R未満±5%上限): 内1/外0 ／ 中京[ダ](5R一致検証済): 1着内2/外2 → 【内外フラット】",
-      "consistentR": 5
+      "trend": "中京[芝](5R一致検証済): 1着内2/外2 → 【内外フラット】 ／ 中京[ダ](7R一致検証済): 1着内4/外2 → 【内枠(1〜3枠)優勢】",
+      "consistentR": 7
     },
     {
       "venue": "中山",
       "surf": "v12.4 (JRA:plan2_neon)",
-      "trend": "中山[芝](3R一致検証済): 1着内1/外2 → 【内外フラット】 ／ 中山[ダ](4R一致検証済): 1着内3/外1 → 【内枠(1〜3枠)優勢】",
-      "consistentR": 4
+      "trend": "中山[芝](5R一致検証済): 1着内1/外3 → 【外枠(6〜8枠)優勢】 ／ 中山[ダ](7R一致検証済): 1着内4/外3 → 【内外フラット】",
+      "consistentR": 7
     },
     {
       "venue": "阪神",
       "surf": "v12.4 (JRA:plan2_neon)",
-      "trend": "阪神[芝](3R一致検証済): 1着内0/外3 → 【外枠(6〜8枠)優勢】 ／ 阪神[ダ](3R一致検証済): 1着内0/外3 → 【外枠(6〜8枠)優勢】",
-      "consistentR": 3
+      "trend": "阪神[芝](6R一致検証済): 1着内3/外3 → 【内外フラット】 ／ 阪神[ダ](5R一致検証済): 1着内0/外4 → 【外枠(6〜8枠)優勢】",
+      "consistentR": 6
     }
   ],
   "engineVer": "v12.4-neon",
   "aiPlan": "JRA:v12.4 Neon統一 ／ NAR:無料枠稼働",
-  "updatedAt": "2026-12-19 13:36 JST",
+  "updatedAt": "2026-12-19 19:19 JST",
   "multiLeg": {
     "predicted": true,
     "aiPredicted": false,
@@ -14292,7 +15671,37 @@
             "odds": 47.5,
             "note": "F:6枠・近走平均7.5着"
           }
-        ]
+        ],
+        "actualTop3": [
+          {
+            "rank": "1",
+            "waku": 1,
+            "num": 1,
+            "name": "ニュークレド",
+            "odds": "5.3"
+          },
+          {
+            "rank": "2",
+            "waku": 3,
+            "num": 3,
+            "name": "メディテラニアン",
+            "odds": "3.3"
+          },
+          {
+            "rank": "3",
+            "waku": 2,
+            "num": 2,
+            "name": "シホノペルフェット",
+            "odds": "26.9"
+          }
+        ],
+        "actualWinner": {
+          "rank": "1",
+          "waku": 1,
+          "num": 1,
+          "name": "ニュークレド",
+          "odds": "5.3"
+        }
       },
       {
         "leg": 2,
@@ -14368,7 +15777,37 @@
             "odds": 19.4,
             "note": "F:6枠・近走平均7.5着"
           }
-        ]
+        ],
+        "actualTop3": [
+          {
+            "rank": "1",
+            "waku": 7,
+            "num": 7,
+            "name": "タケルムサシ",
+            "odds": "1.9"
+          },
+          {
+            "rank": "2",
+            "waku": 1,
+            "num": 1,
+            "name": "シャローファースト",
+            "odds": "2.6"
+          },
+          {
+            "rank": "3",
+            "waku": 8,
+            "num": 9,
+            "name": "ホークライト",
+            "odds": "8.3"
+          }
+        ],
+        "actualWinner": {
+          "rank": "1",
+          "waku": 7,
+          "num": 7,
+          "name": "タケルムサシ",
+          "odds": "1.9"
+        }
       },
       {
         "leg": 3,
@@ -14444,7 +15883,37 @@
             "odds": 15.1,
             "note": "F:父:マインドユアビス(H:血統適性)"
           }
-        ]
+        ],
+        "actualTop3": [
+          {
+            "rank": "1",
+            "waku": 2,
+            "num": 2,
+            "name": "ミスタージーティー",
+            "odds": "21.9"
+          },
+          {
+            "rank": "2",
+            "waku": 1,
+            "num": 1,
+            "name": "アラレタバシル",
+            "odds": "4.7"
+          },
+          {
+            "rank": "3",
+            "waku": 5,
+            "num": 5,
+            "name": "タマモキャリコ",
+            "odds": "15.9"
+          }
+        ],
+        "actualWinner": {
+          "rank": "1",
+          "waku": 2,
+          "num": 2,
+          "name": "ミスタージーティー",
+          "odds": "21.9"
+        }
       },
       {
         "leg": 4,
@@ -14520,7 +15989,37 @@
             "odds": 32.7,
             "note": "F:0.2s差実績(H:巻き返し)"
           }
-        ]
+        ],
+        "actualTop3": [
+          {
+            "rank": "1",
+            "waku": 3,
+            "num": 5,
+            "name": "ジャスパーディビネ",
+            "odds": "2.5"
+          },
+          {
+            "rank": "2",
+            "waku": 8,
+            "num": 16,
+            "name": "アクートゥス",
+            "odds": "39.7"
+          },
+          {
+            "rank": "3",
+            "waku": 4,
+            "num": 8,
+            "name": "ベイビーキッス",
+            "odds": "10.3"
+          }
+        ],
+        "actualWinner": {
+          "rank": "1",
+          "waku": 3,
+          "num": 5,
+          "name": "ジャスパーディビネ",
+          "odds": "2.5"
+        }
       },
       {
         "leg": 5,
@@ -14596,7 +16095,37 @@
             "odds": 37.3,
             "note": "F:0.2s差実績(H:巻き返し) / F:マーカン騎手(H:Top"
           }
-        ]
+        ],
+        "actualTop3": [
+          {
+            "rank": "1",
+            "waku": 6,
+            "num": 12,
+            "name": "ジョイフルニュース",
+            "odds": "1.9"
+          },
+          {
+            "rank": "2",
+            "waku": 8,
+            "num": 15,
+            "name": "ワタシマツワ",
+            "odds": "49.8"
+          },
+          {
+            "rank": "3",
+            "waku": 1,
+            "num": 2,
+            "name": "エリカエクスプレス",
+            "odds": "5.3"
+          }
+        ],
+        "actualWinner": {
+          "rank": "1",
+          "waku": 6,
+          "num": 12,
+          "name": "ジョイフルニュース",
+          "odds": "1.9"
+        }
       }
     ],
     "hedges": [
@@ -14615,6 +16144,6 @@
         "hedge100k": 6700
       }
     ],
-    "finishedLegs": 0
+    "finishedLegs": 5
   }
 }
