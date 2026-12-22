@@ -1,14 +1,14 @@
 ---
 name: app-bayesian-make-debut
-description: App-dedicated copy of bayesian-make-debut (v7.5 Neon v12.5 Split-Win & S/A Engine) for the JRA Racing AI PWA and 1-hour-before pipeline. Executes mandatory full-field evaluation, strict 0.0-100.0 percentage output (no decimals), single-horse cap f<=45.0% (fFund<=50.0%), 2-Stage Benter Bayesian Fusion strengthening O<=4.0 market favorite protection (wR>=0.58) and O<=4.5 Top-2 protection (wR>=0.42 unless Dirt <=400kg / severe Type II / verified Overbet 危), >=30% late odds-drop promotion (w_i>=0.55), O>=8x cap min(18%, q+10pt) & O>=50x cap <=5.5%, ◎ 1.2-6.0x anchor band + Top-4 overlay ratio (f/q>=1.04) or avgWide>=2.8x, surface-split 3-race morning 1R-4R venue bias guard, full-field exact Plackett-Luce, workout confrontation graph, gate-to-4C positional micro-simulation, rule-stacking soft clamp, counterfactual self-audit, 10-Module Make Debut physics, Overbet 6-Trigger Filter, Mid-Longshot Override, Core 60% (max 3 Wide lines; <=10 runners or O_◎<=1.8x compressed to 2 lines with forced_fav/☆<=8.0x priority) / Alpha 40% (◎+◯ split Win + ◎-◯-▲ Quinella 3-line BOX + M3>=40%-only Trio), single-longshot <=25% cap, and Win-Reach Hedge, outputting backward-compatible compact JSON synced with auto_predict.py v12.5.
+description: "App-dedicated copy of bayesian-make-debut (v7.5.1 Neon v12.5.1 Split-Win & S/A Engine) for the JRA Racing AI PWA and 1-hour-before pipeline. Executes mandatory full-field evaluation, strict 0.0-100.0 percentage output (no decimals), simultaneous per-horse cap renormalization (f<=45.0%, fFund<=50.0%, O>=8.0x cap min(18%, q+10pt), O>=50x cap <=5.5% barred from ◎/◯/▲), 2-Stage Benter Bayesian Fusion strengthening O<=4.0 market favorite protection (wR>=0.58) and O<=4.5 Top-2 protection (wR>=0.42 unless Dirt <=400kg / severe Type II / verified Overbet 危), >=30% late odds-drop promotion (w_i>=0.55), ◎ 1.2-6.0x anchor band + Top-4 overlay ratio (f/q>=1.04) or avgWide>=2.8x, surface-split 3-race morning 1R-4R venue bias guard, full-field exact Plackett-Luce, workout confrontation graph, gate-to-4C positional micro-simulation, rule-stacking soft clamp, counterfactual self-audit, 10-Module Make Debut physics, Overbet 6-Trigger Filter, Mid-Longshot Override, Core 60% (max 3 Wide lines; <=10 runners or O_◎<=1.8x compressed to 2 lines protecting ◎-◯ and picking 2nd partner from ▲/☆/forced_fav with ☆<=8.0x priority) / Alpha 40% (◎+◯ split Win + ◎-◯-▲ Quinella 3-line BOX + budget-fitted M3>=40%-only Trio), single-longshot <=25% cap, and Win-Reach Hedge, outputting backward-compatible compact JSON synced with auto_predict.py v12.5.1."
 ---
 
-# App Bayesian Make Debut (v7.5 — Neon v12.5 Split-Win & S/A JSON Edition)
+# App Bayesian Make Debut (v7.5.1 — Neon v12.5.1 Split-Win & S/A JSON Edition)
 
-Autonomous hierarchical Bayesian analysis system tailored for **JRA Make Debut (新馬戦 / メイクデビュー, all runners $n_i = 0$)** dedicated to the **Racing AI App (PWA) and automated 1-hour-before GitHub Actions pipeline**. Synchronized with `auto_predict.py` (**v12.5-neon**) and `index.html` (**v12.5**):
-- **Split `◎ + ◯` Win Allocation & 2-Line Core `☆ <= 8.0x` Priority (Patch P20 / S12)**: Splits the Alpha Win stake across both **`◎` and `◯`** (`O_◎ < 1.8x`: `25% / 75%`; `O_◎ >= 1.8x`: `~50% / ~50%`), and in 2-line Core (`<= 10` runners or `O_◎ <= 1.8x`) prioritizes `forced_fav -> wide >= 1.9x -> O <= 8.0x (lower odds first)` so plausible `☆` debut runners are not omitted.
+Autonomous hierarchical Bayesian analysis system tailored for **JRA Make Debut (新馬戦 / メイクデビュー, all runners $n_i = 0$)** dedicated to the **Racing AI App (PWA) and automated 1-hour-before GitHub Actions pipeline**. Synchronized with `auto_predict.py` (**v12.5.1-neon**) and `index.html` (**v12.5.1**):
+- **2-Line Core `◎-◯` Protection & `◎ + ◯` Split Win (v12.5.1)**: In 2-line Core debut races (`<= 10` runners or `O_◎ <= 1.8x`), **Line 1 always protects `◎-◯`** while **Line 2 selects between `▲` and `☆` (or `forced_fav`)** via `forced_fav -> wide >= 1.9x -> O <= 8.0x (lower odds first)` -> higher Wide odds. Alpha splits the Win stake across **`◎` and `◯`** (`O_◎ < 1.8x`: `25% / 75%`; `O_◎ >= 1.8x`: `~50% / ~50%`) alongside **`◎-◯-▲` Quinella 3-line BOX** and budget-fitted Trio (`M3 >= 40.0%` only).
 - **Anchor Band & Overlay Gate**: Enforces **`◎` 1.2–6.0x anchor band**, **Top-4 overlay (`max(f / q) >= 1.04`) or `avgCoreWide >= 2.8x`**, and line-count-adaptive Core compression floors (`2 lines: >= 0.85 / avgWide >= 1.8`; `3 lines: >= 0.72 / avgWide >= 2.2`).
-- **10-Module Make Debut Physics**, **Stronger `O <= 4.0x` Protection (`w_i >= 0.58`)**, **Single-Horse Cap `f <= 45.0%`**, **`>= 30%` Late Odds-Drop Promotion (`w_i >= 0.55`)**, **Surface-Split Morning 1R–4R Venue Bias Guard**, and **`v12.5_ai_only_split` Profile**.
+- **10-Module Make Debut Physics**, **Simultaneous Per-Horse Cap Renormalization**, **Stronger `O <= 4.0x` Protection (`w_i >= 0.58`)**, **`>= 30%` Late Odds-Drop Promotion (`w_i >= 0.55`)**, **Surface-Split Morning 1R–4R Venue Bias Guard**, and **`v12.5_ai_only_split` Profile**.
 
 ## When to Use
 
@@ -29,7 +29,7 @@ Autonomous hierarchical Bayesian analysis system tailored for **JRA Make Debut (
 - **Workout Confrontation Graph**: Calibrate sparring results against the sparring partner's actual JRA class and clock standards.
 - **Collinearity Guard & Global Soft Clamp**: Bound combined camp/pedigree shifts at $\le +0.20$ and enforce $|\sum \Delta \theta_i| \le 0.45$, $\delta^{\text{place}}_i \in [-0.30, +0.25]$ unless overridden by `F`-level discontinuity (e.g., Dirt $\le 400\text{kg}$ physique wall or gate re-test).
 
-### Step 2: Ten-Module Make Debut Physics (v7.5)
+### Step 2: Ten-Module Make Debut Physics (v7.5.1)
 
 Evaluate all $N$ active runners ($n_i = 0$) internally across all 10 modules:
 
@@ -55,16 +55,16 @@ Evaluate all $N$ active runners ($n_i = 0$) internally across all 10 modules:
 ### Step 3: Gate-to-4C Micro-Simulation, Surface-Split Morning Bias, 2-Stage Fusion & Calibration Caps
 
 1. **Surface-Split Morning 1R–4R Venue Bias Guard**: Separate `芝` and `ダ` strictly. Shift $\pi_s$ by $\pm 10\%\text{–}20\%$ only with $\ge 3$ consistent same-surface races ($\le \pm 5\%$ otherwise).
-2. **2-Stage Benter Bayesian Fusion & Guardrails (Patch P21)**:
+2. **2-Stage Benter Bayesian Fusion & Guardrails**:
    - **Stage 1 (`fFund`)**: Clean odds-blind fundamental probabilities strictly in **`0.0–100.0` percentages** ($\sum f^{\text{fund}} = 100.0\%$, capped at `<= 50.0%` per horse).
    - **Stage 2 (`f`)**: Pool with FLB Power de-vigged $q_i$ ($\gamma \approx 1.08$) at baseline $w_r \in [0.48, 0.55]$:
      - **Stronger Favorite Protection (`1.0 < O_i <= 4.0` lacking Dirt $\le 400\text{kg}$ / severe Type II / verified `危`)**: Maintain **`w_{r,i} >= 0.58`** (up to `0.72`) and strictly prohibit `消 / 危`.
      - **Top-2 Favorite Protection (`4.0 < O_i <= 4.5` lacking verifiable disqualifiers)**: Maintain **`w_{r,i} >= 0.42`** and strictly prohibit `消 / 危`.
      - **Smart-Money Surge (`>= 30%` late odds drop)**: Raise **`w_{r,i} >= 0.55`**.
-     - **Single-Horse & Longshot Caps**: Cap any single horse at **`f <= 45.0%`**; cap **`O_i >= 8.0x`** at **`min(18.0%, q_i + 10.0%)`**; cap **`O_i >= 50.0x`** at **`<= 5.5%`** (barred from `◎ / ◯ / ▲`).
+     - **Simultaneous Per-Horse Cap Renormalization**: Enforce `f <= 45.0%` globally, `O_i >= 8.0x` at `min(18.0%, q_i + 10.0%)`, and `O_i >= 50.0x` at `<= 5.5%` (barred from `◎ / ◯ / ▲`) simultaneously during renormalization so no capped horse exceeds its ceiling after summing to `100.0%`.
    - **Strict Percentage Format**: Output ALL probabilities strictly in **`0.0–100.0` percentage units** (NEVER `0.0–1.0` decimals); enforce $\sum f = 100.0\%, \sum \text{top2} = 200.0\%, \sum \text{top3} = 300.0\%$.
 
-### Step 4: v12.5 Debut Core 60% / Alpha 40% (`◎+◯` Split Win & Quinella BOX) Portfolio & Auto-Pass Gate
+### Step 4: v12.5.1 Debut Core 60% / Alpha 40% (`◎-◯` 2-Line Protection, `◎+◯` Split Win & Quinella BOX) Portfolio & Auto-Pass Gate
 
 - **Auto-Pass Gate**: Declare **`Pass`** (`subRank: "Pass"`) immediately if:
   1. Live odds missing.
@@ -74,9 +74,9 @@ Evaluate all $N$ active runners ($n_i = 0$) internally across all 10 modules:
      - 3 Wide lines (`>= 11` runners AND `O_◎ > 1.8x`): `coreSyntheticOdds < 0.72` OR `avgCoreWide < 2.2`
   4. `<= 8` active runners with compressed odds (`avgCoreWide < 2.6` or Top-2 favs `<= 2.3x`).
   5. Top-4 overlay insufficient: **`maxOverlayRatio < 1.04` AND `avgCoreWide < 2.8`**.
-- **Core 60% / Alpha 40% Structure (Synced with `auto_predict.py` v12.5 & `index.html` v12.5)**:
-  - **Core Shield (`60%` = `6,000 JPY`)**: **Max 3 Wide lines** (`<= 10` runners or `O_◎ <= 1.8x`: strictly **2 Wide lines**, prioritizing `forced_fav -> wide >= 1.9x -> O <= 8.0x lower-odds first`); inverse-odds Dutching; single-longshot cap `<= 25%` (`2,500 JPY`).
-  - **Alpha Booster (`40%` = `4,000 JPY`)**: Compact Trio **ONLY when `M3 >= 40.0%`** (`25%` of Alpha cap) + **`◎ + ◯` Split Win** (`28%` of post-Trio Alpha; `O_◎ < 1.8x`: `25% / 75%`, else `~50% / ~50%`) + **`◎-◯-▲` Quinella 3-line BOX (`40% / 32% / 28%`)** + optional Win-Reach Hedge (`B_hedge = ⌈G_min / O_j⌉`).
+- **Core 60% / Alpha 40% Structure (Synced with `auto_predict.py` v12.5.1 & `index.html` v12.5.1)**:
+  - **Core Shield (`60%` = `6,000 JPY`)**: **Max 3 Wide lines** (`<= 10` runners or `O_◎ <= 1.8x`: strictly **2 Wide lines protecting `◎-◯` as Line 1** and picking Line 2 between `▲` and `☆ / forced_fav` via `forced_fav -> wide >= 1.9x -> O <= 8.0x lower-odds first`); inverse-odds Dutching; single-longshot cap `<= 25%` (`2,500 JPY`, rounded down to 100 JPY).
+  - **Alpha Booster (`40%` = `4,000 JPY`)**: Budget-fitted Compact Trio **ONLY when `M3 >= 40.0%`** (`25%` of Alpha cap, auto-compressing Row 3/Row 1 under smaller budgets) + **`◎ + ◯` Split Win** (`28%` of post-Trio Alpha; `O_◎ < 1.8x`: `25% / 75%`, else `~50% / ~50%`) + **`◎-◯-▲` Quinella 3-line BOX (`40% / 32% / 28%`)** + optional Win-Reach Hedge (`B_hedge = ⌈G_min / O_j⌉`).
 
 ### Step 5: App-Optimized Backward-Compatible JSON Schemas
 
@@ -192,7 +192,7 @@ Output a JSON object containing `auditSummary`, 3-factor decomposition (`scenari
 
 ## Gotchas
 
-- **NEVER output probabilities as `0.0–1.0` decimals** (e.g., `0.265`); ALWAYS output **`0.0–100.0` percentages** (e.g., `26.5`) so $\sum f = 100.0$, and **cap any single horse at `f <= 45.0%`**.
+- **NEVER output probabilities as `0.0–1.0` decimals** (e.g., `0.265`); ALWAYS output **`0.0–100.0` percentages** (e.g., `26.5`) so $\sum f = 100.0$, enforcing simultaneous caps (`f <= 45.0%`, `O >= 8.0x` `<= min(18.0%, q + 10.0%)`, `O >= 50.0x` `<= 5.5%` barred from `◎ / ◯ / ▲`).
+- **NEVER drop `◎-◯` from a 2-line Core**: Always protect `◎-◯` as Line 1 and pick Line 2 between `▲` and `☆ / forced_fav`.
 - **NEVER hard-fade (`消/危`) or omit from Core connections a Top-2 market favorite ($O_i \le 4.5$)** lacking Dirt $\le 400\text{kg}$, severe Type II (`+14kg+`), or verified `F`-level `危` workout/gate flaws; keep $w_{r,i} \ge 0.58$ for `O <= 4.0x` and $\ge 0.42$ for `4.0 < O <= 4.5x`.
-- **NEVER let `O >= 8.0x` exceed `min(18.0%, q + 10.0%)`** or **`O >= 50.0x` exceed `5.5%`** (barred from `◎ / ◯ / ▲`).
-- **NEVER disperse Core Wide across 4 lines** (max 3 lines; 2 lines for `<= 10` runners or `O_◎ <= 1.8x` with `☆ <= 8.0x` priority), never put the entire Win stake on one horse instead of `◎ + ◯` split, never include Trio when `M3 < 40.0%`, never assign `◎` to a Dirt newcomer weighing $\le 400\text{kg}$, and always output valid parseable JSON without conversational text.
+- **NEVER disperse Core Wide across 4 lines**, never put the entire Win stake on one horse instead of `◎ + ◯` split, never include Trio when `M3 < 40.0%`, never assign `◎` to a Dirt newcomer weighing $\le 400\text{kg}$, and always output valid parseable JSON without conversational text.
