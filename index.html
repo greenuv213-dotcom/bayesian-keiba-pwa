@@ -6,7 +6,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Bayesian競馬AI" />
-  <title>Bayesian Keiba AI — JRA/NAR 階層ベイズ予想PWA (Neon v12.4)</title>
+  <title>Bayesian Keiba AI — JRA/NAR 階層ベイズ予想PWA (Neon v12.5)</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     body {
@@ -63,7 +63,7 @@
             未発走のみ
           </button>
           <button id="toggleAllRacesBtn" onclick="toggleShowAllRaces()" class="text-[11px] bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 px-2 py-1 rounded-lg font-medium whitespace-nowrap">
-            Pass表示: ON
+            全表示: ON
           </button>
         </div>
       </div>
@@ -77,7 +77,7 @@
         <div class="flex items-center justify-between gap-2">
           <div>
             <div class="flex items-center gap-1.5 flex-wrap">
-              <span id="multiLegSkillBadge" class="text-[11px] bg-indigo-500/20 border border-indigo-400/40 text-indigo-300 px-2 py-0.5 rounded font-semibold">app-bayesian-win5 (v11.5 Neon)</span>
+              <span id="multiLegSkillBadge" class="text-[11px] bg-indigo-500/20 border border-indigo-400/40 text-indigo-300 px-2 py-0.5 rounded font-semibold">app-bayesian-win5 (v11.6 Neon)</span>
               <span id="multiLegAiBadge" class="text-[10px] bg-slate-800 text-slate-300 px-2 py-0.5 rounded font-bold">読込中</span>
             </div>
             <h2 id="multiLegTitle" class="text-base font-bold text-white mt-1">JRA WIN5 2-Stage融合＆Plan C直交最適化</h2>
@@ -151,7 +151,7 @@
       <div id="statSourceCompareBox" class="bg-slate-900 border border-slate-800 rounded-xl p-3 space-y-2">
         <div class="flex items-center justify-between">
           <h3 class="text-xs font-bold text-indigo-300">🧠 AI本推論 vs 📊 事前算出 精度比較</h3>
-          <span class="text-[10px] text-slate-400">v12.4はAI済のみ実購入評価</span>
+          <span class="text-[10px] text-slate-400">v12.5はAI済のみS/A/New表示</span>
         </div>
         <div id="statSourceCompare" class="grid grid-cols-2 gap-2 text-xs"></div>
       </div>
@@ -166,7 +166,7 @@
 
       <div class="bg-slate-900 border border-slate-800 rounded-xl p-3 space-y-2">
         <div class="flex items-center justify-between">
-          <h3 class="text-xs font-bold text-white">📊 厳選ランク別 成績・回収率（B/Passは0円見送り）</h3>
+          <h3 class="text-xs font-bold text-white">📊 厳選ランク別 成績・回収率（待機/Passは0円）</h3>
           <span class="text-[10px] text-slate-400">タップで下部ログ絞り込み</span>
         </div>
         <div id="statRankBreakdown" class="space-y-2 text-xs"></div>
@@ -185,14 +185,14 @@
     <section id="view-skills" class="hidden space-y-3">
       <div class="bg-slate-900 border border-slate-800 rounded-xl p-3.5 space-y-2.5">
         <div class="flex items-center justify-between gap-2 flex-wrap">
-          <h2 class="text-sm font-bold text-white">🧬 Neon v12.4 Core60/Alpha40馬連BOXエンジン</h2>
-          <span id="skillAiPlanBadge" class="text-[11px] bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 px-2 py-0.5 rounded font-bold">JRA:v12.4 Neon統一 ／ NAR:無料枠稼働</span>
+          <h2 class="text-sm font-bold text-white">🧬 Neon v12.5 AI確定厳選・単勝◎+◯分割エンジン</h2>
+          <span id="skillAiPlanBadge" class="text-[11px] bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 px-2 py-0.5 rounded font-bold">JRA:v12.5 Neon統一 ／ NAR:無料枠稼働</span>
         </div>
         <ul class="text-xs text-slate-300 space-y-1.5 leading-relaxed list-disc pl-4">
-          <li><b>逆選択EV足切り廃止 ＆ ◎適正軸上限厳守</b>：◎8倍以上の穴暴走を完全Pass化しつつ、<b>JRA 1.4〜7.0倍 / 新馬 1.2〜6.0倍 / NAR 1.3〜6.5倍</b>の上位実力軸 × 上位4頭オーバーレイ（<code>f/q ≥ 1.06</code>）を通過。<code>O ≤ 4.5倍</code>の1〜2人気保護と単一馬<code>f ≤ 45%</code>（WIN5は<code>42%</code>）クランプを実装。</li>
-          <li><b>Core 60%（ワイド最大3点）＋ Alpha 40%（◎◯▲馬連3点BOX）</b>：4点分散トリガミを廃止し8〜10頭はワイド2点・11頭以上は3点へ圧縮。Alphaに<b>◎-◯ / ◎-▲ / ◯-▲ の馬連3点BOX</b>を配置し、◯▲ワンツー＆裏決着を確実に回収。</li>
-          <li><b>WIN5最優先AI実行 ＆ NAR1R〜8R軽量バイアス収集</b>：WIN5へ最優先で<code>gemini-4-neon (HIGH)</code>を割り当て。NARは1R〜8R確定枠を自動集計して船橋外枠等の当日バイアスを9R〜12Rへ反映。</li>
-          <li><b>NARトリプル馬単「裏目・2着付けマルチ」対応</b>：◎の2着惜敗・▲の突き抜けに合わせ、2頭選択は裏表マルチ・3頭以上選択は上位3頭（◎◯▲）を1着欄へ自動拡張。</li>
+          <li><b>AI到達済のみ S / A 表示（後出しPass根絶）</b>：事前通過レースは発走前を <code>⏳ AI待機</code> として明確に区別し、AI本推論完了後にのみ <code>S / A / New</code> を確定。未到達のまま確定したレースのみ見送り扱い。</li>
+          <li><b>3場並列高速化 ＆ 直前T-38〜5m強制オッズ再融合</b>：スレッド並列取得・WIN5安定MEDIUM先頭・G1専用<code>HIGH</code>枠でAI到達率を改善。直前38〜5分前は10分間隔で単勝/ワイドを再取得し（6倍超ジャンプ異常値ガード付）、再融合を実行。</li>
+          <li><b>単勝◎+◯分割 ＆ 2点Core☆優先 ＆ S/A再分離</b>：単勝枠を <b>◎+◯ 2頭分割</b>（<code>O◎ &lt; 1.8</code> は 25/75%）へ刷新。少頭数/低オッズ2点Coreでは <code>☆ ≤ 8.0倍</code> を優先比較し、<code>S</code>（M3≥44%・平均W≥3.4）と <code>A</code> を明確分離。</li>
+          <li><b>過去AIキャッシュ再クランプ ＆ 上位人気保護</b>：<code>f ≤ 45%</code>（WIN5は <code>42%</code>）・50倍超の <code>◎◯▲</code> 禁止・<code>O ≤ 4.0倍</code> の事前保護（<code>w ≥ 0.58</code>）を徹底し、NARはトリプル馬単裏目マルチ＋1R〜8Rバイアス収集を継続。</li>
         </ul>
       </div>
 
@@ -255,7 +255,7 @@
 
         <div class="bg-slate-950 border border-slate-800 rounded-xl p-2.5 space-y-2">
           <div class="flex items-center justify-between text-[11px] gap-2">
-            <span class="text-emerald-400 font-bold">🧠 Neon v12.4 厳密2-Stage融合＆3シナリオ推論</span>
+            <span class="text-emerald-400 font-bold">🧠 Neon v12.5 厳密2-Stage融合＆3シナリオ推論</span>
             <span id="modalPivotInfo" class="text-slate-400 font-mono shrink-0"></span>
           </div>
           <div id="modalNeonMetaRow" class="flex flex-wrap gap-1 text-[10px]"></div>
@@ -271,8 +271,8 @@
         <div class="bg-gradient-to-br from-emerald-950/50 via-slate-900 to-slate-950 border border-emerald-500/40 rounded-xl p-3 space-y-2.5">
           <div class="flex items-center justify-between gap-2">
             <div class="min-w-0">
-              <div id="modalTicketHeaderTitle" class="text-xs text-emerald-300 font-bold">💰 Neon v12.4配分（Core60%・Alpha40%馬連BOX）</div>
-              <div id="modalOddsSourceLabel" class="text-[11px] text-slate-400">ワイド2-3点集中防衛＋◎◯▲馬連3点BOX・EV上位単勝・M3≥40%時3連複</div>
+              <div id="modalTicketHeaderTitle" class="text-xs text-emerald-300 font-bold">💰 Neon v12.5配分（Core60%・Alpha40%馬連BOX）</div>
+              <div id="modalOddsSourceLabel" class="text-[11px] text-slate-400">ワイド2-3点（☆≤8.0優先）＋単勝◎+◯分割・馬連3点BOX・M3≥40%時3連複</div>
             </div>
             <span id="modalBudgetValue" class="shrink-0 text-lg font-extrabold text-amber-400 whitespace-nowrap">10,000円</span>
           </div>
@@ -561,7 +561,7 @@
       document.getElementById("modeBtnJra").className = !isNar ? "text-xs font-extrabold px-2.5 py-1 rounded-md bg-emerald-500 text-slate-950 transition" : "text-xs font-bold px-2.5 py-1 rounded-md text-slate-400 transition";
       document.getElementById("modeBtnNar").className = isNar ? "text-xs font-extrabold px-2.5 py-1 rounded-md bg-amber-400 text-slate-950 transition" : "text-xs font-bold px-2.5 py-1 rounded-md text-slate-400 transition";
       document.getElementById("navMultiLegLabel").textContent = isNar ? "トリプル馬単" : "WIN5予想";
-      document.getElementById("multiLegSkillBadge").textContent = isNar ? "app-bayesian-nar (v7.4 裏目マルチ)" : "app-bayesian-win5 (v11.5 Neon)";
+      document.getElementById("multiLegSkillBadge").textContent = isNar ? "app-bayesian-nar (v7.5 裏目マルチ)" : "app-bayesian-win5 (v11.6 Neon)";
       document.getElementById("multiLegPlanNote").textContent = isNar ? "裏目・2着付けマルチ対応(50円)" : "Plan C(直交3枚)・A 同時計算";
       document.getElementById("multiLegTitle").innerHTML = isNar ? "南関 トリプル馬単（10R・11R・12R）最適化" : "JRA WIN5 2-Stage融合＆Plan C直交最適化";
 
@@ -584,9 +584,9 @@
     function renderAiPlanBadge() {
       const el = document.getElementById("skillAiPlanBadge");
       if (!el) return;
-      const plan = (STATS_DATA && STATS_DATA.aiPlan) || "JRA:v12.4 Neon統一 ／ NAR:無料枠稼働";
+      const plan = (STATS_DATA && STATS_DATA.aiPlan) || "JRA:v12.5 Neon統一 ／ NAR:無料枠稼働";
       const labels = {
-        plan2_neon: "JRA:v12.4 Neon統一 ／ NAR:無料枠稼働",
+        plan2_neon: "JRA:v12.5 Neon統一 ／ NAR:無料枠稼働",
         plan1_hydrogen: "plan1_hydrogen (Hydrogen上限解除)",
         free: "free (Hydrogen + 3.8 Flash)"
       };
@@ -675,14 +675,19 @@
     function renderRankFilter() {
       const day = getActiveDB()[state.selectedDate];
       const base = (day?.races || []).filter(r => state.selectedVenue === "ALL" || r.venue === state.selectedVenue);
-      const cnt = { ALL: base.length, S: 0, A: 0, New: 0, Pass: 0 };
-      base.forEach(r => { const rk = cnt[r.rank] !== undefined ? r.rank : "Pass"; cnt[rk]++; });
+      const cnt = { ALL: base.length, S: 0, A: 0, New: 0, Pending: 0, Pass: 0 };
+      base.forEach(r => {
+        const normRk = r.rank === "B" ? "Pass" : (r.rank || "Pass");
+        const rk = cnt[normRk] !== undefined ? normRk : "Pass";
+        cnt[rk]++;
+      });
 
       const items = [
         { k: "ALL", label: "全レース", activeCls: "bg-emerald-500 text-slate-950 border-emerald-400" },
         { k: "S", label: "🔥 S勝負", activeCls: "bg-rose-500 text-white border-rose-400" },
         { k: "A", label: "✨ A厳選", activeCls: "bg-amber-400 text-slate-950 border-amber-300" },
         { k: "New", label: "🔰 新馬", activeCls: "bg-sky-400 text-slate-950 border-sky-300" },
+        { k: "Pending", label: "⏳ AI待機", activeCls: "bg-violet-500 text-white border-violet-400" },
         { k: "Pass", label: "💤 Pass", activeCls: "bg-slate-600 text-white border-slate-500" }
       ];
       document.getElementById("rankFilterBar").innerHTML = items.map(it => {
@@ -698,10 +703,10 @@
     function toggleShowAllRaces() {
       state.showAllRaces = !state.showAllRaces;
       const btn = document.getElementById("toggleAllRacesBtn");
-      btn.textContent = state.showAllRaces ? "Pass表示: ON" : "勝負Rのみ";
+      btn.textContent = state.showAllRaces ? "全表示: ON" : "AI確定のみ";
       btn.className = state.showAllRaces
         ? "text-[11px] bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 px-2 py-1 rounded-lg font-medium whitespace-nowrap"
-        : "text-[11px] bg-amber-400 text-slate-950 border border-amber-300 px-2 py-1 rounded-lg font-extrabold whitespace-nowrap";
+        : "text-[11px] bg-emerald-500 text-slate-950 border border-emerald-400 px-2 py-1 rounded-lg font-extrabold whitespace-nowrap";
       renderRaceList();
     }
 
@@ -718,6 +723,7 @@
       if (rank === "S") return `<span class="bg-rose-500/20 border border-rose-500/50 text-rose-300 text-xs font-extrabold px-2 py-0.5 rounded whitespace-nowrap">🔥 S:勝負</span>`;
       if (rank === "A") return `<span class="bg-amber-500/20 border border-amber-500/50 text-amber-300 text-xs font-extrabold px-2 py-0.5 rounded whitespace-nowrap">✨ A:厳選</span>`;
       if (rank === "New") return `<span class="bg-sky-500/20 border border-sky-500/50 text-sky-300 text-xs font-extrabold px-2 py-0.5 rounded whitespace-nowrap">🔰 新馬</span>`;
+      if (rank === "Pending") return `<span class="bg-violet-500/20 border border-violet-400/50 text-violet-200 text-xs font-extrabold px-2 py-0.5 rounded whitespace-nowrap">⏳ AI待機</span>`;
       return `<span class="bg-slate-800 border border-slate-700 text-slate-400 text-xs font-bold px-2 py-0.5 rounded whitespace-nowrap">💤 見送り</span>`;
     }
 
@@ -766,7 +772,7 @@
       }
 
       if (list.length === 0) {
-        container.innerHTML = `<div class="bg-slate-900 border border-slate-800 rounded-xl p-4 text-xs text-slate-400">選択中の条件に一致するレースはありません（Pass表示をONにするか別ランクを選択してください）。</div>`;
+        container.innerHTML = `<div class="bg-slate-900 border border-slate-800 rounded-xl p-4 text-xs text-slate-400">選択中の条件に一致するレースはありません（全表示をONにするか別ランクを選択してください）。</div>`;
         return;
       }
 
@@ -784,20 +790,20 @@
           ? `<span class="text-[10px] bg-indigo-500/15 border border-indigo-400/30 text-indigo-300 px-1.5 py-0.5 rounded font-mono">M3:${Number(r.m3).toFixed(0)}%</span>`
           : "";
         const lines = Number(r.portfolioRules?.coreLineCap) || 3;
-        const isAlt = (r.rank === "New" || state.circuitMode === "nar");
+        const isAlt = (r.rank === "New" || r.preRank === "New" || state.circuitMode === "nar");
         const minSynth = getMinSynthForLines(lines, isAlt);
         const synthTag = r.coreSyntheticOdds != null
           ? `<span class="text-[10px] ${Number(r.coreSyntheticOdds) < minSynth ? "bg-rose-500/15 border-rose-400/30 text-rose-300" : "bg-sky-500/15 border-sky-400/30 text-sky-300"} border px-1.5 py-0.5 rounded font-mono">合${Number(r.coreSyntheticOdds).toFixed(2)}</span>`
           : "";
         const avgWTag = r.avgCoreWide != null
-          ? `<span class="text-[10px] ${Number(r.avgCoreWide) >= 3.1 ? "bg-emerald-500/20 border-emerald-400/40 text-emerald-300" : "bg-slate-800 border-slate-700 text-slate-300"} border px-1.5 py-0.5 rounded font-mono">W平均${Number(r.avgCoreWide).toFixed(1)}</span>`
+          ? `<span class="text-[10px] ${Number(r.avgCoreWide) >= 3.4 ? "bg-emerald-500/20 border-emerald-400/40 text-emerald-300" : "bg-slate-800 border-slate-700 text-slate-300"} border px-1.5 py-0.5 rounded font-mono">W平均${Number(r.avgCoreWide).toFixed(1)}</span>`
           : "";
         const dropHorse = sortedH.find(h => Number(h.oddsDropPct) >= 25);
         const dropTag = dropHorse
           ? `<span class="text-[10px] bg-rose-500/20 border border-rose-400/50 text-rose-200 px-1.5 py-0.5 rounded font-bold">🔥急落(${dropHorse.num}番)</span>`
           : "";
         const hasResult = r.actualTop3 && r.actualTop3.length > 0;
-        const evalResult = r.evalDone ? { isHit: r.isHit, ret: r.returnYen || 0, roi: r.actualRoi || 0, hits: r.hitTickets || [] } : null;
+        const evalResult = (r.evalDone && !["Pass", "Pending", "B"].includes(r.rank)) ? { isHit: r.isHit, ret: r.returnYen || 0, roi: r.actualRoi || 0, hits: r.hitTickets || [] } : null;
 
         let countdownBadge = "";
         if (!hasResult) {
@@ -812,7 +818,10 @@
 
         let bottomHtml = `<span class="text-slate-400 shrink-0 ml-auto flex items-center gap-1.5">${countdownBadge}<span>発走 <b class="text-slate-200">${r.time || "未定"}</b></span></span>`;
         let resultBlock = "";
-        if (r.rank === "Pass" || r.rank === "B") {
+        if (r.rank === "Pending") {
+          const preTag = r.preRank && r.preRank !== "Pass" && r.preRank !== "Pending" ? `事前候補:${r.preRank}` : "事前候補";
+          resultBlock = `<div class="text-[11px] text-violet-200 bg-violet-950/30 border border-violet-500/40 rounded px-2 py-1">⏳ AI本推論待機中（${preTag}・AI完了後にS/A/New確定）</div>`;
+        } else if (r.rank === "Pass" || r.rank === "B") {
           resultBlock = `<div class="text-[11px] text-slate-400 bg-slate-950/80 border border-slate-800 rounded px-2 py-1">💤 見送り(0円): ${r.passReason || "厳選基準未達"}</div>`;
         } else if (hasResult) {
           const top3Str = r.actualTop3.map(a => `${a.rank}着:${a.num}番${a.name}`).join(" / ");
@@ -835,8 +844,12 @@
           }
         }
 
+        const cardBorder = evalResult?.isHit
+          ? "border-emerald-500/60"
+          : (r.rank === "Pending" ? "border-violet-500/40" : (r.aiPredicted ? "border-emerald-500/40" : "border-slate-800"));
+
         return `
-          <div onclick="openRaceModal('${r.id}')" class="bg-slate-900 hover:bg-slate-800/90 border ${evalResult?.isHit ? "border-emerald-500/60" : (r.aiPredicted ? "border-emerald-500/40" : "border-slate-800")} rounded-xl p-3 cursor-pointer transition active:scale-[0.99] space-y-2">
+          <div onclick="openRaceModal('${r.id}')" class="bg-slate-900 hover:bg-slate-800/90 border ${cardBorder} rounded-xl p-3 cursor-pointer transition active:scale-[0.99] space-y-2">
             <div class="flex items-center justify-between gap-2">
               <div class="flex items-center gap-1.5 min-w-0 flex-wrap">
                 <span class="shrink-0 bg-slate-800 text-slate-200 font-extrabold text-xs px-2 py-0.5 rounded">${r.venue}${r.r}R</span>
@@ -881,27 +894,30 @@
       document.getElementById("modalGradedBadge").classList.toggle("hidden", !race.isGraded);
       document.getElementById("modalSkillBadge").textContent = race.aiPredicted ? `🧠 ${race.skill} (${race.usedModel || "AI"})` : `📊 ${race.skill} (Neon事前)`;
       document.getElementById("modalRaceTitle").textContent = `${race.venue}${race.r}R ${race.name}`;
-      document.getElementById("modalRaceMeta").textContent = `${race.cond} ｜ 発走 ${race.time || "未定"}${race.weightsAnnounced ? " ｜ 公式馬体重反映済" : ""}`;
+      const liveOddsTime = race.lastLiveOddsAt ? ` ｜ オッズ更新 ${String(race.lastLiveOddsAt).slice(11, 16)}` : "";
+      document.getElementById("modalRaceMeta").textContent = `${race.cond} ｜ 発走 ${race.time || "未定"}${race.weightsAnnounced ? " ｜ 公式馬体重反映済" : ""}${liveOddsTime}`;
 
       const eff = getEffectiveHorses(race);
       const sorted = [...eff].sort((a, b) => (Number(b.f) || 0) - (Number(a.f) || 0));
-      const autoPivot = (race.rank === "Pass" || race.rank === "B") ? "Pass(自動見送り)" : ((sorted[0] && Number(sorted[0].f) >= 28.0) ? "Single-Pivot(強軸)" : (race.pivot || "Dual-Pivot(双頭軸)"));
+      const autoPivot = race.rank === "Pending"
+        ? "Pending(AI待機)"
+        : ((race.rank === "Pass" || race.rank === "B") ? "Pass(自動見送り)" : ((sorted[0] && Number(sorted[0].f) >= 28.0) ? "Single-Pivot(強軸)" : (race.pivot || "Dual-Pivot(双頭軸)")));
       document.getElementById("modalPivotInfo").textContent = `${autoPivot} / N_lead=${race.nLead || 3}`;
       document.getElementById("modalScenario").textContent = race.scenario;
 
       const mRow = document.getElementById("modalNeonMetaRow");
       const metaBadges = [];
       const lines = Number(race.portfolioRules?.coreLineCap) || 3;
-      const isAlt = (race.rank === "New" || state.circuitMode === "nar");
+      const isAlt = (race.rank === "New" || race.preRank === "New" || state.circuitMode === "nar");
       const minSynth = getMinSynthForLines(lines, isAlt);
-      metaBadges.push(`<span class="bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 px-1.5 py-0.5 rounded font-bold">💎 Core60/Alpha40 BOX</span>`);
+      metaBadges.push(`<span class="bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 px-1.5 py-0.5 rounded font-bold">💎 Core60/Alpha40 ◎+◯単勝分割</span>`);
       if (race.m3 != null) metaBadges.push(`<span class="bg-indigo-500/20 text-indigo-300 border border-indigo-400/30 px-1.5 py-0.5 rounded font-mono">M3 ${Number(race.m3).toFixed(1)}%</span>`);
       if (race.coreSyntheticOdds != null) {
         const scCls = Number(race.coreSyntheticOdds) < minSynth ? "bg-rose-500/20 text-rose-300 border-rose-400/40" : "bg-sky-500/20 text-sky-300 border-sky-400/30";
         metaBadges.push(`<span class="${scCls} border px-1.5 py-0.5 rounded font-mono">${lines}点合成 ${Number(race.coreSyntheticOdds).toFixed(2)}倍</span>`);
       }
       if (race.avgCoreWide != null) {
-        const awCls = Number(race.avgCoreWide) >= 3.1 ? "bg-emerald-500/25 text-emerald-200 border-emerald-400/50" : (Number(race.avgCoreWide) >= 2.2 ? "bg-amber-500/20 text-amber-200 border-amber-400/40" : "bg-rose-500/20 text-rose-300 border-rose-400/40");
+        const awCls = Number(race.avgCoreWide) >= 3.4 ? "bg-emerald-500/25 text-emerald-200 border-emerald-400/50" : (Number(race.avgCoreWide) >= 2.2 ? "bg-amber-500/20 text-amber-200 border-amber-400/40" : "bg-rose-500/20 text-rose-300 border-rose-400/40");
         metaBadges.push(`<span class="${awCls} border px-1.5 py-0.5 rounded font-mono font-bold">平均W ${Number(race.avgCoreWide).toFixed(1)}倍</span>`);
       }
       if (race.maxOverlayRatio != null) {
@@ -1068,7 +1084,7 @@
       return { val: fallback, isLive: false };
     }
 
-    // auto_predict.py (v12.4-neon) と100%同期: Core 60% (ワイド最大3点・少頭数/低オッズ2点) + Alpha 40% (◎◯▲馬連3点BOX + EV単勝1点 + M3>=40%時3連複)
+    // auto_predict.py (v12.5-neon) と100%同期: Core 60% (ワイド2-3点・2点Coreは☆≤8.0優先) + Alpha 40% (単勝◎+◯分割 + ◎◯▲馬連3点BOX + M3>=40%時3連複)
     function buildFullSkillTickets(race, B = 10000) {
       const effHorses = getEffectiveHorses(race);
       const nActive = effHorses.length;
@@ -1115,7 +1131,14 @@
         if (h4.num !== h3.num) {
           candPartners.push({ h: h4, w: w14, o: o4, comb: `${h1.num} － ${h4.num} (◎－${forcedFav ? "人気馬" : "☆"} 2点Core)`, prio: forcedFav });
         }
-        candPartners.sort((a, b) => ((b.prio ? 1 : 0) - (a.prio ? 1 : 0)) || ((b.w.val >= 2.5 ? 1 : 0) - (a.w.val >= 2.5 ? 1 : 0)) || (b.w.val - a.w.val));
+        // Patch P20: forced_fav → w>=1.9 → O<=8.0倍(より低オッズで決着しやすい相手) → ワイドオッズ
+        candPartners.sort((a, b) =>
+          ((b.prio ? 1 : 0) - (a.prio ? 1 : 0)) ||
+          ((b.w.val >= 1.9 ? 1 : 0) - (a.w.val >= 1.9 ? 1 : 0)) ||
+          ((b.o <= 8.0 ? 1 : 0) - (a.o <= 8.0 ? 1 : 0)) ||
+          (((b.o <= 8.0 ? -b.o : -99.0) - (a.o <= 8.0 ? -a.o : -99.0))) ||
+          (b.w.val - a.w.val)
+        );
         coreDefs = candPartners.slice(0, 2).map(p => ({
           poolKey: "wide", nums: [h1.num, p.h.num], comb: p.comb,
           hitProb: Math.max(15, pl.probWide(h1.num, p.h.num)),
@@ -1141,10 +1164,10 @@
       const coreSynthOdds = Number((1.0 / Math.max(0.05, invSum)).toFixed(2));
       const avgCoreWide = Number((coreDefs.reduce((s, d) => s + d.baseOdds, 0) / Math.max(1, coreDefs.length)).toFixed(1));
 
-      document.getElementById("modalTicketHeaderTitle").textContent = `💰 Neon v12.4配分（${coreModeLabel} 60% ＋ Alpha 40%馬連BOX）`;
+      document.getElementById("modalTicketHeaderTitle").textContent = `💰 Neon v12.5配分（${coreModeLabel} 60% ＋ Alpha 40% ◎+◯分割）`;
       document.getElementById("modalOddsSourceLabel").textContent = liveWideUsed
-        ? `✅ 実ワイドオッズ連動（${coreDefs.length}点合成 ${coreSynthOdds}倍 / 平均W ${avgCoreWide}倍）＋◎◯▲馬連BOX`
-        : `Core 60%（${coreDefs.length}点合成 ${coreSynthOdds}倍 / 平均W ${avgCoreWide}倍）＋ Alpha 40%馬連3点BOX`;
+        ? `✅ 実ワイドオッズ連動（${coreDefs.length}点合成 ${coreSynthOdds}倍 / 平均W ${avgCoreWide}倍）＋単勝◎+◯分割`
+        : `Core 60%（${coreDefs.length}点合成 ${coreSynthOdds}倍 / 平均W ${avgCoreWide}倍）＋ Alpha 40% 単勝分割・馬連BOX`;
 
       const rawW = coreDefs.map(d => 1.0 / Math.max(1.1, d.baseOdds));
       const sumRw = Math.max(1e-6, rawW.reduce((s, x) => s + x, 0));
@@ -1159,7 +1182,7 @@
         coreRows[0].amt += (coreBudget - usedCore);
       }
 
-      // Alpha 40%: M3>=40%時のみ3連複F + EV上位単勝1点 + ◎◯▲馬連3点BOX
+      // Alpha 40%: M3>=40%時のみ3連複F + 単勝◎+◯分割 + ◎◯▲馬連3点BOX
       const m3Cur = [...effHorses].map(h => Number(h.f) || 0).sort((a, b) => b - a).slice(0, 3).reduce((s, x) => s + x, 0);
       let trioRow = null;
       let trioAmt = 0;
@@ -1178,22 +1201,35 @@
       const h1Ev = Number((f1Val * o1).toFixed(2));
       const h2Ev = Number((f2Val * o2).toFixed(2));
 
+      // Patch P20: 単勝枠を◎+◯へ2頭分割
       const remAfterTrio = Math.max(600, alphaBudget - trioAmt);
-      let winAmt = Math.max(400, Math.round((remAfterTrio * 0.28) / 100) * 100);
-      let winTarget = h1, winEv = h1Ev, winOdds = o1;
-      if (o1 >= 2.2 && h1Ev >= (h2Ev * 0.90)) {
-        winTarget = h1; winEv = h1Ev; winOdds = o1;
-      } else if (o2 >= 2.5) {
-        winTarget = h2; winEv = h2Ev; winOdds = o2;
+      let winBudget = Math.max(400, Math.round((remAfterTrio * 0.28) / 100) * 100);
+      let w1Amt, w2Amt;
+      if (o1 < 1.8) {
+        w1Amt = Math.max(100, Math.round((winBudget * 0.25) / 100) * 100);
+        w2Amt = Math.max(100, winBudget - w1Amt);
+      } else {
+        w1Amt = Math.max(200, Math.floor((winBudget + 100) / 200) * 100);
+        w2Amt = Math.max(100, winBudget - w1Amt);
       }
-      if (winOdds >= 10.0) winAmt = Math.min(winAmt, Math.max(400, Math.floor(maxLongshot / 2)));
-      const winRow = {
-        poolKey: "win", nums: [winTarget.num], zone: "Alpha (EV上位単勝)", type: "単勝",
-        comb: `${winTarget.num} (${winTarget.mark || "◎"} ${winTarget.name} EV ${winEv})`,
-        points: 1, amt: winAmt, hitProb: Math.max(4, Number(winTarget.f) || 16), baseOdds: winOdds, isSynthetic: false
-      };
+      if (o2 >= 10.0) w2Amt = Math.min(w2Amt, Math.max(200, Math.floor(maxLongshot / 2)));
+      if (o1 >= 10.0) w1Amt = Math.min(w1Amt, Math.max(200, Math.floor(maxLongshot / 2)));
+      winBudget = w1Amt + w2Amt;
 
-      const remUmaren = Math.max(300, remAfterTrio - winAmt);
+      const winRows = [
+        {
+          poolKey: "win", nums: [h1.num], zone: "Alpha (単勝◎+◯分割)", type: "単勝",
+          comb: `${h1.num} (◎ ${h1.name} 分割 EV ${h1Ev})`,
+          points: 1, amt: w1Amt, hitProb: Math.max(4, Number(h1.f) || 18), baseOdds: o1, isSynthetic: false
+        },
+        {
+          poolKey: "win", nums: [h2.num], zone: "Alpha (単勝◎+◯分割)", type: "単勝",
+          comb: `${h2.num} (◯ ${h2.name} 分割 EV ${h2Ev})`,
+          points: 1, amt: w2Amt, hitProb: Math.max(4, Number(h2.f) || 14), baseOdds: o2, isSynthetic: false
+        }
+      ];
+
+      const remUmaren = Math.max(300, remAfterTrio - winBudget);
       let u12 = Math.max(100, Math.round((remUmaren * 0.40) / 100) * 100);
       const u13 = Math.max(100, Math.round((remUmaren * 0.32) / 100) * 100);
       const u23 = Math.max(100, remUmaren - u12 - u13);
@@ -1206,15 +1242,16 @@
       ];
 
       const coreAnyHit = pl.calcCoreAnyHit(coreRows.map(c => c.nums));
-      const allRows = [...coreRows, winRow, ...umarenRows, ...(trioRow ? [trioRow] : [])];
+      const allRows = [...coreRows, ...winRows, ...umarenRows, ...(trioRow ? [trioRow] : [])];
       return { rows: allRows, coreRows, coreAnyHit, coreSynthOdds, avgCoreWide, coreLines: coreDefs.length };
     }
 
     function copyActiveRaceTickets() {
       const race = state.activeRace;
       if (!race || !LAST_MODAL_TICKETS.length) return;
+      const suffix = race.rank === "Pending" ? "・事前参考" : (race.rank === "Pass" ? "・参考" : "");
       const lines = [
-        `【${race.venue}${race.r}R ${race.name}】予算 ${state.modalBudget.toLocaleString()}円 (Neon v12.4 Core60/Alpha40馬連BOX${race.rank === "Pass" ? "・参考" : ""})`,
+        `【${race.venue}${race.r}R ${race.name}】予算 ${state.modalBudget.toLocaleString()}円 (Neon v12.5 Core60/Alpha40 単勝分割${suffix})`,
         ...LAST_MODAL_TICKETS.map(t => {
           const perPt = Math.max(100, Math.round((t.amt / t.points) / 100) * 100);
           const ptStr = t.points > 1 ? ` (${t.points}点×${perPt}円=計${t.amt.toLocaleString()}円)` : ` ${t.amt.toLocaleString()}円`;
@@ -1241,8 +1278,19 @@
         return;
       }
 
+      const isPending = (race.rank === "Pending");
       const isPass = (race.rank === "Pass" || race.rank === "B");
-      const passNoticeHtml = isPass ? `
+      const noticeHtml = isPending ? `
+        <div class="bg-violet-950/35 border border-violet-500/50 rounded-xl p-3 text-xs text-violet-100 space-y-2">
+          <div class="flex items-center justify-between gap-2 flex-wrap">
+            <b>⏳ AI本推論待機中（事前候補: ${race.preRank || "-"}）</b>
+            <button type="button" onclick="togglePassPreview()" class="text-[11px] bg-violet-900/70 hover:bg-violet-800 border border-violet-400/50 text-violet-100 font-bold px-2.5 py-1 rounded-lg">
+              ${state.previewPassTickets ? "🙈 事前参考を隠す" : "👁️ 事前参考買い目を見る"}
+            </button>
+          </div>
+          <div class="text-[10px] text-violet-200/80">※v12.5ではAI本推論の完了後にのみ S / A / New を確定表示します（未到達のまま確定した場合は見送り扱い）。</div>
+        </div>
+      ` : (isPass ? `
         <div class="bg-slate-950 border border-slate-700 rounded-xl p-3 text-xs text-slate-300 space-y-2">
           <div class="flex items-center justify-between gap-2 flex-wrap">
             <b>💤 自動見送り（Pass / 推奨購入額 0円）</b>
@@ -1253,12 +1301,14 @@
           ${race.passReason ? `<div class="text-[11px] text-amber-300">見送り理由: ${race.passReason}</div>` : ""}
           <div class="text-[10px] text-slate-400">※回収率100%超を守るため自動集計では0円見送り扱いですが、参考配分をプレビュー確認できます。</div>
         </div>
-      ` : "";
+      ` : "");
 
-      if (isPass && !state.previewPassTickets) {
+      if ((isPass || isPending) && !state.previewPassTickets) {
         LAST_MODAL_TICKETS = [];
-        document.getElementById("modalTicketsList").innerHTML = passNoticeHtml;
-        document.getElementById("modalPortfolioMetrics").innerHTML = `<div class="text-[11px] text-sky-300 font-bold">🛡️ Pass見送りによる防衛額: +10,000円</div>`;
+        document.getElementById("modalTicketsList").innerHTML = noticeHtml;
+        document.getElementById("modalPortfolioMetrics").innerHTML = isPending
+          ? `<div class="text-[11px] text-violet-300 font-bold">⏳ AI本推論の完了後に S / A / New として確定（現時点は集計対象外）</div>`
+          : `<div class="text-[11px] text-sky-300 font-bold">🛡️ Pass見送りによる防衛額: +10,000円</div>`;
         return;
       }
 
@@ -1327,7 +1377,7 @@
         `;
       }).join("");
 
-      document.getElementById("modalTicketsList").innerHTML = passNoticeHtml + ticketCardsHtml;
+      document.getElementById("modalTicketsList").innerHTML = noticeHtml + ticketCardsHtml;
 
       if (hasResult) {
         const actRoi = ((totalActualReturn / Math.max(1, totalInvest)) * 100).toFixed(1);
@@ -1337,7 +1387,7 @@
         bannerEl.className = `rounded-xl p-3 space-y-2 border ${isPlus ? "bg-emerald-950/60 border-emerald-400/60" : (hitCount > 0 ? "bg-amber-950/50 border-amber-400/50" : "bg-rose-950/40 border-rose-500/40")}`;
         bannerEl.innerHTML = `
           <div class="flex items-center justify-between flex-wrap gap-1">
-            <span class="text-xs font-extrabold text-white">🏁 レース結果確定 ＆ ${isPass ? "参考" : ""}実配当照合（購入 ${totalInvest.toLocaleString()}円）</span>
+            <span class="text-xs font-extrabold text-white">🏁 レース結果確定 ＆ ${(isPass || isPending) ? "参考" : ""}実配当照合（購入 ${totalInvest.toLocaleString()}円）</span>
             <span class="text-base font-extrabold ${isPlus ? "text-emerald-300" : (hitCount > 0 ? "text-amber-300" : "text-rose-300")}">確定回収率 ${actRoi}%</span>
           </div>
           <div class="flex items-center gap-1.5 flex-wrap text-xs text-slate-200">${top3Html}</div>
@@ -1349,7 +1399,7 @@
       }
 
       const overallRoi = ((totalExpectedReturn / Math.max(1, totalInvest)) * 100).toFixed(1);
-      const isAlt = (race.rank === "New" || state.circuitMode === "nar");
+      const isAlt = (race.rank === "New" || race.preRank === "New" || state.circuitMode === "nar");
       const minSynth = getMinSynthForLines(built.coreLines, isAlt);
       const synthWarn = built.coreSynthOdds < minSynth
         ? `<span class="text-rose-300 font-bold">⚠️ ${built.coreLines}点合成${built.coreSynthOdds}倍(&lt;${minSynth}) 低配当圧縮</span>`
@@ -1362,7 +1412,7 @@
         </div>
         <div class="pt-1 border-t border-slate-800/80 flex items-center justify-between flex-wrap gap-1 text-[10px]">
           ${synthWarn}
-          <span class="text-slate-400">ワイド3点上限・◎◯▲馬連BOX</span>
+          <span class="text-slate-400">単勝◎+◯分割・◎◯▲馬連BOX</span>
         </div>
       `;
     }
@@ -1374,12 +1424,12 @@
       onModalBudgetChange(state.modalBudget);
     }
 
-    // ===== WIN5 / トリプル馬単（v12.4 Patch P17: トリプル馬単の裏目・2着付けマルチ厳密点数対応） =====
+    // ===== WIN5 / トリプル馬単（裏目・2着付けマルチ厳密点数対応） =====
     function getLegUnitPoints(k, isTriple) {
       if (!isTriple) return Math.max(1, k);
       if (k <= 1) return 1;
-      if (k === 2) return 2; // 2頭マルチ裏表
-      const firstCnt = Math.min(3, k); // 上位3頭(◎◯▲)を1着欄へ自動拡張
+      if (k === 2) return 2;
+      const firstCnt = Math.min(3, k);
       return firstCnt * (k - 1);
     }
 
@@ -1775,7 +1825,7 @@
     // ===== 成績・回収率（期間フィルタ対応：直近7日 / 直近30日 / 全期間） =====
     function buildClientStats(periodMode = "all") {
       const mk = () => ({
-        races: 0, hits: 0, invest: 0, ret: 0, passCount: 0, passSaved: 0,
+        races: 0, hits: 0, invest: 0, ret: 0, passCount: 0, passSaved: 0, pendingCount: 0,
         byRank: { S: {races:0,hits:0,invest:0,ret:0}, A: {races:0,hits:0,invest:0,ret:0}, New: {races:0,hits:0,invest:0,ret:0}, B: {races:0,hits:0,invest:0,ret:0} },
         bySource: { ai: {races:0,hits:0,invest:0,ret:0}, baseline: {races:0,hits:0,invest:0,ret:0} }
       });
@@ -1790,7 +1840,9 @@
           if (cutoff && cleanDate < cutoff) return;
           let dr = 0, dh = 0, di = 0, dret = 0;
           (db[dk].races || []).forEach(r => {
-            if (r.rank === "Pass" || r.rank === "B") {
+            if (r.rank === "Pending") {
+              ["all", modeKey].forEach(sk => { res[sk].pendingCount++; });
+            } else if (r.rank === "Pass" || r.rank === "B") {
               ["all", modeKey].forEach(sk => { res[sk].passCount++; res[sk].passSaved += 10000; });
             } else if (r.evalDone) {
               const rk = ["S","A","New"].includes(r.rank) ? r.rank : "A";
@@ -1849,12 +1901,13 @@
       const hitRate = sc.races > 0 ? ((sc.hits / sc.races) * 100).toFixed(1) : "--";
       const prof = (sc.ret || 0) - (sc.invest || 0);
       const pLbl = state.statsPeriod === "7d" ? "直近7日" : (state.statsPeriod === "30d" ? "直近30日" : "全期間");
+      const pendTxt = (sc.pendingCount || 0) > 0 ? ` ｜ AI待機 <b class="text-violet-300">${sc.pendingCount}R</b>` : "";
 
       document.getElementById("statTotalRoi").textContent = `${roi}%`;
       document.getElementById("statTotalRoi").className = `text-2xl font-extrabold mt-0.5 ${Number(roi) >= 100 ? "text-emerald-400" : "text-amber-400"}`;
       document.getElementById("statTotalProfit").innerHTML = `収支 <b class="${prof >= 0 ? "text-emerald-300" : "text-rose-300"}">${prof >= 0 ? "+" : ""}${prof.toLocaleString()}円</b> (${(sc.invest||0).toLocaleString()}→${(sc.ret||0).toLocaleString()}円)`;
       document.getElementById("statTotalHit").textContent = `${hitRate}%`;
-      document.getElementById("statPassSaved").innerHTML = `${sc.hits||0}/${sc.races||0}R的中 ｜ Pass防衛 <b class="text-sky-300">${(sc.passSaved||0).toLocaleString()}円</b>`;
+      document.getElementById("statPassSaved").innerHTML = `${sc.hits||0}/${sc.races||0}R的中 ｜ Pass防衛 <b class="text-sky-300">${(sc.passSaved||0).toLocaleString()}円</b>${pendTxt}`;
       document.getElementById("statUpdatedAt").textContent = `表示: ${pLbl} ｜ 更新: ${src.updatedAt || "最新"}`;
 
       const bs = sc.bySource;
@@ -1902,8 +1955,8 @@
 
       const br = sc.byRank || {};
       const rankDefs = [
-        { k: "S", label: "🔥 S：最優先勝負（◎1.4-6.8 / 平均W 3.1+ / M3 38%+）", cls: "text-rose-300" },
-        { k: "A", label: "✨ A：厳選好機（◎1.4-7.0 / ワイド2-3点合成基準済）", cls: "text-amber-300" },
+        { k: "S", label: "🔥 S：最優先勝負（◎1.5-6.2 / M3 44%+ / 平均W 3.4+ / 体重・重賞）", cls: "text-rose-300" },
+        { k: "A", label: "✨ A：厳選好機（◎1.4-7.0 / M3 34%+ / ワイド2-3点基準済）", cls: "text-amber-300" },
         { k: "New", label: "🔰 新馬戦（Make Debut・◎1.2-6.0）", cls: "text-sky-300" }
       ];
       document.getElementById("statRankBreakdown").innerHTML = rankDefs.map(rd => {
@@ -1972,7 +2025,7 @@
       keys.forEach(dk => {
         const day = db[dk];
         if (!day || !Array.isArray(day.races)) return;
-        const settled = day.races.filter(r => r.evalDone && r.rank !== "Pass" && r.rank !== "B" && (!aiOnly || r.aiPredicted));
+        const settled = day.races.filter(r => r.evalDone && !["Pass", "Pending", "B"].includes(r.rank) && (!aiOnly || r.aiPredicted));
         const dayPass = day.races.filter(r => r.rank === "Pass" || r.rank === "B").length;
         passCount += dayPass;
         const hasSettledMl = day.multiLeg && Array.isArray(day.multiLeg.legs) &&
@@ -2062,7 +2115,7 @@
       const lines = [
         `以下の ${scopeTitle} 確定結果（${dateRange} / 全${entries.length}日・${totalRaces}レース${aiOnly ? "・AI本推論のみ" : "・厳選全件"}）を横断的に事後検証（シナリオ・レーティング/2-Stage融合・ポートフォリオの3要因分解）し、再現性のある構造課題と具体的なスキル改善パッチを提案してください。`,
         "",
-        "【期間集計サマリー（1万円購入基準・Core60%/Alpha40% 馬連BOX）】",
+        "【期間集計サマリー（1万円購入基準・Core60%/Alpha40% 単勝◎+◯分割・馬連BOX）】",
         `・総合: ${totalHits}/${totalRaces}R的中 (的中率 ${pct(totalHits, totalRaces)}) ｜ 投資 ${totalInv.toLocaleString()}円 → 払戻 ${totalRet.toLocaleString()}円 (回収率 ${pct(totalRet, totalInv)} / 収支 ${(totalRet - totalInv >= 0 ? "+" : "")}${(totalRet - totalInv).toLocaleString()}円) ｜ Pass見送り ${passCount}R`,
         `・推論元別: AI本推論 ${bySrc.ai.h}/${bySrc.ai.r}R (ROI ${pct(bySrc.ai.ret, bySrc.ai.inv)}) ／ 事前算出 ${bySrc.base.h}/${bySrc.base.r}R (ROI ${pct(bySrc.base.ret, bySrc.base.inv)})`,
         `・ランク別: S:${byRank.S.h}/${byRank.S.r}R(${pct(byRank.S.ret, byRank.S.inv)}) / A:${byRank.A.h}/${byRank.A.r}R(${pct(byRank.A.ret, byRank.A.inv)}) / 新馬:${byRank.New.h}/${byRank.New.r}R(${pct(byRank.New.ret, byRank.New.inv)})`,
@@ -2163,7 +2216,7 @@
             status: "live",
             biases: Array.isArray(liveDay.trackBiases) && liveDay.trackBiases.length > 0
               ? liveDay.trackBiases
-              : venues.map(v => ({ venue: v, surf: "Neon v12.4・Core60/Alpha40 BOX", trend: "3シナリオ混合推論" })),
+              : venues.map(v => ({ venue: v, surf: "Neon v12.5・単勝◎+◯分割 BOX", trend: "3シナリオ混合推論" })),
             multiLeg: isWin5Day || isNar ? (liveDay.multiLeg || null) : null,
             races: liveDay.races.map((r, i) => {
               const hs = Array.isArray(r.horses) ? r.horses : [];
@@ -2172,6 +2225,7 @@
                 id: r.raceId || `${dateKey}-${i}`,
                 venue: r.venue, r: r.raceNumber, name: r.name, cond: r.surfaceDist || "ダ1600m",
                 time: r.postTime || "", rank: r.rank || "Pass",
+                preRank: r.preRank || "",
                 isGraded: !!r.isGraded,
                 passReason: r.passReason || "",
                 coreSyntheticOdds: r.coreSyntheticOdds ?? null,
@@ -2183,6 +2237,7 @@
                 usedModel: r.usedModel || "", aiPredicted: !!r.aiPredicted,
                 weightsAnnounced: !!r.weightsAnnounced,
                 aiPredictedWithWeights: !!r.aiPredictedWithWeights,
+                lastLiveOddsAt: r.lastLiveOddsAt || "",
                 wideOddsMap: r.wideOddsMap || null,
                 roi: r.expectedRoi ? `${Math.round(r.expectedRoi)}%` : "115%",
                 hitRate: r.hitRate ? `${Math.round(r.hitRate)}%` : "58%",
@@ -2192,14 +2247,14 @@
                 intradayBiasConsistentR: r.intradayBiasConsistentR ?? null,
                 coreConnections: r.coreConnections || [],
                 counterfactualAudit: r.counterfactualAudit || "",
-                strategyProfile: r.strategyProfile || "v12.4_box_overlay",
+                strategyProfile: r.strategyProfile || "v12.5_ai_only_split",
                 predicted: hs.length > 0,
                 actualTop3: r.actualTop3 || [], payouts: r.payouts || null,
                 evalDone: !!r.evalDone, isHit: !!r.isHit,
                 investedYen: r.investedYen || 10000, returnYen: r.returnYen || 0,
                 actualRoi: r.actualRoi || 0, hitTickets: r.hitTickets || [],
                 status: r.resultStatus || "",
-                scenario: r.scenario || r.summary || "厳密2-Stage融合＆3シナリオ混合Plackett-Luceモデルから全頭確率とCore60/Alpha40馬連BOXを算出。",
+                scenario: r.scenario || r.summary || "厳密2-Stage融合＆3シナリオ混合Plackett-Luceモデルから全頭確率とCore60/Alpha40配分を算出。",
                 horses: hs
               };
             })
