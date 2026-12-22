@@ -6,7 +6,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Bayesian競馬AI" />
-  <title>Bayesian Keiba AI — JRA/NAR 階層ベイズ予想PWA (Neon v12.5)</title>
+  <title>Bayesian Keiba AI — JRA/NAR 階層ベイズ予想PWA (Neon v12.5.1)</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     body {
@@ -151,7 +151,7 @@
       <div id="statSourceCompareBox" class="bg-slate-900 border border-slate-800 rounded-xl p-3 space-y-2">
         <div class="flex items-center justify-between">
           <h3 class="text-xs font-bold text-indigo-300">🧠 AI本推論 vs 📊 事前算出 精度比較</h3>
-          <span class="text-[10px] text-slate-400">v12.5はAI済のみS/A/New表示</span>
+          <span class="text-[10px] text-slate-400">v12.5.1はAI済のみS/A/New表示</span>
         </div>
         <div id="statSourceCompare" class="grid grid-cols-2 gap-2 text-xs"></div>
       </div>
@@ -185,14 +185,14 @@
     <section id="view-skills" class="hidden space-y-3">
       <div class="bg-slate-900 border border-slate-800 rounded-xl p-3.5 space-y-2.5">
         <div class="flex items-center justify-between gap-2 flex-wrap">
-          <h2 class="text-sm font-bold text-white">🧬 Neon v12.5 AI確定厳選・単勝◎+◯分割エンジン</h2>
-          <span id="skillAiPlanBadge" class="text-[11px] bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 px-2 py-0.5 rounded font-bold">JRA:v12.5 Neon統一 ／ NAR:無料枠稼働</span>
+          <h2 class="text-sm font-bold text-white">🧬 Neon v12.5.1 AI確定厳選・単勝◎+◯分割エンジン</h2>
+          <span id="skillAiPlanBadge" class="text-[11px] bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 px-2 py-0.5 rounded font-bold">JRA:v12.5.1 Neon統一 ／ NAR:無料枠稼働</span>
         </div>
         <ul class="text-xs text-slate-300 space-y-1.5 leading-relaxed list-disc pl-4">
           <li><b>AI到達済のみ S / A 表示（後出しPass根絶）</b>：事前通過レースは発走前を <code>⏳ AI待機</code> として明確に区別し、AI本推論完了後にのみ <code>S / A / New</code> を確定。未到達のまま確定したレースのみ見送り扱い。</li>
-          <li><b>3場並列高速化 ＆ 直前T-38〜5m強制オッズ再融合</b>：スレッド並列取得・WIN5安定MEDIUM先頭・G1専用<code>HIGH</code>枠でAI到達率を改善。直前38〜5分前は10分間隔で単勝/ワイドを再取得し（6倍超ジャンプ異常値ガード付）、再融合を実行。</li>
-          <li><b>単勝◎+◯分割 ＆ 2点Core☆優先 ＆ S/A再分離</b>：単勝枠を <b>◎+◯ 2頭分割</b>（<code>O◎ &lt; 1.8</code> は 25/75%）へ刷新。少頭数/低オッズ2点Coreでは <code>☆ ≤ 8.0倍</code> を優先比較し、<code>S</code>（M3≥44%・平均W≥3.4）と <code>A</code> を明確分離。</li>
-          <li><b>過去AIキャッシュ再クランプ ＆ 上位人気保護</b>：<code>f ≤ 45%</code>（WIN5は <code>42%</code>）・50倍超の <code>◎◯▲</code> 禁止・<code>O ≤ 4.0倍</code> の事前保護（<code>w ≥ 0.58</code>）を徹底し、NARはトリプル馬単裏目マルチ＋1R〜8Rバイアス収集を継続。</li>
+          <li><b>3場並列高速化 ＆ Neon混雑時Hydrogen保険</b>：スレッド並列取得・WIN5安定MEDIUM先頭・G1専用<code>HIGH</code>枠に加え、混雑時は <code>gemini-4-hydrogen</code> へ安全フォールバック。直前38〜5分前は10分間隔で単勝/ワイドを再取得・再融合。</li>
+          <li><b>2点Core◯保護・単勝◎+◯分割・少額3連複自動圧縮</b>：2点Coreは1点目に<b>◎-◯を保護</b>し、2点目を▲/☆（≤8.0倍優先）で選定。単勝は<b>◎+◯ 2頭分割</b>、3連複は予算に合わせて3列目を自動圧縮し100円単位で完全一致。</li>
+          <li><b>馬別キャップ厳密再正規化 ＆ 上位人気保護</b>：<code>f ≤ 45%</code>（WIN5は <code>42%</code>）・50倍超の <code>5.5% / ◎◯▲</code> 禁止・<code>O ≤ 4.0倍</code> 保護（<code>w ≥ 0.58</code>）を徹底し、NARはトリプル馬単裏目マルチ＋1R〜8Rバイアス収集を継続。</li>
         </ul>
       </div>
 
@@ -255,7 +255,7 @@
 
         <div class="bg-slate-950 border border-slate-800 rounded-xl p-2.5 space-y-2">
           <div class="flex items-center justify-between text-[11px] gap-2">
-            <span class="text-emerald-400 font-bold">🧠 Neon v12.5 厳密2-Stage融合＆3シナリオ推論</span>
+            <span class="text-emerald-400 font-bold">🧠 Neon v12.5.1 厳密2-Stage融合＆3シナリオ推論</span>
             <span id="modalPivotInfo" class="text-slate-400 font-mono shrink-0"></span>
           </div>
           <div id="modalNeonMetaRow" class="flex flex-wrap gap-1 text-[10px]"></div>
@@ -271,8 +271,8 @@
         <div class="bg-gradient-to-br from-emerald-950/50 via-slate-900 to-slate-950 border border-emerald-500/40 rounded-xl p-3 space-y-2.5">
           <div class="flex items-center justify-between gap-2">
             <div class="min-w-0">
-              <div id="modalTicketHeaderTitle" class="text-xs text-emerald-300 font-bold">💰 Neon v12.5配分（Core60%・Alpha40%馬連BOX）</div>
-              <div id="modalOddsSourceLabel" class="text-[11px] text-slate-400">ワイド2-3点（☆≤8.0優先）＋単勝◎+◯分割・馬連3点BOX・M3≥40%時3連複</div>
+              <div id="modalTicketHeaderTitle" class="text-xs text-emerald-300 font-bold">💰 Neon v12.5.1配分（Core60%・Alpha40%馬連BOX）</div>
+              <div id="modalOddsSourceLabel" class="text-[11px] text-slate-400">ワイド2-3点（2点は◯保護）＋単勝◎+◯分割・馬連3点BOX・予算整合3連複</div>
             </div>
             <span id="modalBudgetValue" class="shrink-0 text-lg font-extrabold text-amber-400 whitespace-nowrap">10,000円</span>
           </div>
@@ -584,9 +584,9 @@
     function renderAiPlanBadge() {
       const el = document.getElementById("skillAiPlanBadge");
       if (!el) return;
-      const plan = (STATS_DATA && STATS_DATA.aiPlan) || "JRA:v12.5 Neon統一 ／ NAR:無料枠稼働";
+      const plan = (STATS_DATA && STATS_DATA.aiPlan) || "JRA:v12.5.1 Neon統一 ／ NAR:無料枠稼働";
       const labels = {
-        plan2_neon: "JRA:v12.5 Neon統一 ／ NAR:無料枠稼働",
+        plan2_neon: "JRA:v12.5.1 Neon統一 ／ NAR:無料枠稼働",
         plan1_hydrogen: "plan1_hydrogen (Hydrogen上限解除)",
         free: "free (Hydrogen + 3.8 Flash)"
       };
@@ -1058,7 +1058,7 @@
           const k = [a, b, c].sort((x, y) => x - y).join("-");
           if (!seen.has(k)) { seen.add(k); ps += probTrioSingle(a, b, c); }
         }
-        return { points: Math.max(1, seen.size), hitProb: Math.min(48.0, Math.max(10.0, ps)) };
+        return { points: seen.size, hitProb: seen.size > 0 ? Math.min(48.0, Math.max(10.0, ps)) : 0 };
       };
       const calcCoreAnyHit = (corePairs) => {
         let hitSum = 0;
@@ -1084,7 +1084,7 @@
       return { val: fallback, isLive: false };
     }
 
-    // auto_predict.py (v12.5-neon) と100%同期: Core 60% (ワイド2-3点・2点Coreは☆≤8.0優先) + Alpha 40% (単勝◎+◯分割 + ◎◯▲馬連3点BOX + M3>=40%時3連複)
+    // auto_predict.py (v12.5.1-neon) と100%同期: Core 60% (2点Coreは◯保護・第2相手のみ▲/☆比較) + Alpha 40% (単勝◎+◯分割 + ◎◯▲馬連BOX + 予算整合3連複)
     function buildFullSkillTickets(race, B = 10000) {
       const effHorses = getEffectiveHorses(race);
       const nActive = effHorses.length;
@@ -1118,32 +1118,37 @@
 
       const coreBudget = Math.round((B * 0.60) / 100) * 100;
       const alphaBudget = Math.max(500, B - coreBudget);
-      const maxLongshot = Math.floor(B * 0.25);
+      const maxLongshot = Math.floor(Math.floor(B * 0.25) / 100) * 100;
 
       let coreDefs = [];
       let coreModeLabel = "3点集中Core";
       if (nActive <= 10 || o1 <= 1.8) {
         coreModeLabel = nActive <= 10 ? `少頭数(${nActive}頭) 2点圧縮Core` : "O◎≤1.8 2点圧縮Core";
-        const candPartners = [
-          { h: h2, w: w12, o: o2, comb: `${h1.num} － ${h2.num} (◎－◯ 2点Core)`, prio: false },
+        const firstDef = {
+          poolKey: "wide", nums: [h1.num, h2.num], comb: `${h1.num} － ${h2.num} (◎－◯ 2点Core)`,
+          hitProb: Math.max(18, pl.probWide(h1.num, h2.num)),
+          baseOdds: w12.val, isLiveOdds: w12.isLive, isLs: (o1 >= 10 || o2 >= 10)
+        };
+        const secCands = [
           { h: h3, w: w13, o: o3, comb: `${h1.num} － ${h3.num} (◎－▲ 2点Core)`, prio: false }
         ];
-        if (h4.num !== h3.num) {
-          candPartners.push({ h: h4, w: w14, o: o4, comb: `${h1.num} － ${h4.num} (◎－${forcedFav ? "人気馬" : "☆"} 2点Core)`, prio: forcedFav });
+        if (![h1.num, h2.num, h3.num].includes(h4.num)) {
+          secCands.push({ h: h4, w: w14, o: o4, comb: `${h1.num} － ${h4.num} (◎－${forcedFav ? "人気馬" : "☆"} 2点Core)`, prio: forcedFav });
         }
-        // Patch P20: forced_fav → w>=1.9 → O<=8.0倍(より低オッズで決着しやすい相手) → ワイドオッズ
-        candPartners.sort((a, b) =>
+        secCands.sort((a, b) =>
           ((b.prio ? 1 : 0) - (a.prio ? 1 : 0)) ||
           ((b.w.val >= 1.9 ? 1 : 0) - (a.w.val >= 1.9 ? 1 : 0)) ||
           ((b.o <= 8.0 ? 1 : 0) - (a.o <= 8.0 ? 1 : 0)) ||
           (((b.o <= 8.0 ? -b.o : -99.0) - (a.o <= 8.0 ? -a.o : -99.0))) ||
           (b.w.val - a.w.val)
         );
-        coreDefs = candPartners.slice(0, 2).map(p => ({
-          poolKey: "wide", nums: [h1.num, p.h.num], comb: p.comb,
-          hitProb: Math.max(15, pl.probWide(h1.num, p.h.num)),
-          baseOdds: p.w.val, isLiveOdds: p.w.isLive, isLs: (o1 >= 10 || p.o >= 10)
-        }));
+        const p2 = secCands[0];
+        const secondDef = {
+          poolKey: "wide", nums: [h1.num, p2.h.num], comb: p2.comb,
+          hitProb: Math.max(15, pl.probWide(h1.num, p2.h.num)),
+          baseOdds: p2.w.val, isLiveOdds: p2.w.isLive, isLs: (o1 >= 10 || p2.o >= 10)
+        };
+        coreDefs = [firstDef, secondDef];
       } else {
         coreDefs = [
           { poolKey: "wide", nums: [h1.num, h2.num], comb: `${h1.num} － ${h2.num} (◎－◯ Core)`, hitProb: Math.max(18, pl.probWide(h1.num, h2.num)), baseOdds: w12.val, isLiveOdds: w12.isLive, isLs: (o1 >= 10 || o2 >= 10) },
@@ -1164,7 +1169,7 @@
       const coreSynthOdds = Number((1.0 / Math.max(0.05, invSum)).toFixed(2));
       const avgCoreWide = Number((coreDefs.reduce((s, d) => s + d.baseOdds, 0) / Math.max(1, coreDefs.length)).toFixed(1));
 
-      document.getElementById("modalTicketHeaderTitle").textContent = `💰 Neon v12.5配分（${coreModeLabel} 60% ＋ Alpha 40% ◎+◯分割）`;
+      document.getElementById("modalTicketHeaderTitle").textContent = `💰 Neon v12.5.1配分（${coreModeLabel} 60% ＋ Alpha 40% ◎+◯分割）`;
       document.getElementById("modalOddsSourceLabel").textContent = liveWideUsed
         ? `✅ 実ワイドオッズ連動（${coreDefs.length}点合成 ${coreSynthOdds}倍 / 平均W ${avgCoreWide}倍）＋単勝◎+◯分割`
         : `Core 60%（${coreDefs.length}点合成 ${coreSynthOdds}倍 / 平均W ${avgCoreWide}倍）＋ Alpha 40% 単勝分割・馬連BOX`;
@@ -1174,7 +1179,7 @@
       let usedCore = 0;
       const coreRows = coreDefs.map((d, i) => {
         let amt = Math.max(100, Math.round((rawW[i] / sumRw * coreBudget) / 100) * 100);
-        if (d.isLs) amt = Math.min(amt, maxLongshot);
+        if (d.isLs) amt = Math.min(amt, Math.max(100, maxLongshot));
         usedCore += amt;
         return { ...d, zone: "Core (基礎防衛 60%)", type: "ワイド", points: 1, amt, isSynthetic: false };
       });
@@ -1182,18 +1187,39 @@
         coreRows[0].amt += (coreBudget - usedCore);
       }
 
-      // Alpha 40%: M3>=40%時のみ3連複F + 単勝◎+◯分割 + ◎◯▲馬連3点BOX
+      // v12.5.1: 少額予算でも点数×100円単位に厳密収束する3連複F
       const m3Cur = [...effHorses].map(h => Number(h.f) || 0).sort((a, b) => b - a).slice(0, 3).reduce((s, x) => s + x, 0);
       let trioRow = null;
       let trioAmt = 0;
-      if (m3Cur >= 40.0) {
-        const row1 = [h1.num, h2.num];
-        const row2 = [...new Set([h2.num, h3.num])].sort((a,b)=>a-b);
-        const row3 = [...new Set([h3.num, h4.num, ...himos.map(x => x.num)])].sort((a,b)=>a-b);
-        const trio = pl.evalTrio(row1, row2, row3);
-        const trioCap = Math.round((alphaBudget * 0.25) / 100) * 100;
-        trioAmt = Math.min(Math.max(400, trioCap), trio.points * 100);
-        trioRow = { poolKey: "sanrenpuku", row1, row2, row3, zone: "Alpha (高回収 40%)", type: "3連複F", comb: `(${row1.join(",")}) － (${row2.join(",")}) － (${row3.join(",")})`, points: trio.points, amt: trioAmt, hitProb: trio.hitProb, baseOdds: Number((240.0 / trio.hitProb).toFixed(1)), isSynthetic: true };
+      const trioCapBudget = Math.min(Math.round((alphaBudget * 0.25) / 100) * 100, Math.max(0, alphaBudget - 600));
+      const maxTrioPts = Math.floor(trioCapBudget / 100);
+      if (m3Cur >= 40.0 && maxTrioPts >= 3) {
+        let row1 = [h1.num, h2.num];
+        const row2 = [...new Set([h2.num, h3.num])].sort((a, b) => a - b);
+        const r3Ordered = [];
+        for (const x of [h3.num, h4.num, ...himos.map(hm => hm.num)]) {
+          if (!r3Ordered.includes(x)) r3Ordered.push(x);
+        }
+        let trio = pl.evalTrio(row1, row2, r3Ordered);
+        while (trio.points > maxTrioPts && r3Ordered.length > 2) {
+          r3Ordered.pop();
+          trio = pl.evalTrio(row1, row2, r3Ordered);
+        }
+        if (trio.points > maxTrioPts) {
+          row1 = [h1.num];
+          trio = pl.evalTrio(row1, row2, r3Ordered);
+        }
+        if (trio.points >= 1 && trio.points <= maxTrioPts) {
+          const row3 = [...r3Ordered].sort((a, b) => a - b);
+          const unitTrio = Math.max(100, Math.floor(trioCapBudget / (trio.points * 100)) * 100);
+          trioAmt = trio.points * unitTrio;
+          trioRow = {
+            poolKey: "sanrenpuku", row1, row2, row3, zone: "Alpha (高回収 40%)", type: "3連複F",
+            comb: `(${row1.join(",")}) － (${row2.join(",")}) － (${row3.join(",")})`,
+            points: trio.points, amt: trioAmt, hitProb: trio.hitProb,
+            baseOdds: Number((240.0 / trio.hitProb).toFixed(1)), isSynthetic: true
+          };
+        }
       }
 
       const f1Val = (Number(h1.f) || 18.0) / 100.0;
@@ -1201,19 +1227,23 @@
       const h1Ev = Number((f1Val * o1).toFixed(2));
       const h2Ev = Number((f2Val * o2).toFixed(2));
 
-      // Patch P20: 単勝枠を◎+◯へ2頭分割
-      const remAfterTrio = Math.max(600, alphaBudget - trioAmt);
-      let winBudget = Math.max(400, Math.round((remAfterTrio * 0.28) / 100) * 100);
+      // 単勝枠を◎+◯へ2頭分割（100円単位・合計B完全一致）
+      const remAfterTrio = Math.max(500, alphaBudget - trioAmt);
+      let winBudget = Math.min(
+        Math.max(200, Math.round((remAfterTrio * 0.28) / 100) * 100),
+        Math.max(200, remAfterTrio - 300)
+      );
       let w1Amt, w2Amt;
       if (o1 < 1.8) {
         w1Amt = Math.max(100, Math.round((winBudget * 0.25) / 100) * 100);
         w2Amt = Math.max(100, winBudget - w1Amt);
       } else {
-        w1Amt = Math.max(200, Math.floor((winBudget + 100) / 200) * 100);
+        w1Amt = Math.max(100, Math.floor((winBudget + 100) / 200) * 100);
         w2Amt = Math.max(100, winBudget - w1Amt);
       }
-      if (o2 >= 10.0) w2Amt = Math.min(w2Amt, Math.max(200, Math.floor(maxLongshot / 2)));
-      if (o1 >= 10.0) w1Amt = Math.min(w1Amt, Math.max(200, Math.floor(maxLongshot / 2)));
+      const halfLsCap = Math.max(200, Math.floor(Math.floor(maxLongshot / 2) / 100) * 100);
+      if (o2 >= 10.0) w2Amt = Math.min(w2Amt, halfLsCap);
+      if (o1 >= 10.0) w1Amt = Math.min(w1Amt, halfLsCap);
       winBudget = w1Amt + w2Amt;
 
       const winRows = [
@@ -1251,7 +1281,7 @@
       if (!race || !LAST_MODAL_TICKETS.length) return;
       const suffix = race.rank === "Pending" ? "・事前参考" : (race.rank === "Pass" ? "・参考" : "");
       const lines = [
-        `【${race.venue}${race.r}R ${race.name}】予算 ${state.modalBudget.toLocaleString()}円 (Neon v12.5 Core60/Alpha40 単勝分割${suffix})`,
+        `【${race.venue}${race.r}R ${race.name}】予算 ${state.modalBudget.toLocaleString()}円 (Neon v12.5.1 Core60/Alpha40 単勝分割${suffix})`,
         ...LAST_MODAL_TICKETS.map(t => {
           const perPt = Math.max(100, Math.round((t.amt / t.points) / 100) * 100);
           const ptStr = t.points > 1 ? ` (${t.points}点×${perPt}円=計${t.amt.toLocaleString()}円)` : ` ${t.amt.toLocaleString()}円`;
@@ -1288,7 +1318,7 @@
               ${state.previewPassTickets ? "🙈 事前参考を隠す" : "👁️ 事前参考買い目を見る"}
             </button>
           </div>
-          <div class="text-[10px] text-violet-200/80">※v12.5ではAI本推論の完了後にのみ S / A / New を確定表示します（未到達のまま確定した場合は見送り扱い）。</div>
+          <div class="text-[10px] text-violet-200/80">※v12.5.1ではAI本推論の完了後にのみ S / A / New を確定表示します（未到達のまま確定した場合は見送り扱い）。</div>
         </div>
       ` : (isPass ? `
         <div class="bg-slate-950 border border-slate-700 rounded-xl p-3 text-xs text-slate-300 space-y-2">
@@ -1412,7 +1442,7 @@
         </div>
         <div class="pt-1 border-t border-slate-800/80 flex items-center justify-between flex-wrap gap-1 text-[10px]">
           ${synthWarn}
-          <span class="text-slate-400">単勝◎+◯分割・◎◯▲馬連BOX</span>
+          <span class="text-slate-400">2点Core◯保護・単勝◎+◯分割</span>
         </div>
       `;
     }
@@ -2216,7 +2246,7 @@
             status: "live",
             biases: Array.isArray(liveDay.trackBiases) && liveDay.trackBiases.length > 0
               ? liveDay.trackBiases
-              : venues.map(v => ({ venue: v, surf: "Neon v12.5・単勝◎+◯分割 BOX", trend: "3シナリオ混合推論" })),
+              : venues.map(v => ({ venue: v, surf: "Neon v12.5.1・単勝◎+◯分割 BOX", trend: "3シナリオ混合推論" })),
             multiLeg: isWin5Day || isNar ? (liveDay.multiLeg || null) : null,
             races: liveDay.races.map((r, i) => {
               const hs = Array.isArray(r.horses) ? r.horses : [];
