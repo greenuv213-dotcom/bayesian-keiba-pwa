@@ -61,7 +61,7 @@ nar_free_client = make_client(NAR_FREE_API_KEY, 50000)
 
 os.makedirs("data", exist_ok=True)
 
-ENGINE_VER = "v12.5.1-neon"
+ENGINE_VER = "v12.6-neon"
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124.0.0.0"}
 
 # スレッド別Session（並列スクレイピングの安全性確保）
@@ -117,7 +117,7 @@ def get_soup(url: str) -> BeautifulSoup:
     return BeautifulSoup(txt, "html.parser")
 
 def cap_and_renormalize_probs(probs: list, cap: float = 45.0, per_caps: list | None = None) -> list:
-    """単一馬上限＋馬別キャップ（50倍超5.5% / 8倍超min(18%, q+10pt)）を同時維持しつつ合計100%へ厳密再正規化"""
+    """単一馬上限＋馬別キャップ（50倍超5.5% / 8倍超min(18%, q+10pt)等）を同時維持しつつ合計100%へ厳密再正規化"""
     if not probs:
         return []
     n = len(probs)
@@ -756,6 +756,7 @@ def enforce_prob_and_mark_caps(race: dict, max_f_cap: float = 45.0):
             assigned_top += 1
 
 def apply_python_benter_fusion(race: dict, w_mkt_base: float = 0.55, max_f_cap: float = 45.0):
+    """Patch P24: Stage1 O>=15倍 fFund<=18%上限 ＋ std_f<0.22フラットfFund自動ガード(f_gain<=1.0, w_i>=0.65)"""
     horses = race.get("horses") or []
     n = len(horses)
     if n < 3:
@@ -768,11 +769,13 @@ def apply_python_benter_fusion(race: dict, w_mkt_base: float = 0.55, max_f_cap: 
     is_dirt = ("ダ" in sdist) or (race.get("mode") == "nar")
     is_new = bool(race.get("isNew")) or race.get("skill") == "app-bayesian-make-debut" or "新馬" in str(race.get("name", ""))
 
-    raw_ff = [max(0.2, float(h.get("fFund") or h.get("f") or 1.0)) for h in horses]
-    ff_probs = cap_and_renormalize_probs(raw_ff, cap=50.0)
-
     live_odds = [float(h.get("odds", 0) or 0) for h in horses]
     has_live = sum(1 for o in live_odds if o > 1.0) >= max(3, n // 2)
+
+    raw_ff = [max(0.2, float(h.get("fFund") or h.get("f") or 1.0)) for h in horses]
+    ff_caps = [18.0 if o >= 15.0 else 50.0 for o in live_odds] if has_live else None
+    ff_probs = cap_and_renormalize_probs(raw_ff, cap=50.0, per_caps=ff_caps)
+
     if not has_live:
         capped_ff = cap_and_renormalize_probs(ff_probs, cap=max_f_cap)
         for i, h in enumerate(horses):
@@ -789,7 +792,13 @@ def apply_python_benter_fusion(race: dict, w_mkt_base: float = 0.55, max_f_cap: 
     mean_q, mean_f = sum(ln_q) / n, sum(ln_f) / n
     std_q = math.sqrt(sum((x - mean_q) ** 2 for x in ln_q) / max(1, n))
     std_f = math.sqrt(sum((x - mean_f) ** 2 for x in ln_f) / max(1, n))
-    f_gain = min(1.50, max(0.75, (std_q / max(0.30, std_f)) * 0.85))
+    is_flat_ff = (std_f < 0.22)
+    if is_flat_ff:
+        # フラットfFund時は微小ノイズを増幅させず市場重みを優先
+        f_gain = 1.0
+        log(f"[Flat fFund Guard] {race.get('venueLabel')} std_f={std_f:.3f} -> f_gain=1.0, w_i>=0.65")
+    else:
+        f_gain = min(1.50, max(0.75, (std_q / max(0.30, std_f)) * 0.85))
 
     post_logits = []
     for i, h in enumerate(horses):
@@ -811,6 +820,8 @@ def apply_python_benter_fusion(race: dict, w_mkt_base: float = 0.55, max_f_cap: 
         else:
             w_i = max(0.35, min(0.65, 0.5 * w_mkt_base + 0.5 * ai_w))
 
+        if is_flat_ff and not severe_disq:
+            w_i = max(w_i, 0.65)
         if drop_pct >= 30.0 and not severe_disq:
             w_i = max(w_i, 0.55)
 
@@ -855,7 +866,7 @@ def apply_python_benter_fusion(race: dict, w_mkt_base: float = 0.55, max_f_cap: 
         elif rk <= 6: h["mark"] = "△"
         else: h["mark"] = "無"
 
-    race["wR"] = round(w_mkt_base, 2)
+    race["wR"] = round(0.65 if is_flat_ff else w_mkt_base, 2)
     race["hasLiveOdds"] = True
 
 def compute_bayesian_full_field(raw_runners: list, race_meta: dict, track_cond: str = "良") -> tuple[list, int, dict, dict]:
@@ -1065,9 +1076,15 @@ def compute_bayesian_full_field(raw_runners: list, race_meta: dict, track_cond: 
     conns = []
     if len(safe_nodes) >= 3:
         n1, n2, n3 = safe_nodes[0]["num"], safe_nodes[1]["num"], safe_nodes[2]["num"]
-        conns = [[n1, n2], [n1, n3], [n2, n3]]
+        if mode == "nar" and len(safe_nodes) >= 4:
+            conns = [[n1, n2], [n1, n3], [n1, safe_nodes[3]["num"]]]
+        else:
+            conns = [[n1, n2], [n1, n3], [n2, n3]]
     faded = next((h for h in horses_out if h["mark"] in ("危", "消") and h["q"] >= 10.0), None)
-    cf_audit = f"◎{safe_nodes[0]['num']}番破綻時は◯{safe_nodes[1]['num']}-▲{safe_nodes[2]['num']}のワイド＆馬連BOXで防衛。" if len(safe_nodes) >= 3 else "上位3頭のCore結線で防衛。"
+    if mode == "nar":
+        cf_audit = f"NAR◎{safe_nodes[0]['num']}軸から◯▲☆へのワイド＆馬連3点流しで◎-☆ワンツーを二重捕捉。" if len(safe_nodes) >= 4 else "上位3頭のCore結線で防衛。"
+    else:
+        cf_audit = f"◎{safe_nodes[0]['num']}番破綻時は◯{safe_nodes[1]['num']}-▲{safe_nodes[2]['num']}のワイド＆馬連BOXで防衛。" if len(safe_nodes) >= 3 else "上位3頭のCore結線で防衛。"
     if faded: cf_audit += f" 危険視{faded['num']}番は単騎楽逃げ時のみ警戒。"
 
     neon_meta = {
@@ -1076,7 +1093,7 @@ def compute_bayesian_full_field(raw_runners: list, race_meta: dict, track_cond: 
         "m3": m3_val, "coreConnections": conns,
         "portfolioRules": {"coreRatio": 0.60, "alphaRatio": 0.40, "singleLongshotCapPct": 0.25},
         "counterfactualAudit": cf_audit,
-        "strategyProfile": "v12.5_ai_only_split"
+        "strategyProfile": "v12.6_nar_axis_split" if mode == "nar" else "v12.6_jra_box_split"
     }
     return horses_out, n_lead, scen_w, neon_meta
 
@@ -1088,7 +1105,7 @@ def lookup_wide_odds(wide_map: dict, a: int, b: int, fallback: float) -> float:
     return fallback
 
 def build_neon_core_shield_specs(race: dict, B: int = 10000) -> tuple[list, dict, dict]:
-    """v12.5.1: Core 60% (2点Coreは◯原則保護・第2相手のみ▲/☆比較) + Alpha 40% (単勝◎+◯分割 + ◎◯▲馬連BOX + 予算整合3連複)"""
+    """Patch P22: JRA=馬連3点BOX+タテ目◯-▲ / NAR=Core◎-◯▲☆維持+馬連◎流し3点(◎-◯/▲/☆)"""
     horses = race.get("horses") or []
     n_active = len(horses)
     if n_active < 3:
@@ -1098,6 +1115,7 @@ def build_neon_core_shield_specs(race: dict, B: int = 10000) -> tuple[list, dict
             "top2Odds": [], "coreConnections": [],
         }
 
+    is_nar = (race.get("mode") == "nar") or (race.get("skill") == "app-bayesian-nar")
     sorted_h = sorted(horses, key=lambda x: (float(x.get("f", 0)) * 0.56 + float(x.get("top3", 0)) * 0.44), reverse=True)
     valid = [h for h in sorted_h if h.get("mark") not in ("消", "危", "無")]
     pool = valid if len(valid) >= 4 else [h for h in sorted_h if h.get("mark") != "消"]
@@ -1129,13 +1147,15 @@ def build_neon_core_shield_specs(race: dict, B: int = 10000) -> tuple[list, dict
     w23 = lookup_wide_odds(wm, h2["num"], h3["num"], max(1.8, round(math.sqrt(o2 * o3) * 0.72, 1)))
     w14 = lookup_wide_odds(wm, h1["num"], h4["num"], max(1.9, round(math.sqrt(o1 * o4) * 0.75, 1)))
 
-    # v12.5.1: 2点Coreは1点目に◎-◯を原則保護し、2点目を▲と☆(or forced_fav)から最適選択
+    has_distinct_h4 = h4["num"] not in (h1["num"], h2["num"], h3["num"])
+
+    # Core 60%: 2点Core(<=10頭 or O◎<=1.8)は◎-◯保護＋第2相手(▲/☆)比較。3点CoreはNARなら◎-☆を常時維持
     if n_active <= 10 or o1 <= 1.8:
         first_pair = ("wide", [h1["num"], h2["num"]], w12, f"ワイド {h1['num']}-{h2['num']} (◎-◯ 2点Core)", o1 >= 10 or o2 >= 10)
         sec_cands = [
             (h3, w13, o3, f"ワイド {h1['num']}-{h3['num']} (◎-▲ 2点Core)", False),
         ]
-        if h4["num"] not in (h1["num"], h2["num"], h3["num"]):
+        if has_distinct_h4:
             sec_cands.append((h4, w14, o4, f"ワイド {h1['num']}-{h4['num']} (◎-{'人気馬' if forced_fav else '☆'} 2点Core)", forced_fav))
         sec_cands.sort(
             key=lambda x: (
@@ -1150,16 +1170,25 @@ def build_neon_core_shield_specs(race: dict, B: int = 10000) -> tuple[list, dict
         p2 = sec_cands[0]
         second_pair = ("wide", [h1["num"], p2[0]["num"]], p2[1], p2[3], o1 >= 10 or p2[2] >= 10)
         core_pairs = [first_pair, second_pair]
+    elif is_nar:
+        core_pairs = [
+            ("wide", [h1["num"], h2["num"]], w12, f"ワイド {h1['num']}-{h2['num']} (◎-◯ NAR軸Core)", o1 >= 10 or o2 >= 10),
+            ("wide", [h1["num"], h3["num"]], w13, f"ワイド {h1['num']}-{h3['num']} (◎-▲ NAR軸Core)", o1 >= 10 or o3 >= 10),
+        ]
+        if has_distinct_h4:
+            core_pairs.append(("wide", [h1["num"], h4["num"]], w14, f"ワイド {h1['num']}-{h4['num']} (◎-{'人気馬' if forced_fav else '☆'} NAR軸Core)", o1 >= 10 or o4 >= 10))
+        else:
+            core_pairs.append(("wide", [h2["num"], h3["num"]], w23, f"ワイド {h2['num']}-{h3['num']} (◯-▲ タテ目防衛)", o2 >= 10 or o3 >= 10))
     else:
         core_pairs = [
             ("wide", [h1["num"], h2["num"]], w12, f"ワイド {h1['num']}-{h2['num']} (◎-◯ Core)", o1 >= 10 or o2 >= 10),
             ("wide", [h1["num"], h3["num"]], w13, f"ワイド {h1['num']}-{h3['num']} (◎-▲ Core)", o1 >= 10 or o3 >= 10),
         ]
-        if forced_fav and h4["num"] not in (h1["num"], h2["num"], h3["num"]):
+        if forced_fav and has_distinct_h4:
             core_pairs.append(("wide", [h1["num"], h4["num"]], w14, f"ワイド {h1['num']}-{h4['num']} (◎-人気馬 強制Core)", o1 >= 10 or o4 >= 10))
         elif o1 >= 2.4:
             core_pairs.append(("wide", [h2["num"], h3["num"]], w23, f"ワイド {h2['num']}-{h3['num']} (◯-▲ タテ目防衛)", o2 >= 10 or o3 >= 10))
-        elif h4["num"] != h3["num"]:
+        elif has_distinct_h4:
             core_pairs.append(("wide", [h1["num"], h4["num"]], w14, f"ワイド {h1['num']}-{h4['num']} (◎-☆ 3点Core)", o1 >= 10 or o4 >= 10))
         else:
             core_pairs.append(("wide", [h2["num"], h3["num"]], w23, f"ワイド {h2['num']}-{h3['num']} (◯-▲ タテ目防衛)", o2 >= 10 or o3 >= 10))
@@ -1182,7 +1211,7 @@ def build_neon_core_shield_specs(race: dict, B: int = 10000) -> tuple[list, dict
         if specs[0]["amt"] + diff >= 100:
             specs[0]["amt"] += diff
 
-    # v12.5.1: 少額予算でも点数×100円単位に厳密収束する3連複F
+    # Alpha 40%: 予算整合3連複F(M3>=40%時) + 単勝◎+◯分割 + 馬連3点(JRA=BOX / NAR=◎流し◎-◯▲☆)
     m3_cur = round(sum(sorted([float(h.get("f", 0)) for h in horses], reverse=True)[:3]), 1)
     trio_meta = {"trioSet": set(), "trioPts": 1, "trioAmt": 0}
     trio_cap_budget = min(int(round((alpha_budget * 0.25) / 100) * 100), max(0, alpha_budget - 600))
@@ -1216,7 +1245,6 @@ def build_neon_core_shield_specs(race: dict, B: int = 10000) -> tuple[list, dict
     h1_ev = round(f1_val * o1, 2)
     h2_ev = round(f2_val * o2, 2)
 
-    # 単勝枠を◎+◯へ2頭分割（100円単位・合計B完全一致保証）
     rem_after_trio = max(500, alpha_budget - trio_meta["trioAmt"])
     win_budget = min(max(200, int(round((rem_after_trio * 0.28) / 100) * 100)), max(200, rem_after_trio - 300))
     if o1 < 1.8:
@@ -1239,13 +1267,19 @@ def build_neon_core_shield_specs(race: dict, B: int = 10000) -> tuple[list, dict
     rem_umaren = max(300, rem_after_trio - win_budget)
     u12 = max(100, int(round((rem_umaren * 0.40) / 100) * 100))
     u13 = max(100, int(round((rem_umaren * 0.32) / 100) * 100))
-    u23 = max(100, rem_umaren - u12 - u13)
-    if u12 + u13 + u23 != rem_umaren:
-        u12 += (rem_umaren - (u12 + u13 + u23))
+    u3rd = max(100, rem_umaren - u12 - u13)
+    if u12 + u13 + u3rd != rem_umaren:
+        u12 += (rem_umaren - (u12 + u13 + u3rd))
 
-    specs.append({"poolKey": "umaren", "nums": [h1["num"], h2["num"]], "amt": u12, "label": f"馬連 {h1['num']}-{h2['num']} (◎-◯ BOX)", "zone": "Alpha"})
-    specs.append({"poolKey": "umaren", "nums": [h1["num"], h3["num"]], "amt": u13, "label": f"馬連 {h1['num']}-{h3['num']} (◎-▲ BOX)", "zone": "Alpha"})
-    specs.append({"poolKey": "umaren", "nums": [h2["num"], h3["num"]], "amt": u23, "label": f"馬連 {h2['num']}-{h3['num']} (◯-▲ 裏目BOX)", "zone": "Alpha"})
+    if is_nar and has_distinct_h4:
+        # Patch P22: NAR専用 馬連◎流し3点（◎-◯ / ◎-▲ / ◎-☆）で◎-☆ワンツーを高配当回収
+        specs.append({"poolKey": "umaren", "nums": [h1["num"], h2["num"]], "amt": u12, "label": f"馬連 {h1['num']}-{h2['num']} (◎-◯ NAR軸流し)", "zone": "Alpha"})
+        specs.append({"poolKey": "umaren", "nums": [h1["num"], h3["num"]], "amt": u13, "label": f"馬連 {h1['num']}-{h3['num']} (◎-▲ NAR軸流し)", "zone": "Alpha"})
+        specs.append({"poolKey": "umaren", "nums": [h1["num"], h4["num"]], "amt": u3rd, "label": f"馬連 {h1['num']}-{h4['num']} (◎-{'人気馬' if forced_fav else '☆'} NAR軸流し)", "zone": "Alpha"})
+    else:
+        specs.append({"poolKey": "umaren", "nums": [h1["num"], h2["num"]], "amt": u12, "label": f"馬連 {h1['num']}-{h2['num']} (◎-◯ BOX)", "zone": "Alpha"})
+        specs.append({"poolKey": "umaren", "nums": [h1["num"], h3["num"]], "amt": u13, "label": f"馬連 {h1['num']}-{h3['num']} (◎-▲ BOX)", "zone": "Alpha"})
+        specs.append({"poolKey": "umaren", "nums": [h2["num"], h3["num"]], "amt": u3rd, "label": f"馬連 {h2['num']}-{h3['num']} (◯-▲ 裏目BOX)", "zone": "Alpha"})
 
     top_ev_vals, top_ratio_vals = [], []
     for h in sorted_h[:4]:
@@ -1295,7 +1329,7 @@ def apply_auto_pass_and_rank(r: dict, is_historical: bool = False):
     top2_o = metrics["top2Odds"]
     o1 = metrics["top1Odds"]
     n_active = len(horses)
-    is_nar = r.get("mode") == "nar"
+    is_nar = (r.get("mode") == "nar") or (r.get("skill") == "app-bayesian-nar")
     is_new = bool(r.get("isNew")) or r.get("skill") == "app-bayesian-make-debut" or "新馬" in str(r.get("name", ""))
     is_ai = bool(r.get("aiPredicted"))
 
@@ -1315,7 +1349,7 @@ def apply_auto_pass_and_rank(r: dict, is_historical: bool = False):
     r["avgCoreWide"] = avg_w
     r["coreConnections"] = metrics["coreConnections"]
     r["portfolioRules"] = {"coreRatio": 0.60, "alphaRatio": 0.40, "coreLineCap": lines, "singleLongshotCapPct": 0.25}
-    r["strategyProfile"] = "v12.5_ai_only_split"
+    r["strategyProfile"] = "v12.6_nar_axis_split" if is_nar else "v12.6_jra_box_split"
 
     min_synth_std = 0.90 if lines <= 2 else 0.78
     min_avg_w_std = 1.9 if lines <= 2 else 2.4
@@ -1459,7 +1493,6 @@ def call_gemini(skill: str, prompt: str, tier: str = "flash", mode: str = "jra",
         else:
             return {}
         active_client = jra_client
-        # v12.5.1: Neon混雑時の保険としてJRA_BACKUP_MODEL(gemini-4-hydrogen MEDIUM)を3段目に追加
         if skill == "app-bayesian-win5":
             candidates = [(JRA_WIN5_G1_MODEL, "MEDIUM"), (JRA_WIN5_G1_MODEL, "HIGH"), (JRA_BACKUP_MODEL, "MEDIUM")]
         elif is_g1_override or tier == "g1_win5":
@@ -1620,7 +1653,7 @@ def build_multileg_with_ai(races: list, mode: str, date_str: str, nar_early_resu
             ])
             blocks.append(f"=== Leg{idx+1} {r['venueLabel']} {r['name']} ({r['surfaceDist']} 発走{r.get('postTime','')}) | {b_txt} ===\n{h_txt}")
         w_prompt = (
-            f"日付:{date_str} のJRA WIN5対象5レースを Neon v11.6（2-Stage Benter融合・単一馬f<=42%上限・O<=4.0倍中上位人気保護・>=30%急落昇格wR=0.55・15頭以上重賞/G1翼ゼロ禁止・開幕週高速芝イン前昇格・Plan C直交3-4枚）で一括推論せよ。\n"
+            f"日付:{date_str} のJRA WIN5対象5レースを Neon v11.6.1（2-Stage Benter融合・単一馬f<=42%上限・O<=4.0倍中上位人気保護・>=30%急落昇格wR=0.55・15頭以上重賞/G1翼ゼロ禁止・開幕週高速芝イン前昇格・Plan C直交3-4枚）で一括推論せよ。\n"
             "【重要】f, fFund, q は必ず 0.0〜100.0 のパーセント表記（例: 23.5。小数表記は絶対禁止）で以下のJSONスキーマで出力せよ:\n"
             "{\"summary\":\"5レース全体の攻略総括(100字以内)\",\"legs\":[{\"leg\":1,\"venue\":\"会場R\",\"name\":\"レース名\",\"postTime\":\"HH:MM\",\"wR\":0.48,\"typeBPlus\":true/false,\"note\":\"展開・バイアス見解(45字以内)\",\"horses\":[{\"num\":馬番,\"name\":\"馬名\",\"f\":23.5,\"fFund\":21.0,\"q\":25.0,\"odds\":3.2,\"shell\":\"Core|Wing\",\"note\":\"F/H根拠(30字以内)\"}]}],\"hedges\":[{\"num\":馬番,\"name\":\"Leg5伏兵名\",\"odds\":オッズ,\"hedge50k\":円,\"hedge100k\":円}]}\n\n"
             + "\n".join(blocks)
@@ -1684,7 +1717,7 @@ def build_multileg_with_ai(races: list, mode: str, date_str: str, nar_early_resu
         "predicted": True, "aiPredicted": nar_ai_ready, "usedModel": nar_model_used,
         "isNarMulti": (mode == "nar"),
         "date": date_str, "engineVer": ENGINE_VER,
-        "summary": f"【{date_str} Neon v12.5.1 2-Stage融合編成（{'南関トリプル馬単50円・裏目マルチ対応' if mode=='nar' else 'JRA WIN5 Plan A/C直交3枚・f≤42%制限'}）】",
+        "summary": f"【{date_str} Neon v12.6 2-Stage融合編成（{'南関トリプル馬単50円・◎軸Core×Wing直交マルチ' if mode=='nar' else 'JRA WIN5 Plan A/C直交3枚・f≤42%制限'}）】",
         "legs": legs, "hedges": hedges
     }
 
@@ -1735,6 +1768,9 @@ def process_kaisai_day(date_str: str, races: list, now: datetime, is_today: bool
         if not is_obstacle_race(r.get("name", ""), r.get("surfaceDist", ""))
         and not (mode == "nar" and (str(r.get("raceId", ""))[4:6] in BANEI_CODES or r.get("venue") == "地方"))
     ]
+    for r in day_db.get("races", []):
+        r["mode"] = mode
+
     if mode == "nar":
         cur_ml = day_db.get("multiLeg")
         if isinstance(cur_ml, dict) and isinstance(cur_ml.get("legs"), list):
@@ -1840,7 +1876,8 @@ def process_kaisai_day(date_str: str, races: list, now: datetime, is_today: bool
                     r["horses"] = base_horses
                     r["predicted"] = True
                     r.update(neon_meta)
-                    r["scenario"] = f"{r['venueLabel']}({r['surfaceDist']}・{track_cond}) 実測N_lead={n_lead}頭 / 3シナリオ混合(S1:{scen_w['s1']}% / S3:{scen_w['s3']}%)・Core60/Alpha40馬連BOX編成。"
+                    pf_label = "NAR◎軸Core60/馬連◎流し40" if mode == "nar" else "Core60/Alpha40馬連BOX"
+                    r["scenario"] = f"{r['venueLabel']}({r['surfaceDist']}・{track_cond}) 実測N_lead={n_lead}頭 / 3シナリオ混合(S1:{scen_w['s1']}% / S3:{scen_w['s3']}%)・{pf_label}編成。"
                 else:
                     by_num_raw = {x["num"]: x for x in raw_runners}
                     r["horses"] = [h for h in r["horses"] if h["num"] in by_num_raw]
@@ -1882,7 +1919,6 @@ def process_kaisai_day(date_str: str, races: list, now: datetime, is_today: bool
 
     is_past_day = date_str < now.strftime("%Y-%m-%d")
 
-    # JRA WIN5一括AI推論（安定MEDIUM優先・フォールバック済モデルの無限再実行を防止）
     if mode == "jra" and not is_past_day and not time_exceeded():
         cur_ml = day_db.get("multiLeg") or {}
         has_ml = isinstance(cur_ml.get("legs"), list) and len(cur_ml["legs"]) == 5
@@ -1953,12 +1989,17 @@ def process_kaisai_day(date_str: str, races: list, now: datetime, is_today: bool
 
         detail = r.pop("detailText", "") or "\n".join([f"{h['num']}番{h['name']}(脚質:{h['style']} 単勝:{h['odds']}倍 馬体:{h.get('weight','未発表')} {h['comment']})" for h in r["horses"]])
         wt_note = "公式馬体重発表済（Type I〜III・1800m+の+12kg+・ダート新馬<420kg補正必須）" if r.get("weightsAnnounced") else "馬体重未発表"
+        mode_rule = (
+            "fFundは全頭均一(7〜10%並び)を厳禁とし上位馬と下位馬に明確な確率勾配を付けよ。単勝15倍以上の馬のfFundは18%上限。NARポートフォリオはCore60%(ワイド◎-◯/▲/☆維持)/Alpha40%(馬連◎流し3点◎-◯/▲/☆＋単勝◎+◯分割＋M3>=40%時3連複)。"
+            if mode == "nar" else
+            "開幕週Aコース高速芝(CV>=9.5)・N_lead<=3では外回りでも1〜3枠先行/好位馬を評価し7〜8枠差し馬のみで◎◯を固めない。単勝15倍以上のfFundは18%上限。JRAポートフォリオはCore60%(ワイド2〜3点)/Alpha40%(◎◯▲馬連3点BOX＋単勝◎+◯分割＋M3>=40%時3連複)。"
+        )
         pred = call_gemini(
             r["skill"],
-            f"【モード: 標準（Neon v12.5.1 Core60%/Alpha40%馬連BOX・単勝◎+◯分割・上位軸保護・全頭評価 / {wt_note}）】日付:{date_str} {r['venueLabel']} {r['name']} ({r['surfaceDist']}・{r.get('trackCond','良')}・{len(r['horses'])}頭)\n"
+            f"【モード: 標準（Neon v12.6 {'NAR◎軸4頭結線' if mode=='nar' else 'JRA Core60/Alpha40 BOX'}・単勝◎+◯分割・上位軸保護・全頭評価 / {wt_note}）】日付:{date_str} {r['venueLabel']} {r['name']} ({r['surfaceDist']}・{r.get('trackCond','良')}・{len(r['horses'])}頭)\n"
             f"【当日バイアス(芝ダ分離・NAR1-8R込・3R一致ガード)】{bias_info}\n"
             f"{drop_line}"
-            f"【重要厳守】f, fFund, top2, top3 は必ず 0.0〜100.0 のパーセント表記（小数禁止）。単一馬fは45%上限。単勝4.5倍以下の1〜2番人気を明確な馬体失格なしに全消し・消扱いしてはならない。単勝8倍以上の馬のfはmin(18%, q+10pt)上限、50倍超は5.5%上限。開幕週Aコース高速芝(CV>=9.5)・N_lead<=3では外回りでも1〜3枠先行/好位馬を評価し7〜8枠差し馬のみで◎◯を固めない。ポートフォリオはCore60%(ワイド2〜3点)/Alpha40%(◎◯▲馬連3点BOX＋単勝◎+◯分割＋M3>=40%時3連複)。\n"
+            f"【重要厳守】f, fFund, top2, top3 は必ず 0.0〜100.0 のパーセント表記（小数禁止）。単一馬fは45%上限。単勝4.5倍以下の1〜2番人気を明確な馬体失格なしに全消し・消扱いしてはならない。単勝8倍以上の馬のfはmin(18%, q+10pt)上限、50倍超は5.5%上限。{mode_rule}\n"
             f"全頭について mark, role, style, f, fFund, wUsed, top2, top3, comment(35字以内) と、"
             f"scenario, pivotType, rank, wR, m3, coreSyntheticOdds, hitRate, breakEvenRate, expectedRoi, coreConnections([[◎番,◯番],...]), counterfactualAudit(60字以内) をJSON出力せよ:\n{detail}",
             tier=tier, mode=mode, is_g1_override=can_use_g1_bonus,
@@ -2015,12 +2056,12 @@ def process_kaisai_day(date_str: str, races: list, now: datetime, is_today: bool
         if mode == "jra":
             t_txt, t_cnt = summarize_intraday_track_bias(day_db.get("races", []), v, surface="芝")
             d_txt, d_cnt = summarize_intraday_track_bias(day_db.get("races", []), v, surface="ダ")
-            day_db["trackBiases"].append({"venue": v, "surf": f"v12.5.1 ({route_desc})", "trend": f"{t_txt} ／ {d_txt}", "consistentR": max(t_cnt, d_cnt)})
+            day_db["trackBiases"].append({"venue": v, "surf": f"v12.6 ({route_desc})", "trend": f"{t_txt} ／ {d_txt}", "consistentR": max(t_cnt, d_cnt)})
         else:
             b_txt, b_cnt = summarize_intraday_track_bias(day_db.get("races", []), v, surface="ダ", nar_early_results=nar_early)
-            day_db["trackBiases"].append({"venue": v, "surf": f"v12.5.1 ({route_desc})", "trend": b_txt, "consistentR": b_cnt})
+            day_db["trackBiases"].append({"venue": v, "surf": f"v12.6 ({route_desc})", "trend": b_txt, "consistentR": b_cnt})
     day_db["engineVer"] = ENGINE_VER
-    day_db["aiPlan"] = f"JRA:v12.5.1 Neon統一 ／ NAR:{'無料枠稼働' if nar_free_client else '無料キー未設定'}"
+    day_db["aiPlan"] = f"JRA:v12.6 Neon統一 ／ NAR:{'無料枠稼働' if nar_free_client else '無料キー未設定'}"
     day_db["updatedAt"] = now.strftime("%Y-%m-%d %H:%M JST")
     json.dump(day_db, open(db_path, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     log(f"Saved {db_path}")
@@ -2033,6 +2074,8 @@ def recalibrate_historical_data(now: datetime):
             if d.get("engineVer") == ENGINE_VER:
                 continue
             is_nar = d.get("mode") == "nar" or fp.endswith("_nar.json")
+            mode_val = "nar" if is_nar else "jra"
+            d["mode"] = mode_val
             d["races"] = [
                 r for r in d.get("races", [])
                 if not is_obstacle_race(r.get("name", ""), r.get("surfaceDist", ""))
@@ -2052,6 +2095,7 @@ def recalibrate_historical_data(now: datetime):
                                 h["f"] = round(cfs[i], 1)
 
             for r in d.get("races", []):
+                r["mode"] = mode_val
                 if not r.get("horses"):
                     r["isGraded"] = detect_is_graded(r.get("name", ""), int(r.get("raceNumber", 0)))
                     continue
@@ -2137,7 +2181,7 @@ def update_global_stats(now: datetime):
         except Exception: pass
     payload = {
         "updatedAt": now.strftime("%Y-%m-%d %H:%M JST"),
-        "aiPlan": f"JRA:v12.5.1 Neon統一 ／ NAR:{'無料枠稼働' if nar_free_client else '無料キー未設定'}",
+        "aiPlan": f"JRA:v12.6 Neon統一 ／ NAR:{'無料枠稼働' if nar_free_client else '無料キー未設定'}",
         "narFreeKeyActive": nar_free_client is not None,
         **scopes, "dailyTrend": daily_trend[:16], "recentResults": recent
     }
