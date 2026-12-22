@@ -1,15 +1,14 @@
 ---
 name: app-bayesian-nar
-description: App-dedicated copy of bayesian-nar (v7.4 Neon Nankan 1-8R Bias & Multi-Umatan Edition) for the JRA/NAR Racing AI PWA and 1-hour-before pipeline. Evaluates Nankan 4 tracks (9R-12R) and national NAR Dirt Grade stakes (excluding Ban'ei), executes mandatory full-field evaluation, strict 0.0-100.0 percentage output (no decimals), single-horse cap f<=45.0% (preventing >70% single-horse runaway), 2-Stage Benter Bayesian Fusion restoring O<=4.5 Top-2 market favorite protection (wR>=0.42 unless severe Type II +12kg+ in >=1800m / +14kg+), >=30% late odds-drop promotion (w_i>=0.55), O>=8x cap min(18%, q+10pt) & O>=50x cap <=5.5%, abolishes adverse-selection EV_◎ Pass gate (resolving 98% NAR Pass suffocation) in favor of ◎ 1.3-6.5x anchor band + line-adaptive synthetic-odds floors, assimilates 1R-8R early-result winners into 3-race-consistent intraday bias guard (capturing Funabashi outer-frame sweeps), full-field exact Plackett-Luce, NAR dirt moisture/sand-depth/sloppy-dual-regime/Nankan 4-track/6-corner/1800m+ heavy-gain/Nankan-DG-local-anchor physics, Core 60% (max 3 Wide lines; <=10 runners or O_◎<=1.8x compressed to 2 lines) / Alpha 40% (◎-◯-▲ Quinella 3-line BOX + 1 EV-top Win + M3>=40%-only Trio), and Triple Umatan Reverse/Multi optimization (2-horse reverse multi; k>=3 expanding 1st-place to min(k,3) ◎◯▲ at 50 JPY units), outputting backward-compatible compact JSON synced with auto_predict.py v12.4.
+description: App-dedicated copy of bayesian-nar (v7.5 Neon v12.5 Split-Win, S/A & Multi-Umatan Edition) for the JRA/NAR Racing AI PWA and 1-hour-before pipeline. Evaluates Nankan 4 tracks (9R-12R) and national NAR Dirt Grade stakes (excluding Ban'ei), executes mandatory full-field evaluation, strict 0.0-100.0 percentage output (no decimals), single-horse cap f<=45.0%, 2-Stage Benter Bayesian Fusion strengthening O<=4.0 market favorite protection (wR>=0.58) and O<=4.5 Top-2 protection (wR>=0.42 unless severe Type II +12kg+ in >=1800m / +14kg+), >=30% late odds-drop promotion (w_i>=0.55), O>=8x cap min(18%, q+10pt) & O>=50x cap <=5.5%, ◎ 1.3-6.5x anchor band + line-adaptive synthetic-odds floors (no JRA EV_◎ Pass suffocation), Rank S/A re-separation (S: 1.5-6.2x, M3>=44%, avgW>=3.4 or synth>=1.06/0.94, strong-info), assimilates 1R-8R early-result winners into 3-race-consistent intraday bias guard, full-field exact Plackett-Luce, NAR dirt moisture/sand-depth/sloppy-dual-regime/Nankan 4-track/6-corner/1800m+ heavy-gain/Nankan-DG-local-anchor physics, Core 60% (max 3 Wide lines; <=10 runners or O_◎<=1.8x compressed to 2 lines with forced_fav/☆<=8.0x priority) / Alpha 40% (◎+◯ split Win + ◎-◯-▲ Quinella 3-line BOX + M3>=40%-only Trio), and Triple Umatan Reverse/Multi optimization (2-horse reverse multi; k>=3 expanding 1st-place to min(k,3) ◎◯▲ at 50 JPY units), outputting backward-compatible compact JSON synced with auto_predict.py v12.5.
 ---
 
-# App Bayesian NAR Local Horse Racing (v7.4 — Neon v12.4 Nankan 1–8R Bias & Multi-Umatan JSON Edition)
+# App Bayesian NAR Local Horse Racing (v7.5 — Neon v12.5 Split-Win, S/A & Multi-Umatan JSON Edition)
 
-Autonomous hierarchical Bayesian analysis system specialized for **Japanese Local Horse Racing (地方競馬: 南関東4場 [大井・川崎・船橋・浦和] 9R〜12R および全国NARダートグレード・主要重賞; strictly excluding ばんえい帯広)** dedicated to the **Racing AI App (PWA) and automated 1-hour-before GitHub Actions pipeline**. Synchronized 100% with `auto_predict.py` (**v12.4-neon**) and `index.html` (**v12.4**), solving NAR's empirical structural issues:
-- **Abolished `EV_◎` Pass Suffocation (Patch P13)**: Because NAR takeout (22.5–25%) pins $q_i \times O_i \approx 0.72\text{–}0.76$, never apply JRA-style `EV_◎ >= 0.85/0.95` Pass gates. Enforce **`◎` 1.3–6.5x anchor band**, `M3 >= 32.0%`, line-count-adaptive Core compression floors, and dominant-chalk guard (`O_1 <= 1.4x` & `avgWide < 2.2x`).
-- **Single-Horse Cap `f <= 45.0%` & Restored `O <= 4.5x` Favorite Protection (Patch P13/P15)**: Eliminates 70%+ single-horse over-concentration (e.g., 12/08 Funabashi 10R) and prevents dropping 2nd-favorite 4.0x winners (e.g., 12/07 Funabashi 12R) out of the Top 4.
-- **1R–8R Early-Result Intraday Bias Assimilation (Patch P16)**: Incorporates finished 1R–8R winning gates into the 3-Race Consistency Guard so venue-wide bias (such as Funabashi outer-frame sweeps) activates cleanly before 9R–12R.
-- **Core 60% / Alpha 40% (`◎-◯-▲` Quinella BOX) & Triple Umatan Reverse/Multi Expansion (Patch P14/P17)**: Directly counters NAR's empirical pattern where `#1` finishes 2nd at 2× its win rate and `#2/#3` (`◯/▲`) reverse to win—using **`◎-◯-▲` Quinella 3-line BOX** in single races and **2-horse reverse multi / 3-horse 1st-place column (`◎◯▲`)** in Triple Umatan (`50円` units).
+Autonomous hierarchical Bayesian analysis system specialized for **Japanese Local Horse Racing (地方競馬: 南関東4場 [大井・川崎・船橋・浦和] 9R〜12R および全国NARダートグレード・主要重賞; strictly excluding ばんえい帯広)** dedicated to the **Racing AI App (PWA) and automated 1-hour-before GitHub Actions pipeline**. Synchronized with `auto_predict.py` (**v12.5-neon**) and `index.html` (**v12.5**):
+- **Split `◎ + ◯` Win Allocation & 2-Line Core `☆ <= 8.0x` Priority (Patch P20 / S12)**: Directly matches NAR's empirical reversal pattern (`#1` finishes 2nd roughly twice as often as 1st) by splitting the Alpha Win stake across **`◎` and `◯`** (`O_◎ < 1.8x`: `25% / 75%`; `O_◎ >= 1.8x`: `~50% / ~50%`) alongside **`◎-◯-▲` Quinella 3-line BOX**, and prioritizing `forced_fav -> wide >= 1.9x -> O <= 8.0x (lower odds first)` in 2-line Core races.
+- **No `EV_◎` Pass Suffocation & `Rank S / A` Re-Separation**: Enforces **`◎` 1.3–6.5x anchor band**, `M3 >= 32.0%`, line-count-adaptive Core compression floors, and dominant-chalk guard (`O_1 <= 1.4x` & `avgWide < 2.2x`), separating `S` (`1.5–6.2x`, `M3 >= 44%`, `avgW >= 3.4` or `synth >= 1.06/0.94`, strong info) from `A`.
+- **Stronger `O <= 4.0x` Protection (`w_i >= 0.58`), Single-Horse Cap `f <= 45.0%`, 1R–8R Early-Result Intraday Bias Assimilation & Triple Umatan Reverse/Multi (`50円` units)**.
 
 ## When to Use
 
@@ -50,26 +49,29 @@ Classify all inputs into **`F` (Fact)**, **`E` (Validated Effect)**, or **`H` (H
 
 1. **1R–8R Assimilated Intraday Bias Guard (`Patch P16`)**:
    - Simulate `発馬 → 1角 → 3-4角 → 直線進路` across **3 MECE scenarios** ($\sum \pi_s = 1.00$).
-   - Incorporate same-day finished **1R–8R + earlier 9R–11R winners** with strict consistency caps: **$\ge 3$ consistent races ($\pm 10\%\text{–}20\%$)**, **2 consistent races ($\pm 6\%\text{–}10\%$)**, **$< 2$ races ($\le \pm 5\%$)**. When 1R–8R shows strong outer-frame bias (e.g., Funabashi outer sweep), explicitly elevate outer-drawn stalkers/closers into Top 3.
-2. **2-Stage Benter Bayesian Fusion & Guardrails (`Patch P13 / P15`)**:
+   - Incorporate same-day finished **1R–8R + earlier 9R–11R winners** with strict consistency caps: **$\ge 3$ consistent races ($\pm 10\%\text{–}20\%$)**, **2 consistent races ($\pm 6\%\text{–}10\%$)**, **$< 2$ races ($\le \pm 5\%$)**.
+2. **2-Stage Benter Bayesian Fusion & Guardrails (`Patch P13 / P15 / P21`)**:
    - **Stage 1 (`fFund`)**: Compute clean odds-blind fundamental win probabilities strictly in **`0.0–100.0` percentages** ($\sum f^{\text{fund}} = 100.0\%$, capped at `<= 50.0%` per horse).
    - **Stage 2 (`f`)**: Pool with FLB Power de-vigged $q_i = (1/O_i)^{1.08} / \sum_k (1/O_k)^{1.08}$ using baseline $w_r \in [0.45, 0.55]$:
-     - **Restored Top-2 Market Favorite Protection ($1.0 < O_i \le 4.5$, no severe `+12kg+` in $\ge 1800\text{m}$ / `+14kg+` disqualify)**: Maintain **`w_{r,i} >= 0.42`**, strictly prohibit `消 / 危`, and keep eligible for Core connections.
+     - **Stronger Favorite Protection (`1.0 < O_i <= 4.0`, no severe `+12kg+` in $\ge 1800\text{m}$ / `+14kg+` disqualify)**: Maintain **`w_{r,i} >= 0.58`** (up to `0.72`), strictly prohibit `消 / 危`, and keep eligible for Core/Top 3.
+     - **Top-2 Favorite Protection (`4.0 < O_i <= 4.5`, no severe disqualifier)**: Maintain **`w_{r,i} >= 0.42`**, strictly prohibit `消 / 危`, and keep eligible for Core connections.
      - **Smart-Money Surge (`>= 30%` late odds drop)**: Raise **`w_{r,i} >= 0.55`**.
-     - **Single-Horse & Longshot Caps**: Strictly cap any single horse at **`f <= 45.0%`** (never outputting 60–75% runaway favorites); cap **`O_i >= 8.0x`** at **`min(18.0%, q_i + 10.0%)`**; cap **`O_i >= 50.0x`** at **`<= 5.5%`** (barred from `◎ / ◯ / ▲`).
+     - **Single-Horse & Longshot Caps**: Strictly cap any single horse at **`f <= 45.0%`**; cap **`O_i >= 8.0x`** at **`min(18.0%, q_i + 10.0%)`**; cap **`O_i >= 50.0x`** at **`<= 5.5%`** (barred from `◎ / ◯ / ▲`).
    - **Strict Percentage Format**: Output ALL probabilities strictly in **`0.0–100.0` percentage units** (NEVER `0.0–1.0` decimals); enforce $\sum f = 100.0\%, \sum \text{top2} = 200.0\%, \sum \text{top3} = 300.0\%$.
 
-### Step 3: v12.4 Core 60% / Alpha 40% (`◎◯▲` BOX), Auto-Pass Gate & Triple Umatan Reverse/Multi
+### Step 3: v12.5 Core 60% / Alpha 40% (`◎+◯` Split Win & Quinella BOX), S/A Re-Separation & Triple Umatan Reverse/Multi
 
 - **Auto-Pass Gate (No `EV_◎` Suffocation)**:
   - Declare **`rank: "Pass"`** if: (1) Ban'ei or non-bettable lower-class flat race (`< 9R` non-graded), (2) missing live odds at post time, (3) **`◎` odds outside `1.3x–6.5x`**, (4) line-count-adaptive Core compression floor violated (`2 lines: synth < 0.85 or avgWide < 1.8`; `3 lines: synth < 0.72 or avgWide < 2.2`), (5) `m3 < 32.0%`, (6) `<= 8` runners compressed (`avgWide < 2.6` or Top-2 favs `<= 2.3x`), OR (7) NAR dominant-chalk compression (`O_1 <= 1.4x` and `avgWide < 2.2x`).
-  - **`rank: "S"`**: `1.4 <= O_◎ <= 6.5`, (`avgCoreWide >= 3.1` or line-adaptive S-synthetic floor `1.01` / `0.86`), and `m3 >= 38.0%`. **`rank: "A"`**: Passes all Pass gates below `S`.
-- **Core 60% / Alpha 40% Allocation (Synced 100% with `auto_predict.py` v12.4)**:
-  - **Core Shield (`60%` = `6,000 JPY`)**: **Max 3 Wide lines** (`<= 10` runners or `O_◎ <= 1.8x`: strictly **2 Wide lines**); inverse-odds Dutching; single-longshot cap `<= 25%` (`2,500 JPY`).
-  - **Alpha Booster (`40%` = `4,000 JPY`)**: Compact Trio (`M3 >= 40.0%` only, `25%` Alpha cap) + **1 EV-top Win (`◎` or `◯`)** + **`◎-◯-▲` Quinella 3-line BOX (`40% / 32% / 28%`)** to capture NAR's high `◎`-2nd / `◯▲`-win reversal frequency.
+- **Rank S / A Re-Separation (Non-Pass Races — Patch P20 / S12)**:
+  - **`rank: "S"`**: `1.5 <= O_◎ <= 6.2` AND `m3 >= 44.0%` AND (`avgCoreWide >= 3.4` OR `coreSyntheticOdds >= 1.06` [2 lines] / `0.94` [3 lines]) AND **strong info gate** (`official weights announced` OR `graded stakes` OR `m3 >= 50.0%`).
+  - **`rank: "A"`**: Passes all Pass gates below `S` thresholds.
+- **Core 60% / Alpha 40% Allocation (Synced with `auto_predict.py` v12.5)**:
+  - **Core Shield (`60%` = `6,000 JPY`)**: **Max 3 Wide lines** (`<= 10` runners or `O_◎ <= 1.8x`: strictly **2 Wide lines**, prioritizing `forced_fav -> wide >= 1.9x -> O <= 8.0x lower-odds first`); inverse-odds Dutching; single-longshot cap `<= 25%` (`2,500 JPY`).
+  - **Alpha Booster (`40%` = `4,000 JPY`)**: Compact Trio (`M3 >= 40.0%` only, `25%` Alpha cap) + **`◎ + ◯` Split Win** (`28%` of post-Trio Alpha; `O_◎ < 1.8x`: `25% / 75%`, else `~50% / ~50%`) + **`◎-◯-▲` Quinella 3-line BOX (`40% / 32% / 28%`)**.
 - **Triple Umatan Reverse/Multi Formation (`トリプル馬単` — `Patch P17`)**:
   - Scale in `50円` units across Nankan `10R, 11R, 12R`.
-  - **Never lock 1st place to `ceil(k/2)`**: When selecting 2 horses per leg, use **exact reverse multi (`A ⇄ B`, 2 pts)**; when selecting $k \ge 3$ horses, expand the **1st-place column to `min(k, 3)` (`◎◯▲`)** and 2nd-place column to all $k$ horses (`min(3, k) * (k - 1)` pts per leg).
+  - **Never lock 1st place to `ceil(k/2)`**: Use **exact reverse multi (`A ⇄ B`, 2 pts)** for 2 horses; expand the **1st-place column to `min(k, 3)` (`◎◯▲`)** and 2nd-place column to all $k$ horses (`min(3, k) * (k - 1)` pts per leg) for $k \ge 3$ horses.
 
 ### Step 4: App-Optimized Backward-Compatible JSON Schemas
 
@@ -81,7 +83,7 @@ Output **ONLY a single valid JSON object** when invoked by the automated pipelin
 {
   "date": "YYYY-MM-DD",
   "venue": "船橋",
-  "strategyProfile": "v12.4_box_overlay",
+  "strategyProfile": "v12.5_ai_only_split",
   "trackBias": {
     "going": "良",
     "dirtMoisture": "4.2%",
@@ -92,7 +94,7 @@ Output **ONLY a single valid JSON object** when invoked by the automated pipelin
   "races": [
     {
       "raceNumber": 11,
-      "name": "チバテレ盃",
+      "name": "レース名",
       "surfaceDist": "ダ1600m",
       "postTime": "20:10",
       "rank": "S | A | Pass",
@@ -100,7 +102,7 @@ Output **ONLY a single valid JSON object** when invoked by the automated pipelin
       "pivotType": "Single-Pivot | Dual-Pivot | Pass",
       "nLead": 4,
       "m3": 54.8,
-      "coreSyntheticOdds": 0.92,
+      "coreSyntheticOdds": 0.96,
       "avgCoreWide": 3.6,
       "expectedRoi": 114.5,
       "hitRate": 58.4,
@@ -117,19 +119,19 @@ Evaluate **all $N$ active declared runners** (excluding scratches) strictly in *
 
 ```json
 {
-  "raceId": "202612084311",
-  "venue": "船橋11R",
-  "name": "チバテレ盃",
+  "raceId": "202612234411",
+  "venue": "大井11R",
+  "name": "レース名",
   "surfaceDist": "ダ1600m",
   "postTime": "20:10",
   "skill": "app-bayesian-nar",
-  "strategyProfile": "v12.4_box_overlay",
+  "strategyProfile": "v12.5_ai_only_split",
   "rank": "S | A | Pass",
   "pivotType": "Single-Pivot | Dual-Pivot | Pass",
   "nLead": 4,
   "wR": 0.50,
   "m3": 54.8,
-  "coreSyntheticOdds": 0.92,
+  "coreSyntheticOdds": 0.96,
   "avgCoreWide": 3.6,
   "intradayBiasConsistentR": 5,
   "expectedRoi": 114.5,
@@ -146,11 +148,11 @@ Evaluate **all $N$ active declared runners** (excluding scratches) strictly in *
       "f": 32.4,
       "fFund": 34.0,
       "q": 29.5,
-      "wUsed": 0.50,
+      "wUsed": 0.58,
       "top2": 54.2,
       "top3": 68.5,
       "odds": 2.6,
-      "tags": ["F:船橋外枠バイアス", "H:2段階融合軸+0.14"],
+      "tags": ["F:大井外1600好績", "H:2段階融合軸+0.14"],
       "comment": "35字以内のF/H核心根拠"
     }
   ],
@@ -162,8 +164,8 @@ Evaluate **all $N$ active declared runners** (excluding scratches) strictly in *
     "coreLineCap": 3,
     "singleLongshotCapPct": 0.25
   },
-  "counterfactualAudit": "◎2着惜敗時の◯-▲ワイド＆馬連BOX防衛と上位人気保護(60字以内)",
-  "triggers": ["直前馬体重(1800m+の+12kg+ Type II)・-30%急落検知(40字以内)"]
+  "counterfactualAudit": "◎2着惜敗時の◯-▲ワイド＆馬連BOX・◎+◯単勝分割防衛(60字以内)",
+  "triggers": ["直前馬体重(1800m+の+12kg+ Type II)・T-38〜5m急落検知(40字以内)"]
 }
 ```
 
@@ -173,12 +175,12 @@ Output `legs` (`10R, 11R, 12R` with `f <= 45.0%`, `fFund`, `q`, `top2`) plus ort
 
 #### Mode D: `事後検証` (Post-Race Audit & Skill Patch JSON)
 
-Output `auditSummary`, 3-factor decomposition (`scenarioError` including 1R–8R bias audit, `ratingError` including `O <= 4.5x` protection & `f <= 45%` cap check, and `portfolioError` including Quinella BOX & Triple Umatan reverse-multi audit), and `skillPatch`.
+Output `auditSummary`, 3-factor decomposition (`scenarioError` including 1R–8R bias audit, `ratingError` including `O <= 4.0x` protection & `f <= 45%` cap check, and `portfolioError` including `◎ + ◯` Win split, Quinella BOX & Triple Umatan reverse-multi audit), and `skillPatch`.
 
 ## Gotchas
 
-- **NEVER output probabilities as `0.0–1.0` decimals**; ALWAYS output **`0.0–100.0` percentages** so $\sum f = 100.0$, and **strictly cap any single horse at `f <= 45.0%`** (never 60–75%).
-- **NEVER apply JRA-style `EV_◎ >= 0.85/0.95` Pass cutoffs to NAR** (causes 98% Pass suffocation under 22.5–25% takeout); use `◎` `1.3–6.5x`, line-adaptive Core synthetic floors, and `M3 >= 32.0%`.
-- **NEVER hard-fade (`消/危`) or drop from Top 4 a Top-2 market favorite ($O_i \le 4.5$)** lacking verifiable severe Type II weight gain (`+12kg+` in $\ge 1800\text{m}$ or `+14kg+`); maintain $w_{r,i} \ge 0.42$.
+- **NEVER output probabilities as `0.0–1.0` decimals**; ALWAYS output **`0.0–100.0` percentages** so $\sum f = 100.0$, and **strictly cap any single horse at `f <= 45.0%`**.
+- **NEVER apply JRA-style `EV_◎ >= 0.85/0.95` Pass cutoffs to NAR**; use `◎` `1.3–6.5x`, line-adaptive Core synthetic floors, and `M3 >= 32.0%`.
+- **NEVER hard-fade (`消/危`) or drop from Top 4 a Top-2 market favorite ($O_i \le 4.5$)** lacking verifiable severe Type II weight gain (`+12kg+` in $\ge 1800\text{m}$ or `+14kg+`); keep $w_{r,i} \ge 0.58$ for `O <= 4.0x` and $\ge 0.42$ for `4.0 < O <= 4.5x`.
 - **NEVER let `O >= 8.0x` exceed `min(18.0%, q + 10.0%)`** or **`O >= 50.0x` exceed `5.5%`** (barred from `◎ / ◯ / ▲`).
-- **NEVER lock Triple Umatan 1st-place to `ceil(k/2)`** (always use reverse multi for 2 horses and `min(k, 3)` `◎◯▲` for `k >= 3`), never disperse Core Wide to 4 lines, exclude Ban'ei and scratched runners, and output valid parseable JSON without conversational text.
+- **NEVER lock Triple Umatan 1st-place to `ceil(k/2)`** (always use reverse multi for 2 horses and `min(k, 3)` `◎◯▲` for `k >= 3`), never put the entire Win stake on one horse instead of `◎ + ◯` split, never disperse Core Wide to 4 lines, exclude Ban'ei and scratched runners, and output valid parseable JSON without conversational text.
