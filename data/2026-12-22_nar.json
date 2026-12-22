@@ -243,8 +243,8 @@
           12
         ],
         [
-          3,
-          12
+          4,
+          8
         ]
       ],
       "portfolioRules": {
@@ -254,7 +254,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯3-▲12のワイド＆馬連BOXで防衛。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "浦和9R(ダ1400m・良) 実測N_lead=3頭 / 3シナリオ混合(S1:35% / S3:25%)・Core60/Alpha40馬連BOX編成。",
       "maxEv": 0.95,
       "maxOverlayRatio": 1.24,
@@ -345,14 +345,15 @@
         ]
       },
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:A）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)"
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)",
+      "preRank": "A"
     },
     {
       "raceId": "202642122210",
@@ -595,8 +596,8 @@
           1
         ],
         [
-          12,
-          1
+          11,
+          7
         ]
       ],
       "portfolioRules": {
@@ -606,12 +607,12 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎11番破綻時は◯12-▲1のワイド＆馬連BOXで防衛。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "浦和10R(ダ1500m・良) 実測N_lead=4頭 / 3シナリオ混合(S1:35% / S3:25%)・Core60/Alpha40馬連BOX編成。",
       "maxEv": 1.11,
       "maxOverlayRatio": 1.48,
-      "coreSyntheticOdds": 0.84,
-      "avgCoreWide": 2.67,
+      "coreSyntheticOdds": 0.92,
+      "avgCoreWide": 3.13,
       "actualTop3": [
         {
           "rank": "1",
@@ -697,14 +698,15 @@
         ]
       },
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:A）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)"
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)",
+      "preRank": "A"
     },
     {
       "raceId": "202642122211",
@@ -941,7 +943,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎11番破綻時は◯9-▲7のワイド＆馬連BOXで防衛。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "浦和11R(ダ1500m・良) 実測N_lead=4頭 / 3シナリオ混合(S1:35% / S3:25%)・Core60/Alpha40馬連BOX編成。",
       "maxEv": 1.09,
       "maxOverlayRatio": 1.44,
@@ -1032,14 +1034,15 @@
         ]
       },
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:A）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)"
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)",
+      "preRank": "A"
     },
     {
       "raceId": "202642122212",
@@ -1265,8 +1268,8 @@
           2
         ],
         [
-          1,
-          2
+          6,
+          7
         ]
       ],
       "portfolioRules": {
@@ -1276,12 +1279,12 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎6ヴルールドロワ2着時も◯1・▲2との馬連BOX(3点)で逆転勝を完全防衛(39字)",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "タフコール単騎逃げも2000m長丁場で持久力戦。ヴルール先行粘り込みにウォーク差迫る展開(75字)",
       "maxEv": 0.94,
       "maxOverlayRatio": 1.23,
-      "coreSyntheticOdds": 0.8,
-      "avgCoreWide": 2.67,
+      "coreSyntheticOdds": 0.77,
+      "avgCoreWide": 2.53,
       "pivotType": "Dual-Pivot",
       "usedModel": "gemini-3.8-flash(MEDIUM)",
       "hitRate": 56.4,
@@ -1373,15 +1376,17 @@
         ]
       },
       "investedYen": 10000,
-      "returnYen": 7620,
-      "actualRoi": 76.2,
+      "returnYen": 8260,
+      "actualRoi": 82.6,
       "isHit": true,
       "hitTickets": [
-        "ワイド 6-1 (◎-◯ Core) (5,100円)",
-        "馬連 6-1 (◎-◯ BOX) (2,520円)"
+        "ワイド 6-1 (◎-◯ NAR軸Core) (5,100円)",
+        "単勝 1 (◯ ウォークアップ 分割 EV 0.79) (640円)",
+        "馬連 6-1 (◎-◯ NAR軸流し) (2,520円)"
       ],
       "evalDone": true,
-      "resultStatus": "🎯 的中 払戻7,620円 (回収率76.2% / -2,380円)"
+      "resultStatus": "🎯 的中 払戻8,260円 (回収率82.6% / -1,740円)",
+      "preRank": "A"
     }
   ],
   "multiLeg": {
@@ -1733,14 +1738,14 @@
   "trackBiases": [
     {
       "venue": "浦和",
-      "surf": "v12.4 (NAR:free)",
+      "surf": "v12.6 (NAR:free)",
       "trend": "浦和[ダ](12R一致検証済): 1着内3/外6 → 【外枠(6〜8枠)優勢】",
       "consistentR": 12
     }
   ],
-  "engineVer": "v12.4-neon",
-  "aiPlan": "JRA:v12.4 Neon統一 ／ NAR:無料枠稼働",
-  "updatedAt": "2026-12-22 21:21 JST",
+  "engineVer": "v12.6-neon",
+  "aiPlan": "JRA:v12.6 Neon統一 ／ NAR:無料枠稼働",
+  "updatedAt": "2026-12-23 00:26 JST",
   "narEarlyResults": {
     "202642122201": {
       "venue": "浦和",

@@ -6,5 +6,6 @@
   "races": [],
   "win5": {},
   "skillPatches": [],
-  "engineVer": "v12.4-neon"
+  "engineVer": "v12.6-neon",
+  "mode": "jra"
 }

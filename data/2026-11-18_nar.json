@@ -213,11 +213,11 @@
       },
       "isGraded": false,
       "m3": 67.3,
-      "coreSyntheticOdds": 1.32,
+      "coreSyntheticOdds": 0.87,
       "coreConnections": [
         [
           8,
-          2
+          6
         ],
         [
           8,
@@ -236,9 +236,10 @@
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
-      "avgCoreWide": 2.7,
-      "maxOverlayRatio": 1.33
+      "strategyProfile": "v12.6_nar_axis_split",
+      "avgCoreWide": 1.85,
+      "maxOverlayRatio": 1.33,
+      "preRank": "Pass"
     },
     {
       "raceId": "202644111802",
@@ -412,11 +413,11 @@
       },
       "isGraded": false,
       "m3": 74.0,
-      "coreSyntheticOdds": 1.32,
+      "coreSyntheticOdds": 1.1,
       "coreConnections": [
         [
           2,
-          8
+          3
         ],
         [
           2,
@@ -434,9 +435,10 @@
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
-      "avgCoreWide": 2.65,
-      "maxOverlayRatio": 1.6
+      "strategyProfile": "v12.6_nar_axis_split",
+      "avgCoreWide": 2.25,
+      "maxOverlayRatio": 1.6,
+      "preRank": "Pass"
     },
     {
       "raceId": "202644111803",
@@ -658,11 +660,11 @@
       },
       "isGraded": false,
       "m3": 62.0,
-      "coreSyntheticOdds": 1.75,
+      "coreSyntheticOdds": 1.38,
       "coreConnections": [
         [
           12,
-          4
+          5
         ],
         [
           12,
@@ -680,9 +682,10 @@
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
-      "avgCoreWide": 3.55,
-      "maxOverlayRatio": 1.4
+      "strategyProfile": "v12.6_nar_axis_split",
+      "avgCoreWide": 2.8,
+      "maxOverlayRatio": 1.4,
+      "preRank": "Pass"
     },
     {
       "raceId": "202644111804",
@@ -956,7 +959,7 @@
       },
       "isGraded": false,
       "m3": 58.5,
-      "coreSyntheticOdds": 0.96,
+      "coreSyntheticOdds": 0.94,
       "coreConnections": [
         [
           2,
@@ -967,8 +970,8 @@
           5
         ],
         [
-          3,
-          5
+          2,
+          6
         ]
       ],
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
@@ -982,9 +985,10 @@
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
-      "avgCoreWide": 3.07,
-      "maxOverlayRatio": 1.33
+      "strategyProfile": "v12.6_nar_axis_split",
+      "avgCoreWide": 2.93,
+      "maxOverlayRatio": 1.33,
+      "preRank": "Pass"
     },
     {
       "raceId": "202644111805",
@@ -1180,11 +1184,11 @@
       },
       "isGraded": false,
       "m3": 67.5,
-      "coreSyntheticOdds": 1.73,
+      "coreSyntheticOdds": 1.17,
       "coreConnections": [
         [
           8,
-          6
+          5
         ],
         [
           8,
@@ -1202,9 +1206,10 @@
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
-      "avgCoreWide": 3.65,
-      "maxOverlayRatio": 1.46
+      "strategyProfile": "v12.6_nar_axis_split",
+      "avgCoreWide": 2.4,
+      "maxOverlayRatio": 1.46,
+      "preRank": "Pass"
     },
     {
       "raceId": "202644111806",
@@ -1508,9 +1513,10 @@
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "avgCoreWide": 2.83,
-      "maxOverlayRatio": 1.87
+      "maxOverlayRatio": 1.87,
+      "preRank": "Pass"
     },
     {
       "raceId": "202644111807",
@@ -1706,15 +1712,15 @@
       },
       "isGraded": false,
       "m3": 67.0,
-      "coreSyntheticOdds": 1.46,
+      "coreSyntheticOdds": 1.2,
       "coreConnections": [
         [
           9,
-          7
+          12
         ],
         [
           9,
-          12
+          6
         ]
       ],
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
@@ -1728,9 +1734,10 @@
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
-      "avgCoreWide": 3.05,
-      "maxOverlayRatio": 1.51
+      "strategyProfile": "v12.6_nar_axis_split",
+      "avgCoreWide": 2.4,
+      "maxOverlayRatio": 1.51,
+      "preRank": "Pass"
     },
     {
       "raceId": "202644111808",
@@ -1951,14 +1958,15 @@
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
       "avgCoreWide": 2.7,
-      "maxOverlayRatio": 1.42
+      "maxOverlayRatio": 1.42,
+      "preRank": "Pass"
     },
     {
       "raceId": "202644111809",
@@ -2210,7 +2218,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "resultStatus": "💤 AI未到達見送り (事前候補:S)",
       "trackCond": "良",
       "scenarioWeights": {
         "s1": 35,
@@ -2219,7 +2227,7 @@
       },
       "isGraded": false,
       "m3": 68.0,
-      "coreSyntheticOdds": 0.86,
+      "coreSyntheticOdds": 0.97,
       "coreConnections": [
         [
           9,
@@ -2230,8 +2238,8 @@
           12
         ],
         [
-          7,
-          12
+          9,
+          8
         ]
       ],
       "actualRoi": 0.0,
@@ -2244,10 +2252,11 @@
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
-      "avgCoreWide": 2.6,
+      "strategyProfile": "v12.6_nar_axis_split",
+      "avgCoreWide": 3.13,
       "maxOverlayRatio": 1.24,
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外"
+      "passReason": "AI未到達のため見送り（事前候補:S）",
+      "preRank": "S"
     },
     {
       "raceId": "202644111810",
@@ -2443,7 +2452,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "resultStatus": "💤 見送りPass (少頭数(7頭)・低配当圧縮(平均W 2.0倍))",
       "trackCond": "良",
       "scenarioWeights": {
         "s1": 35,
@@ -2452,15 +2461,15 @@
       },
       "isGraded": false,
       "m3": 76.0,
-      "coreSyntheticOdds": 1.43,
+      "coreSyntheticOdds": 1.0,
       "coreConnections": [
         [
           1,
-          10
+          12
         ],
         [
           1,
-          12
+          6
         ]
       ],
       "actualRoi": 0.0,
@@ -2473,10 +2482,11 @@
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
-      "avgCoreWide": 3.3,
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
-      "maxOverlayRatio": 1.32
+      "strategyProfile": "v12.6_nar_axis_split",
+      "avgCoreWide": 2.0,
+      "passReason": "少頭数(7頭)・低配当圧縮(平均W 2.0倍)",
+      "maxOverlayRatio": 1.32,
+      "preRank": "Pass"
     },
     {
       "raceId": "202644111811",
@@ -2678,7 +2688,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)",
       "nLead": 5,
       "trackCond": "良",
       "scenarioWeights": {
@@ -2704,7 +2714,7 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:A）",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
@@ -2715,9 +2725,10 @@
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "avgCoreWide": 2.47,
-      "maxOverlayRatio": 1.07
+      "maxOverlayRatio": 1.07,
+      "preRank": "A"
     },
     {
       "raceId": "202644111812",
@@ -2932,7 +2943,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "resultStatus": "💤 AI未到達見送り (事前候補:S)",
       "nLead": 6,
       "trackCond": "良",
       "scenarioWeights": {
@@ -2942,15 +2953,15 @@
       },
       "isGraded": false,
       "m3": 65.5,
-      "coreSyntheticOdds": 1.54,
+      "coreSyntheticOdds": 1.06,
       "coreConnections": [
         [
           3,
-          13
+          11
         ],
         [
           3,
-          9
+          13
         ]
       ],
       "maxEv": 1.06,
@@ -2960,14 +2971,15 @@
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "pivotType": "Pass",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
-      "avgCoreWide": 3.15,
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
-      "maxOverlayRatio": 1.35
+      "avgCoreWide": 2.55,
+      "passReason": "AI未到達のため見送り（事前候補:S）",
+      "maxOverlayRatio": 1.35,
+      "preRank": "S"
     },
     {
       "raceId": "202647111810",
@@ -3153,11 +3165,11 @@
       },
       "isGraded": false,
       "m3": 70.0,
-      "coreSyntheticOdds": 1.43,
+      "coreSyntheticOdds": 0.91,
       "coreConnections": [
         [
           4,
-          3
+          7
         ],
         [
           4,
@@ -3171,14 +3183,15 @@
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
-      "avgCoreWide": 2.9,
-      "maxOverlayRatio": 1.12
+      "avgCoreWide": 2.0,
+      "maxOverlayRatio": 1.12,
+      "preRank": "Pass"
     },
     {
       "raceId": "202647111811",
@@ -3364,15 +3377,15 @@
       },
       "isGraded": false,
       "m3": 74.0,
-      "coreSyntheticOdds": 1.66,
+      "coreSyntheticOdds": 1.04,
       "coreConnections": [
         [
           8,
-          10
+          3
         ],
         [
           8,
-          6
+          10
         ]
       ],
       "maxEv": 1.32,
@@ -3382,14 +3395,15 @@
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
-      "avgCoreWide": 3.45,
-      "maxOverlayRatio": 1.7
+      "avgCoreWide": 2.75,
+      "maxOverlayRatio": 1.7,
+      "preRank": "Pass"
     },
     {
       "raceId": "202647111812",
@@ -3601,7 +3615,7 @@
       },
       "isGraded": false,
       "m3": 50.3,
-      "coreSyntheticOdds": 0.93,
+      "coreSyntheticOdds": 0.98,
       "coreConnections": [
         [
           12,
@@ -3612,8 +3626,8 @@
           2
         ],
         [
-          1,
-          2
+          12,
+          9
         ]
       ],
       "pivotType": "Pass",
@@ -3628,9 +3642,10 @@
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
-      "avgCoreWide": 2.9,
-      "maxOverlayRatio": 1.04
+      "strategyProfile": "v12.6_nar_axis_split",
+      "avgCoreWide": 3.1,
+      "maxOverlayRatio": 1.04,
+      "preRank": "Pass"
     },
     {
       "raceId": "202650111810",
@@ -3852,11 +3867,11 @@
       },
       "isGraded": false,
       "m3": 69.0,
-      "coreSyntheticOdds": 1.68,
+      "coreSyntheticOdds": 1.3,
       "coreConnections": [
         [
           1,
-          7
+          5
         ],
         [
           1,
@@ -3874,9 +3889,10 @@
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
-      "avgCoreWide": 3.4,
-      "maxOverlayRatio": 1.59
+      "strategyProfile": "v12.6_nar_axis_split",
+      "avgCoreWide": 2.65,
+      "maxOverlayRatio": 1.59,
+      "preRank": "Pass"
     },
     {
       "raceId": "202650111811",
@@ -4088,15 +4104,15 @@
       },
       "isGraded": false,
       "m3": 79.1,
-      "coreSyntheticOdds": 1.44,
+      "coreSyntheticOdds": 0.92,
       "coreConnections": [
         [
           8,
-          4
+          7
         ],
         [
           8,
-          12
+          4
         ]
       ],
       "maxEv": 1.04,
@@ -4106,14 +4122,15 @@
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "actualRoi": 0.0,
       "hitTickets": [],
       "evalDone": false,
-      "avgCoreWide": 2.9,
-      "maxOverlayRatio": 1.32
+      "avgCoreWide": 2.2,
+      "maxOverlayRatio": 1.32,
+      "preRank": "Pass"
     },
     {
       "raceId": "202650111812",
@@ -4325,15 +4342,15 @@
       },
       "isGraded": false,
       "m3": 71.8,
-      "coreSyntheticOdds": 1.32,
+      "coreSyntheticOdds": 1.14,
       "coreConnections": [
         [
           8,
-          12
+          3
         ],
         [
           8,
-          7
+          12
         ]
       ],
       "pivotType": "Pass",
@@ -4348,9 +4365,10 @@
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
-      "avgCoreWide": 2.7,
-      "maxOverlayRatio": 1.45
+      "strategyProfile": "v12.6_nar_axis_split",
+      "avgCoreWide": 2.45,
+      "maxOverlayRatio": 1.45,
+      "preRank": "Pass"
     }
   ],
   "updatedAt": "2026-11-18 22:31 JST",
@@ -4371,5 +4389,5 @@
       "trend": "笠松当日実測(3R集計): 1着内枠0回/外枠2回 → 【外枠(6〜8枠)スムーズ先行・外差し優勢】"
     }
   ],
-  "engineVer": "v12.4-neon"
+  "engineVer": "v12.6-neon"
 }

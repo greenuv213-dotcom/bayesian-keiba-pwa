@@ -189,11 +189,11 @@
       "coreConnections": [
         [
           9,
-          6
+          4
         ],
         [
           9,
-          1
+          6
         ]
       ],
       "portfolioRules": {
@@ -203,7 +203,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎9番破綻時は◯4-▲1のCore結線で元返し防衛。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "水沢9R(ダ1600m・重) 実測N_lead=4頭 / 2-Stage融合(wR=0.38, M3=32.8%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全10頭を厳密演算。",
       "actualTop3": [
         {
@@ -297,12 +297,13 @@
       "evalDone": false,
       "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
-      "coreSyntheticOdds": 2.62,
+      "coreSyntheticOdds": 2.44,
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "maxEv": 0.8,
-      "avgCoreWide": 5.25,
-      "maxOverlayRatio": 0.99
+      "avgCoreWide": 4.95,
+      "maxOverlayRatio": 0.99,
+      "preRank": "Pass"
     },
     {
       "raceId": "202636112310",
@@ -491,11 +492,11 @@
       "coreConnections": [
         [
           1,
-          6
+          10
         ],
         [
           1,
-          4
+          6
         ]
       ],
       "portfolioRules": {
@@ -505,7 +506,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎1番破綻時は◯10-▲4のCore結線で元返し防衛。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "水沢10R(ダ1600m・重) 実測N_lead=1頭 / 2-Stage融合(wR=0.38, M3=34.0%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全10頭を厳密演算。",
       "actualTop3": [
         {
@@ -599,12 +600,13 @@
       "evalDone": false,
       "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
-      "coreSyntheticOdds": 2.57,
+      "coreSyntheticOdds": 2.39,
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "maxEv": 0.8,
-      "avgCoreWide": 5.15,
-      "maxOverlayRatio": 0.99
+      "avgCoreWide": 4.85,
+      "maxOverlayRatio": 0.99,
+      "preRank": "Pass"
     },
     {
       "raceId": "202636112311",
@@ -793,7 +795,7 @@
       "coreConnections": [
         [
           5,
-          4
+          7
         ],
         [
           5,
@@ -807,7 +809,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎5番破綻時は◯7-▲8のCore結線で元返し防衛。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "水沢11R(ダ1600m・重) 実測N_lead=5頭 / 2-Stage融合(wR=0.38, M3=32.7%)。3シナリオ混合(S1:25% / S2:35% / S3:40%)で全10頭を厳密演算。",
       "actualTop3": [
         {
@@ -901,12 +903,13 @@
       "evalDone": false,
       "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
-      "coreSyntheticOdds": 2.66,
+      "coreSyntheticOdds": 2.4,
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "maxEv": 0.81,
-      "avgCoreWide": 5.35,
-      "maxOverlayRatio": 1.0
+      "avgCoreWide": 4.8,
+      "maxOverlayRatio": 1.0,
+      "preRank": "Pass"
     },
     {
       "raceId": "202636112312",
@@ -1118,8 +1121,8 @@
           4
         ],
         [
-          8,
-          4
+          10,
+          5
         ]
       ],
       "portfolioRules": {
@@ -1129,7 +1132,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎10番破綻時は◯8-▲4のCore結線で元返し防衛。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "水沢12R(ダ1600m・重) 実測N_lead=3頭 / 2-Stage融合(wR=0.38, M3=30.4%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全11頭を厳密演算。",
       "actualTop3": [
         {
@@ -1221,14 +1224,15 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "resultStatus": "💤 見送りPass (NAR◎オッズ7.3倍が適正軸帯(1.3-6.5)外)",
       "isGraded": true,
       "coreSyntheticOdds": 1.77,
       "maxEv": 0.81,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
-      "avgCoreWide": 5.33,
-      "maxOverlayRatio": 1.0
+      "passReason": "NAR◎オッズ7.3倍が適正軸帯(1.3-6.5)外",
+      "avgCoreWide": 5.37,
+      "maxOverlayRatio": 1.0,
+      "preRank": "Pass"
     },
     {
       "raceId": "202646112309",
@@ -1417,11 +1421,11 @@
       "coreConnections": [
         [
           1,
-          7
+          2
         ],
         [
           1,
-          3
+          7
         ]
       ],
       "portfolioRules": {
@@ -1431,7 +1435,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎1番破綻時は◯2-▲3のCore結線で元返し防衛。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "金沢9R(ダ1600m・重) 実測N_lead=4頭 / 2-Stage融合(wR=0.38, M3=57.3%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全10頭を厳密演算。",
       "actualTop3": [
         {
@@ -1523,14 +1527,15 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "resultStatus": "💤 AI未到達見送り (事前候補:S)",
       "isGraded": true,
-      "coreSyntheticOdds": 2.2,
+      "coreSyntheticOdds": 1.39,
       "pivotType": "Pass",
       "maxEv": 0.81,
-      "avgCoreWide": 4.4,
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
-      "maxOverlayRatio": 1.06
+      "avgCoreWide": 3.3,
+      "passReason": "AI未到達のため見送り（事前候補:S）",
+      "maxOverlayRatio": 1.06,
+      "preRank": "S"
     },
     {
       "raceId": "202646112310",
@@ -1758,8 +1763,8 @@
           4
         ],
         [
-          2,
-          4
+          8,
+          1
         ]
       ],
       "portfolioRules": {
@@ -1769,7 +1774,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎8番破綻時は◯2-▲4のCore結線で元返し防衛。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "金沢10R(ダ1600m・重) 実測N_lead=4頭 / 2-Stage融合(wR=0.38, M3=34.2%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全12頭を厳密演算。",
       "actualTop3": [
         {
@@ -1863,12 +1868,13 @@
       "evalDone": false,
       "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
-      "coreSyntheticOdds": 1.59,
+      "coreSyntheticOdds": 1.53,
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "maxEv": 0.81,
-      "avgCoreWide": 4.93,
-      "maxOverlayRatio": 1.01
+      "avgCoreWide": 4.67,
+      "maxOverlayRatio": 1.01,
+      "preRank": "Pass"
     },
     {
       "raceId": "202655112309",
@@ -2057,11 +2063,11 @@
       "coreConnections": [
         [
           2,
-          3
+          10
         ],
         [
           2,
-          1
+          3
         ]
       ],
       "portfolioRules": {
@@ -2071,7 +2077,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎2番破綻時は◯10-▲1のCore結線で元返し防衛。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "佐賀9R(ダ1600m・良) 実測N_lead=5頭 / 2-Stage融合(wR=0.38, M3=32.2%)。3シナリオ混合(S1:25% / S2:35% / S3:40%)で全10頭を厳密演算。",
       "actualTop3": [
         {
@@ -2165,12 +2171,13 @@
       "evalDone": false,
       "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
-      "coreSyntheticOdds": 2.72,
+      "coreSyntheticOdds": 2.48,
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "maxEv": 0.8,
-      "avgCoreWide": 5.45,
-      "maxOverlayRatio": 1.0
+      "avgCoreWide": 5.05,
+      "maxOverlayRatio": 1.0,
+      "preRank": "Pass"
     },
     {
       "raceId": "202655112310",
@@ -2359,11 +2366,11 @@
       "coreConnections": [
         [
           7,
-          4
+          1
         ],
         [
           7,
-          2
+          4
         ]
       ],
       "portfolioRules": {
@@ -2373,7 +2380,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎7番破綻時は◯1-▲2のCore結線で元返し防衛。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "佐賀10R(ダ1600m・良) 実測N_lead=4頭 / 2-Stage融合(wR=0.38, M3=30.9%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全10頭を厳密演算。",
       "actualTop3": [
         {
@@ -2467,12 +2474,13 @@
       "evalDone": false,
       "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
-      "coreSyntheticOdds": 2.72,
+      "coreSyntheticOdds": 2.58,
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "maxEv": 0.8,
-      "avgCoreWide": 5.45,
-      "maxOverlayRatio": 1.0
+      "avgCoreWide": 5.2,
+      "maxOverlayRatio": 1.0,
+      "preRank": "Pass"
     },
     {
       "raceId": "202655112311",
@@ -2732,8 +2740,8 @@
           9
         ],
         [
-          2,
-          9
+          14,
+          1
         ]
       ],
       "portfolioRules": {
@@ -2743,7 +2751,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎14番破綻時は◯2-▲9のCore結線で元返し防衛。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "佐賀11R(ダ1600m・良) 実測N_lead=3頭 / 2-Stage融合(wR=0.38, M3=24.9%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全14頭を厳密演算。",
       "actualTop3": [
         {
@@ -2837,12 +2845,13 @@
       "evalDone": false,
       "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
-      "coreSyntheticOdds": 2.16,
+      "coreSyntheticOdds": 2.21,
       "maxEv": 0.8,
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
-      "avgCoreWide": 6.53,
-      "maxOverlayRatio": 1.0
+      "avgCoreWide": 6.7,
+      "maxOverlayRatio": 1.0,
+      "preRank": "Pass"
     }
   ],
   "trackBiases": [
@@ -2871,6 +2880,6 @@
       "consistentR": 2
     }
   ],
-  "engineVer": "v12.4-neon",
+  "engineVer": "v12.6-neon",
   "updatedAt": "2026-11-23 22:26 JST"
 }

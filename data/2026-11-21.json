@@ -260,7 +260,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "resultStatus": "💤 AI未到達見送り (事前候補:New)",
       "payouts": {
         "win": [
           {
@@ -327,15 +327,15 @@
       "evalDone": false,
       "isGraded": false,
       "m3": 67.3,
-      "coreSyntheticOdds": 1.61,
+      "coreSyntheticOdds": 1.02,
       "coreConnections": [
         [
           10,
-          16
+          15
         ],
         [
           10,
-          6
+          16
         ]
       ],
       "maxEv": 0.98,
@@ -345,10 +345,12 @@
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
-      "avgCoreWide": 3.3,
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
-      "maxOverlayRatio": 1.38
+      "strategyProfile": "v12.6_jra_box_split",
+      "avgCoreWide": 2.6,
+      "passReason": "AI未到達のため見送り（事前候補:New）",
+      "maxOverlayRatio": 1.38,
+      "mode": "jra",
+      "preRank": "New"
     },
     {
       "raceId": "202608050506",
@@ -488,7 +490,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "resultStatus": "💤 見送りPass (少頭数(7頭)・低配当圧縮(平均W 2.15倍))",
       "payouts": {
         "win": [
           {
@@ -555,11 +557,11 @@
       "evalDone": false,
       "isGraded": false,
       "m3": 67.8,
-      "coreSyntheticOdds": 1.28,
+      "coreSyntheticOdds": 1.07,
       "coreConnections": [
         [
           7,
-          6
+          5
         ],
         [
           7,
@@ -567,7 +569,7 @@
         ]
       ],
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "少頭数(7頭)・低配当圧縮(平均W 2.15倍)",
       "maxEv": 0.82,
       "portfolioRules": {
         "coreRatio": 0.6,
@@ -575,9 +577,11 @@
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
-      "avgCoreWide": 2.6,
-      "maxOverlayRatio": 1.02
+      "strategyProfile": "v12.6_jra_box_split",
+      "avgCoreWide": 2.15,
+      "maxOverlayRatio": 1.02,
+      "mode": "jra",
+      "preRank": "Pass"
     },
     {
       "raceId": "202608050509",
@@ -769,7 +773,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "resultStatus": "💤 見送りPass (◎オッズ10.4倍が上位軸適正帯(1.4-7.0)外)",
       "payouts": {
         "win": [
           {
@@ -859,10 +863,12 @@
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "avgCoreWide": 5.1,
       "maxOverlayRatio": 1.18,
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外"
+      "passReason": "◎オッズ10.4倍が上位軸適正帯(1.4-7.0)外",
+      "mode": "jra",
+      "preRank": "Pass"
     },
     {
       "raceId": "202608050510",
@@ -1177,7 +1183,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)",
       "payouts": {
         "win": [
           {
@@ -1266,10 +1272,12 @@
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "avgCoreWide": 43.87,
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
-      "maxOverlayRatio": 1.14
+      "passReason": "AI未到達のため見送り（事前候補:A）",
+      "maxOverlayRatio": 1.14,
+      "mode": "jra",
+      "preRank": "A"
     },
     {
       "raceId": "202608050511",
@@ -1619,7 +1627,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "resultStatus": "💤 見送りPass (◎オッズ13.3倍が上位軸適正帯(1.4-7.0)外)",
       "payouts": {
         "win": [
           {
@@ -1708,10 +1716,12 @@
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "avgCoreWide": 7.87,
       "maxOverlayRatio": 1.07,
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外"
+      "passReason": "◎オッズ13.3倍が上位軸適正帯(1.4-7.0)外",
+      "mode": "jra",
+      "preRank": "Pass"
     },
     {
       "raceId": "202603030509",
@@ -1994,7 +2004,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "resultStatus": "💤 見送りPass (◎オッズ14.4倍が上位軸適正帯(1.4-7.0)外)",
       "payouts": {
         "win": [
           {
@@ -2083,11 +2093,13 @@
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "pivotType": "Pass",
       "avgCoreWide": 21.77,
       "maxOverlayRatio": 0.99,
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外"
+      "passReason": "◎オッズ14.4倍が上位軸適正帯(1.4-7.0)外",
+      "mode": "jra",
+      "preRank": "Pass"
     },
     {
       "raceId": "202603030510",
@@ -2370,7 +2382,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "resultStatus": "💤 見送りPass (◎オッズ121.5倍が上位軸適正帯(1.4-7.0)外)",
       "payouts": {
         "win": [
           {
@@ -2459,11 +2471,13 @@
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "◎オッズ121.5倍が上位軸適正帯(1.4-7.0)外",
       "avgCoreWide": 16.67,
-      "maxOverlayRatio": 1.02
+      "maxOverlayRatio": 1.02,
+      "mode": "jra",
+      "preRank": "Pass"
     },
     {
       "raceId": "202603030511",
@@ -2804,7 +2818,7 @@
       "investedYen": 0,
       "returnYen": 0,
       "isHit": false,
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "resultStatus": "💤 AI未到達見送り (事前候補:S)",
       "payouts": {
         "win": [
           {
@@ -2893,10 +2907,12 @@
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "avgCoreWide": 14.23,
       "maxOverlayRatio": 1.09,
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外"
+      "passReason": "AI未到達のため見送り（事前候補:S）",
+      "mode": "jra",
+      "preRank": "S"
     }
   ],
   "updatedAt": "2026-11-22 14:41 JST",
@@ -2913,5 +2929,5 @@
       "trend": "福島当日実測(3R集計): 1着内枠1回/外枠2回 → 【内外フラット】"
     }
   ],
-  "engineVer": "v12.4-neon"
+  "engineVer": "v12.6-neon"
 }

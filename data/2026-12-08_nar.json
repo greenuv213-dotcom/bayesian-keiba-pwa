@@ -243,8 +243,8 @@
           10
         ],
         [
-          5,
-          10
+          12,
+          4
         ]
       ],
       "portfolioRules": {
@@ -254,11 +254,11 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "逃5頭激流で10番が差し損ね12-5前残りでも3強配当圧縮で期待値0.85未満のため見送り。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "逃5頭(12,5,2,7,6)の先行激化ハイペース想定。外枠好位の10番・大外12番が主導権、内枠先行勢は消耗戦。",
       "maxEv": 0.97,
-      "coreSyntheticOdds": 0.75,
-      "avgCoreWide": 2.27,
+      "coreSyntheticOdds": 0.88,
+      "avgCoreWide": 2.97,
       "pivotType": "Pass",
       "investedYen": 10000,
       "returnYen": 0,
@@ -356,7 +356,8 @@
         ]
       },
       "resultStatus": "❌ 不的中 回収率0.0%",
-      "maxOverlayRatio": 1.29
+      "maxOverlayRatio": 1.29,
+      "preRank": "A"
     },
     {
       "raceId": "202643120810",
@@ -388,7 +389,7 @@
           "name": "キタサンライザー",
           "style": "逃",
           "weight": "1.11",
-          "f": 72.4,
+          "f": 45.0,
           "fFund": 58.0,
           "q": 76.9,
           "wUsed": 0.6,
@@ -405,7 +406,7 @@
           "name": "ゴールドプレイヤー",
           "style": "差",
           "weight": "8.82",
-          "f": 9.7,
+          "f": 18.0,
           "fFund": 13.5,
           "q": 8.1,
           "wUsed": 0.47,
@@ -422,7 +423,7 @@
           "name": "グランピクニック",
           "style": "差",
           "weight": "14.53",
-          "f": 6.2,
+          "f": 12.7,
           "fFund": 9.5,
           "q": 4.7,
           "wUsed": 0.47,
@@ -439,7 +440,7 @@
           "name": "リトルハバナ",
           "style": "差",
           "weight": "24.04",
-          "f": 3.1,
+          "f": 6.4,
           "fFund": 4.5,
           "q": 2.8,
           "wUsed": 0.47,
@@ -456,7 +457,7 @@
           "name": "ルーラーオブダート",
           "style": "逃",
           "weight": "28.55",
-          "f": 2.6,
+          "f": 5.3,
           "fFund": 4.0,
           "q": 2.3,
           "wUsed": 0.47,
@@ -473,7 +474,7 @@
           "name": "ジャスパージェット",
           "style": "差",
           "weight": "33.66",
-          "f": 2.0,
+          "f": 4.1,
           "fFund": 3.0,
           "q": 1.9,
           "wUsed": 0.47,
@@ -490,7 +491,7 @@
           "name": "ゴッドトレジャー",
           "style": "差",
           "weight": "45.47",
-          "f": 1.5,
+          "f": 3.1,
           "fFund": 2.2,
           "q": 1.4,
           "wUsed": 0.47,
@@ -507,7 +508,7 @@
           "name": "クレフェノー",
           "style": "差",
           "weight": "97.48",
-          "f": 0.7,
+          "f": 1.4,
           "fFund": 1.2,
           "q": 0.6,
           "wUsed": 0.47,
@@ -524,7 +525,7 @@
           "name": "ランドプラネット",
           "style": "差",
           "weight": "146.19",
-          "f": 0.5,
+          "f": 1.0,
           "fFund": 1.0,
           "q": 0.4,
           "wUsed": 0.47,
@@ -541,7 +542,7 @@
           "name": "ツェルニー",
           "style": "差",
           "weight": "208.510",
-          "f": 0.4,
+          "f": 0.8,
           "fFund": 0.8,
           "q": 0.3,
           "wUsed": 0.47,
@@ -558,7 +559,7 @@
           "name": "ジョセフィーナ",
           "style": "追",
           "weight": "273.611",
-          "f": 0.3,
+          "f": 0.6,
           "fFund": 0.7,
           "q": 0.2,
           "wUsed": 0.47,
@@ -575,7 +576,7 @@
           "name": "ブレイヴアウト",
           "style": "追",
           "weight": "295.312",
-          "f": 0.3,
+          "f": 0.6,
           "fFund": 0.6,
           "q": 0.2,
           "wUsed": 0.47,
@@ -592,7 +593,7 @@
           "name": "アナザーメイト",
           "style": "差",
           "weight": "364.913",
-          "f": 0.2,
+          "f": 0.4,
           "fFund": 0.5,
           "q": 0.1,
           "wUsed": 0.47,
@@ -609,7 +610,7 @@
           "name": "ロイヤルザップ",
           "style": "差",
           "weight": "952.914",
-          "f": 0.2,
+          "f": 0.4,
           "fFund": 0.5,
           "q": 0.1,
           "wUsed": 0.47,
@@ -622,15 +623,15 @@
       ],
       "wR": 0.55,
       "hasLiveOdds": true,
-      "m3": 88.3,
+      "m3": 75.7,
       "coreConnections": [
         [
           10,
-          12
+          5
         ],
         [
           10,
-          7
+          12
         ]
       ],
       "portfolioRules": {
@@ -640,11 +641,11 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "10番出遅れ・前崩れ時は5-7ワイドで防衛可能だが、合成1.15倍・EV0.72で見送り。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "標準バイアス・10番単騎逃げ主導(π=55%)/先行粘り(π=30%)/波乱(π=15%)",
-      "maxEv": 0.9,
-      "coreSyntheticOdds": 1.6,
-      "avgCoreWide": 3.3,
+      "maxEv": 1.84,
+      "coreSyntheticOdds": 1.28,
+      "avgCoreWide": 2.9,
       "pivotType": "Pass",
       "passReason": "NAR◎オッズ1.1倍が適正軸帯(1.3-6.5)外",
       "investedYen": 0,
@@ -743,7 +744,8 @@
         ]
       },
       "resultStatus": "💤 見送りPass (NAR◎オッズ1.1倍が適正軸帯(1.3-6.5)外)",
-      "maxOverlayRatio": 1.32
+      "maxOverlayRatio": 2.7,
+      "preRank": "Pass"
     },
     {
       "raceId": "202643120811",
@@ -1013,11 +1015,11 @@
       "coreConnections": [
         [
           10,
-          11
+          12
         ],
         [
           10,
-          3
+          11
         ]
       ],
       "portfolioRules": {
@@ -1027,13 +1029,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎10番破綻時は◯12-▲3の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "船橋11R(ダ1700m・良) 3シナリオ混合(S1:35% / S3:25%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 1.41,
-      "coreSyntheticOdds": 2.04,
-      "avgCoreWide": 4.15,
+      "coreSyntheticOdds": 1.02,
+      "avgCoreWide": 3.0,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:A）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -1124,8 +1126,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 2.05
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)",
+      "maxOverlayRatio": 2.05,
+      "preRank": "A"
     },
     {
       "raceId": "202643120812",
@@ -1413,18 +1416,19 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "11番7着級凡走でEV低下。12・13番の先行粘り込みと14番の差し台頭が本線も合成妙味不足で見送り。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "先行2頭のスロー〜ミドル戦（船橋1700m標準バイアス）",
       "maxEv": 0.96,
       "coreSyntheticOdds": 0.85,
       "avgCoreWide": 2.7,
       "pivotType": "Pass",
       "investedYen": 10000,
-      "returnYen": 5460,
-      "actualRoi": 54.6,
+      "returnYen": 10080,
+      "actualRoi": 100.8,
       "isHit": true,
       "hitTickets": [
-        "ワイド 11-13 (◎-☆ 3点Core) (5,460円)"
+        "ワイド 11-13 (◎-☆ NAR軸Core) (5,460円)",
+        "馬連 11-13 (◎-☆ NAR軸流し) (4,620円)"
       ],
       "evalDone": true,
       "usedModel": "gemini-4-hydrogen(MEDIUM)",
@@ -1516,8 +1520,9 @@
           }
         ]
       },
-      "resultStatus": "🎯 的中 払戻5,460円 (回収率54.6% / -4,540円)",
-      "maxOverlayRatio": 1.25
+      "resultStatus": "🎯 的中 払戻10,080円 (回収率100.8% / +80円)",
+      "maxOverlayRatio": 1.25,
+      "preRank": "A"
     }
   ],
   "trackBiases": [
@@ -1528,7 +1533,7 @@
       "consistentR": 4
     }
   ],
-  "engineVer": "v12.4-neon",
+  "engineVer": "v12.6-neon",
   "aiPlan": "JRA:plan2_neon(v12.3 ROI最大化) ／ NAR:無料枠稼働",
   "updatedAt": "2026-12-09 01:07 JST",
   "multiLeg": {

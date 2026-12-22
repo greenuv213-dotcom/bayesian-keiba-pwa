@@ -239,13 +239,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯11-▲2の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "中京1R(ダ1800m・良) 3シナリオ混合(S1:35% / S3:25%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.99,
       "coreSyntheticOdds": 0.88,
       "avgCoreWide": 3.1,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:A）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -383,8 +383,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.36
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)",
+      "maxOverlayRatio": 1.36,
+      "preRank": "A"
     },
     {
       "raceId": "202607040202",
@@ -641,13 +642,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎8番破綻時は◯10-▲11の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "中京2R(ダ1200m・良) 3シナリオ混合(S1:25% / S3:40%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.84,
       "coreSyntheticOdds": 1.19,
       "avgCoreWide": 3.6,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:S）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -785,8 +786,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.05
+      "resultStatus": "💤 AI未到達見送り (事前候補:S)",
+      "maxOverlayRatio": 1.05,
+      "preRank": "S"
     },
     {
       "raceId": "202607040203",
@@ -1027,13 +1029,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎7番破綻時は◯8-▲10の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "中京3R(ダ1800m・良) 3シナリオ混合(S1:35% / S3:25%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.79,
       "coreSyntheticOdds": 1.26,
       "avgCoreWide": 3.9,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:A）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -1171,8 +1173,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.01
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)",
+      "maxOverlayRatio": 1.01,
+      "preRank": "A"
     },
     {
       "raceId": "202607040204",
@@ -1534,13 +1537,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎13番破綻時は◯17-▲2の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "中京4R(芝1200m・良) 3シナリオ混合(S1:25% / S3:40%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.86,
       "coreSyntheticOdds": 2.42,
       "avgCoreWide": 8.5,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:A）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -1678,8 +1681,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.1
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)",
+      "maxOverlayRatio": 1.1,
+      "preRank": "A"
     },
     {
       "raceId": "202607040205",
@@ -1864,7 +1868,7 @@
       "coreConnections": [
         [
           2,
-          5
+          9
         ],
         [
           2,
@@ -1878,13 +1882,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎2番破綻時は◯9-▲6の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "中京5R(芝1600m・良) 3シナリオ混合(S1:50% / S3:15%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.84,
-      "coreSyntheticOdds": 1.66,
-      "avgCoreWide": 3.45,
+      "coreSyntheticOdds": 1.2,
+      "avgCoreWide": 2.45,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:New）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -2013,8 +2017,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.08
+      "resultStatus": "💤 AI未到達見送り (事前候補:New)",
+      "maxOverlayRatio": 1.08,
+      "preRank": "New"
     },
     {
       "raceId": "202607040206",
@@ -2288,13 +2293,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎11番破綻時は◯7-▲9の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "中京6R(ダ1400m・良) 3シナリオ混合(S1:25% / S3:40%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.74,
       "coreSyntheticOdds": 1.41,
       "avgCoreWide": 4.73,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:A）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -2432,8 +2437,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 0.92
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)",
+      "maxOverlayRatio": 0.92,
+      "preRank": "A"
     },
     {
       "raceId": "202607040207",
@@ -2758,13 +2764,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎15番破綻時は◯5-▲2の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "中京7R(芝1600m・重) 3シナリオ混合(S1:25% / S3:40%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.83,
       "coreSyntheticOdds": 2.25,
       "avgCoreWide": 8.2,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:S）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -2903,8 +2909,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.04
+      "resultStatus": "💤 AI未到達見送り (事前候補:S)",
+      "maxOverlayRatio": 1.04,
+      "preRank": "S"
     },
     {
       "raceId": "202607040208",
@@ -3144,13 +3151,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎5番破綻時は◯7-▲6の防衛線カバー。 期待値(EV)重視設計。 妙味の薄い危険視3番は割引。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "中京8R(ダ1800m・重) 3シナリオ混合(S1:50% / S3:15%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 1.17,
       "coreSyntheticOdds": 1.01,
       "avgCoreWide": 3.53,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:S）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -3289,8 +3296,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.68
+      "resultStatus": "💤 AI未到達見送り (事前候補:S)",
+      "maxOverlayRatio": 1.68,
+      "preRank": "S"
     },
     {
       "raceId": "202607040209",
@@ -3648,13 +3656,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎6番破綻時は◯8-▲18の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "中京9R(芝2200m・重) 3シナリオ混合(S1:25% / S3:40%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.77,
       "coreSyntheticOdds": 2.24,
       "avgCoreWide": 7.03,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:A）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -3792,8 +3800,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 0.97
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)",
+      "maxOverlayRatio": 0.97,
+      "preRank": "A"
     },
     {
       "raceId": "202607040210",
@@ -4049,13 +4058,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎9番破綻時は◯11-▲4の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "中京10R(芝1600m・良) 3シナリオ混合(S1:35% / S3:25%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 1.02,
       "coreSyntheticOdds": 1.53,
       "avgCoreWide": 4.7,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:A）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -4193,8 +4202,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.33
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)",
+      "maxOverlayRatio": 1.33,
+      "preRank": "A"
     },
     {
       "raceId": "202607040211",
@@ -4519,7 +4529,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎11番破綻時は◯13-▲12の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "中京11R(ダ1800m・良) 3シナリオ混合(S1:25% / S3:40%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.84,
       "coreSyntheticOdds": 1.08,
@@ -4578,7 +4588,7 @@
         "12-16": 27.5,
         "13-16": 22.6
       },
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:S）",
       "actualTop3": [
         {
           "rank": "1",
@@ -4602,8 +4612,9 @@
         "umatan": [],
         "sanrenpuku": []
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.1
+      "resultStatus": "💤 AI未到達見送り (事前候補:S)",
+      "maxOverlayRatio": 1.1,
+      "preRank": "S"
     },
     {
       "raceId": "202607040212",
@@ -4928,13 +4939,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎16番破綻時は◯12-▲8の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "中京12R(ダ1400m・重) 3シナリオ混合(S1:25% / S3:40%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.81,
       "coreSyntheticOdds": 2.13,
       "avgCoreWide": 7.13,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:S）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -5073,8 +5084,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.02
+      "resultStatus": "💤 AI未到達見送り (事前候補:S)",
+      "maxOverlayRatio": 1.02,
+      "preRank": "S"
     },
     {
       "raceId": "202606050201",
@@ -5399,13 +5411,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎10番破綻時は◯5-▲11の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "中山1R(ダ1200m・良) 3シナリオ混合(S1:35% / S3:25%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.78,
       "coreSyntheticOdds": 1.17,
       "avgCoreWide": 3.97,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:S）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -5543,8 +5555,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.01
+      "resultStatus": "💤 AI未到達見送り (事前候補:S)",
+      "maxOverlayRatio": 1.01,
+      "preRank": "S"
     },
     {
       "raceId": "202606050202",
@@ -5835,13 +5848,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎6番破綻時は◯14-▲9の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "中山2R(ダ1800m・良) 3シナリオ混合(S1:50% / S3:15%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.86,
       "coreSyntheticOdds": 1.52,
       "avgCoreWide": 5.33,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:S）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -5979,8 +5992,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.1
+      "resultStatus": "💤 AI未到達見送り (事前候補:S)",
+      "maxOverlayRatio": 1.1,
+      "preRank": "S"
     },
     {
       "raceId": "202606050203",
@@ -6250,11 +6264,11 @@
       "coreConnections": [
         [
           2,
-          6
+          12
         ],
         [
           2,
-          9
+          6
         ]
       ],
       "portfolioRules": {
@@ -6264,13 +6278,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎2番破綻時は◯12-▲9の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "中山3R(芝1800m・良) 3シナリオ混合(S1:30% / S3:35%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 1.21,
-      "coreSyntheticOdds": 1.87,
-      "avgCoreWide": 4.6,
+      "coreSyntheticOdds": 1.35,
+      "avgCoreWide": 4.15,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "◎オッズ1.3倍が上位軸適正帯(1.4-7.0)外",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -6408,8 +6422,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.83
+      "resultStatus": "💤 見送りPass (◎オッズ1.3倍が上位軸適正帯(1.4-7.0)外)",
+      "maxOverlayRatio": 1.83,
+      "preRank": "Pass"
     },
     {
       "raceId": "202606050205",
@@ -6666,13 +6681,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎3番破綻時は◯6-▲11の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "中山5R(芝1200m・良) 3シナリオ混合(S1:50% / S3:15%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.89,
       "coreSyntheticOdds": 1.25,
       "avgCoreWide": 4.23,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:New）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -6810,8 +6825,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.12
+      "resultStatus": "💤 AI未到達見送り (事前候補:New)",
+      "maxOverlayRatio": 1.12,
+      "preRank": "New"
     },
     {
       "raceId": "202606050206",
@@ -7014,11 +7030,11 @@
       "coreConnections": [
         [
           8,
-          9
+          6
         ],
         [
           8,
-          2
+          9
         ]
       ],
       "portfolioRules": {
@@ -7028,13 +7044,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎8番破綻時は◯6-▲2の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "中山6R(ダ1200m・良) 3シナリオ混合(S1:50% / S3:15%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 1.05,
-      "coreSyntheticOdds": 2.16,
-      "avgCoreWide": 6.15,
+      "coreSyntheticOdds": 2.1,
+      "avgCoreWide": 6.1,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:New）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -7172,8 +7188,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.53
+      "resultStatus": "💤 AI未到達見送り (事前候補:New)",
+      "maxOverlayRatio": 1.53,
+      "preRank": "New"
     },
     {
       "raceId": "202606050207",
@@ -7357,13 +7374,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎5番破綻時は◯6-▲2の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "中山7R(芝2500m・良) 3シナリオ混合(S1:50% / S3:15%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.86,
       "coreSyntheticOdds": 1.47,
       "avgCoreWide": 2.95,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:S）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -7484,8 +7501,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.1
+      "resultStatus": "💤 AI未到達見送り (事前候補:S)",
+      "maxOverlayRatio": 1.1,
+      "preRank": "S"
     },
     {
       "raceId": "202606050208",
@@ -7811,13 +7829,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎13番破綻時は◯6-▲3の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "中山8R(ダ1200m・良) 3シナリオ混合(S1:30% / S3:35%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.89,
       "coreSyntheticOdds": 1.79,
       "avgCoreWide": 6.67,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:S）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -7956,8 +7974,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.15
+      "resultStatus": "💤 AI未到達見送り (事前候補:S)",
+      "maxOverlayRatio": 1.15,
+      "preRank": "S"
     },
     {
       "raceId": "202606050209",
@@ -8247,13 +8266,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎9番破綻時は◯7-▲8の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "中山9R(芝1200m・良) 3シナリオ混合(S1:35% / S3:25%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.86,
       "coreSyntheticOdds": 1.32,
       "avgCoreWide": 5.47,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:A）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -8391,8 +8410,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.12
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)",
+      "maxOverlayRatio": 1.12,
+      "preRank": "A"
     },
     {
       "raceId": "202606050210",
@@ -8719,13 +8739,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎16番破綻時は◯10-▲9の防衛線カバー。 期待値(EV)重視設計。 妙味の薄い危険視3番は割引。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "中山10R(ダ1800m・良) 3シナリオ混合(S1:35% / S3:25%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.88,
       "coreSyntheticOdds": 2.11,
       "avgCoreWide": 6.67,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:A）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -8863,8 +8883,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.09
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)",
+      "maxOverlayRatio": 1.09,
+      "preRank": "A"
     },
     {
       "raceId": "202606050211",
@@ -9192,13 +9213,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯1-▲5の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "中山11R(芝1200m・良) 3シナリオ混合(S1:50% / S3:15%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.81,
       "coreSyntheticOdds": 2.08,
       "avgCoreWide": 6.93,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:A）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -9336,8 +9357,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.01
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)",
+      "maxOverlayRatio": 1.01,
+      "preRank": "A"
     },
     {
       "raceId": "202606050212",
@@ -9645,7 +9667,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎③が内枠で包まれ崩れても◯⑪-▲⑤のワイド結線で防衛可。M3=53%で3連複Alphaも許可。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "良馬場15頭で標準ペース。先行力と対戦比較優位の③と外枠大型⑪の2軸が強力。内枠差しの①や急落馬は過小人気で割引、EV優位でS勝負。",
       "maxEv": 1.02,
       "coreSyntheticOdds": 1.28,
@@ -9798,7 +9820,8 @@
         ]
       },
       "resultStatus": "🎯 的中 払戻10,180円 (回収率101.8% / +180円)",
-      "maxOverlayRatio": 1.32
+      "maxOverlayRatio": 1.32,
+      "preRank": "S"
     },
     {
       "raceId": "202609050201",
@@ -10018,11 +10041,11 @@
       "coreConnections": [
         [
           6,
-          3
+          7
         ],
         [
           6,
-          8
+          3
         ]
       ],
       "portfolioRules": {
@@ -10032,13 +10055,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎6番破綻時は◯7-▲3の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "阪神1R(ダ1800m・良) 3シナリオ混合(S1:50% / S3:15%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 1.09,
-      "coreSyntheticOdds": 1.82,
-      "avgCoreWide": 3.75,
+      "coreSyntheticOdds": 1.33,
+      "avgCoreWide": 3.15,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:S）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -10176,8 +10199,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.53
+      "resultStatus": "💤 AI未到達見送り (事前候補:S)",
+      "maxOverlayRatio": 1.53,
+      "preRank": "S"
     },
     {
       "raceId": "202609050202",
@@ -10434,13 +10458,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎10番破綻時は◯7-▲8の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "阪神2R(ダ1200m・良) 3シナリオ混合(S1:25% / S3:40%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.84,
       "coreSyntheticOdds": 1.01,
       "avgCoreWide": 3.3,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:S）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -10578,8 +10602,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.1
+      "resultStatus": "💤 AI未到達見送り (事前候補:S)",
+      "maxOverlayRatio": 1.1,
+      "preRank": "S"
     },
     {
       "raceId": "202609050203",
@@ -10903,13 +10928,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎16番破綻時は◯14-▲15の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "阪神3R(芝1400m・良) 3シナリオ混合(S1:25% / S3:40%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.81,
       "coreSyntheticOdds": 1.99,
       "avgCoreWide": 6.47,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:A）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -11047,8 +11072,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.01
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)",
+      "maxOverlayRatio": 1.01,
+      "preRank": "A"
     },
     {
       "raceId": "202609050204",
@@ -11288,13 +11314,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎10番破綻時は◯7-▲6の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "阪神4R(芝2000m・良) 3シナリオ混合(S1:50% / S3:15%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.79,
       "coreSyntheticOdds": 1.33,
       "avgCoreWide": 4.17,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:S）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -11432,8 +11458,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 0.97
+      "resultStatus": "💤 AI未到達見送り (事前候補:S)",
+      "maxOverlayRatio": 0.97,
+      "preRank": "S"
     },
     {
       "raceId": "202609050205",
@@ -11673,13 +11700,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎5番破綻時は◯3-▲2の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "阪神5R(芝1600m・良) 3シナリオ混合(S1:50% / S3:15%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.82,
       "coreSyntheticOdds": 1.29,
       "avgCoreWide": 4.03,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:New）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -11817,8 +11844,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.04
+      "resultStatus": "💤 AI未到達見送り (事前候補:New)",
+      "maxOverlayRatio": 1.04,
+      "preRank": "New"
     },
     {
       "raceId": "202609050206",
@@ -12076,13 +12104,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎10番破綻時は◯12-▲9の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "阪神6R(ダ1800m・良) 3シナリオ混合(S1:50% / S3:15%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.79,
       "coreSyntheticOdds": 1.58,
       "avgCoreWide": 4.9,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:New）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -12220,8 +12248,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 0.99
+      "resultStatus": "💤 AI未到達見送り (事前候補:New)",
+      "maxOverlayRatio": 0.99,
+      "preRank": "New"
     },
     {
       "raceId": "202609050207",
@@ -12373,11 +12402,11 @@
       "coreConnections": [
         [
           4,
-          2
+          3
         ],
         [
           4,
-          1
+          2
         ]
       ],
       "portfolioRules": {
@@ -12387,13 +12416,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯3-▲2の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "阪神7R(ダ1200m・良) 3シナリオ混合(S1:25% / S3:40%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 1.54,
-      "coreSyntheticOdds": 1.13,
-      "avgCoreWide": 2.55,
+      "coreSyntheticOdds": 0.99,
+      "avgCoreWide": 2.4,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "少頭数(7頭)・低配当圧縮(平均W 2.4倍)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -12446,8 +12475,9 @@
         "umatan": [],
         "sanrenpuku": []
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 2.32
+      "resultStatus": "💤 見送りPass (少頭数(7頭)・低配当圧縮(平均W 2.4倍))",
+      "maxOverlayRatio": 2.32,
+      "preRank": "Pass"
     },
     {
       "raceId": "202609050208",
@@ -12703,13 +12733,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯12-▲10の防衛線カバー。 期待値(EV)重視設計。 妙味の薄い危険視1番は割引。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "阪神8R(ダ1800m・良) 3シナリオ混合(S1:35% / S3:25%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 1.02,
       "coreSyntheticOdds": 1.66,
       "avgCoreWide": 5.5,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:S）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -12848,8 +12878,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.37
+      "resultStatus": "💤 AI未到達見送り (事前候補:S)",
+      "maxOverlayRatio": 1.37,
+      "preRank": "S"
     },
     {
       "raceId": "202609050209",
@@ -13020,7 +13051,7 @@
       "coreConnections": [
         [
           2,
-          1
+          6
         ],
         [
           2,
@@ -13034,13 +13065,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎2番破綻時は◯6-▲8の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "阪神9R(芝1800m・重) 3シナリオ混合(S1:35% / S3:25%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.99,
-      "coreSyntheticOdds": 1.34,
-      "avgCoreWide": 2.7,
+      "coreSyntheticOdds": 0.98,
+      "avgCoreWide": 2.05,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "少頭数(8頭)・低配当圧縮(平均W 2.05倍)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -13162,8 +13193,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.33
+      "resultStatus": "💤 見送りPass (少頭数(8頭)・低配当圧縮(平均W 2.05倍))",
+      "maxOverlayRatio": 1.33,
+      "preRank": "Pass"
     },
     {
       "raceId": "202609050210",
@@ -13367,11 +13399,11 @@
       "coreConnections": [
         [
           6,
-          2
+          10
         ],
         [
           6,
-          8
+          2
         ]
       ],
       "portfolioRules": {
@@ -13381,13 +13413,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎6番破綻時は◯10-▲2の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "阪神10R(芝1800m・重) 3シナリオ混合(S1:50% / S3:15%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 1.06,
-      "coreSyntheticOdds": 1.75,
-      "avgCoreWide": 3.5,
+      "coreSyntheticOdds": 1.58,
+      "avgCoreWide": 3.2,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:S）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -13525,8 +13557,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.46
+      "resultStatus": "💤 AI未到達見送り (事前候補:S)",
+      "maxOverlayRatio": 1.46,
+      "preRank": "S"
     },
     {
       "raceId": "202609050211",
@@ -13850,13 +13883,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎6番破綻時は◯9-▲11の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "阪神11R(ダ1200m・良) 3シナリオ混合(S1:25% / S3:40%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.89,
       "coreSyntheticOdds": 2.16,
       "avgCoreWide": 6.83,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:A）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -13994,8 +14027,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.09
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)",
+      "maxOverlayRatio": 1.09,
+      "preRank": "A"
     },
     {
       "raceId": "202609050212",
@@ -14338,13 +14372,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎2番破綻時は◯11-▲10の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "阪神12R(芝1400m・良) 3シナリオ混合(S1:35% / S3:25%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.84,
       "coreSyntheticOdds": 2.76,
       "avgCoreWide": 10.0,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:A）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -14483,8 +14517,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.05
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)",
+      "maxOverlayRatio": 1.05,
+      "preRank": "A"
     }
   ],
   "trackBiases": [
@@ -14507,7 +14542,7 @@
       "consistentR": 6
     }
   ],
-  "engineVer": "v12.4-neon",
+  "engineVer": "v12.6-neon",
   "aiPlan": "JRA:v12.4 Neon統一 ／ NAR:無料枠稼働",
   "updatedAt": "2026-12-11 05:29 JST",
   "multiLeg": {
@@ -14532,7 +14567,7 @@
           {
             "num": 16,
             "name": "チャーリー",
-            "f": 15.9,
+            "f": 23.8,
             "fFund": 6.6,
             "q": 20.2,
             "odds": 4.2,
@@ -14541,7 +14576,7 @@
           {
             "num": 10,
             "name": "リアライズグリント",
-            "f": 12.6,
+            "f": 18.9,
             "fFund": 8.1,
             "q": 11.6,
             "odds": 7.0,
@@ -14550,7 +14585,7 @@
           {
             "num": 9,
             "name": "エアトベーレ",
-            "f": 11.4,
+            "f": 17.1,
             "fFund": 6.0,
             "q": 13.5,
             "odds": 6.1,
@@ -14559,7 +14594,7 @@
           {
             "num": 11,
             "name": "ラオラシオン",
-            "f": 8.1,
+            "f": 12.1,
             "fFund": 6.0,
             "q": 8.0,
             "odds": 9.9,
@@ -14568,7 +14603,7 @@
           {
             "num": 13,
             "name": "チギリ",
-            "f": 6.8,
+            "f": 10.2,
             "fFund": 6.1,
             "q": 6.0,
             "odds": 12.9,
@@ -14577,7 +14612,7 @@
           {
             "num": 14,
             "name": "メイショウシナノ",
-            "f": 6.2,
+            "f": 9.3,
             "fFund": 7.3,
             "q": 4.3,
             "odds": 17.6,
@@ -14586,7 +14621,7 @@
           {
             "num": 7,
             "name": "ブルータス",
-            "f": 5.7,
+            "f": 8.5,
             "fFund": 6.0,
             "q": 4.6,
             "odds": 16.5,
@@ -14638,7 +14673,7 @@
           {
             "num": 9,
             "name": "イージーライダー",
-            "f": 22.8,
+            "f": 27.8,
             "fFund": 9.0,
             "q": 32.9,
             "odds": 2.6,
@@ -14647,7 +14682,7 @@
           {
             "num": 11,
             "name": "ストップザタイム",
-            "f": 14.1,
+            "f": 17.2,
             "fFund": 8.6,
             "q": 16.6,
             "odds": 4.9,
@@ -14656,7 +14691,7 @@
           {
             "num": 4,
             "name": "アンダーザライト",
-            "f": 12.0,
+            "f": 14.7,
             "fFund": 10.0,
             "q": 11.1,
             "odds": 7.1,
@@ -14665,7 +14700,7 @@
           {
             "num": 10,
             "name": "ミッキースターダム",
-            "f": 10.4,
+            "f": 12.7,
             "fFund": 11.3,
             "q": 7.8,
             "odds": 9.8,
@@ -14674,7 +14709,7 @@
           {
             "num": 5,
             "name": "デイジー",
-            "f": 8.7,
+            "f": 10.6,
             "fFund": 10.2,
             "q": 6.6,
             "odds": 11.5,
@@ -14683,7 +14718,7 @@
           {
             "num": 3,
             "name": "クールデイトナ",
-            "f": 7.6,
+            "f": 9.3,
             "fFund": 8.4,
             "q": 6.5,
             "odds": 11.7,
@@ -14692,7 +14727,7 @@
           {
             "num": 6,
             "name": "キスアンドクライ",
-            "f": 6.3,
+            "f": 7.7,
             "fFund": 8.2,
             "q": 5.0,
             "odds": 14.9,
@@ -14744,7 +14779,7 @@
           {
             "num": 6,
             "name": "ファムエレガンテ",
-            "f": 13.0,
+            "f": 19.3,
             "fFund": 7.0,
             "q": 15.2,
             "odds": 5.5,
@@ -14753,7 +14788,7 @@
           {
             "num": 9,
             "name": "ジョーメッドヴィン",
-            "f": 12.3,
+            "f": 18.3,
             "fFund": 8.1,
             "q": 12.1,
             "odds": 6.8,
@@ -14762,7 +14797,7 @@
           {
             "num": 11,
             "name": "ショウナンアビアス",
-            "f": 10.8,
+            "f": 16.1,
             "fFund": 8.1,
             "q": 9.9,
             "odds": 8.2,
@@ -14771,7 +14806,7 @@
           {
             "num": 16,
             "name": "マニバドラ",
-            "f": 9.1,
+            "f": 13.5,
             "fFund": 7.0,
             "q": 8.8,
             "odds": 9.1,
@@ -14780,7 +14815,7 @@
           {
             "num": 8,
             "name": "エンヤラヴフェイス",
-            "f": 7.7,
+            "f": 11.5,
             "fFund": 6.0,
             "q": 8.0,
             "odds": 10.0,
@@ -14789,7 +14824,7 @@
           {
             "num": 12,
             "name": "ポールセン",
-            "f": 7.7,
+            "f": 11.5,
             "fFund": 5.7,
             "q": 8.2,
             "odds": 9.7,
@@ -14798,7 +14833,7 @@
           {
             "num": 3,
             "name": "メイショウホウレン",
-            "f": 6.6,
+            "f": 9.8,
             "fFund": 6.0,
             "q": 12.9,
             "odds": 6.4,
@@ -14850,7 +14885,7 @@
           {
             "num": 4,
             "name": "レッドエヴァンス",
-            "f": 14.0,
+            "f": 19.8,
             "fFund": 6.8,
             "q": 17.8,
             "odds": 4.7,
@@ -14859,7 +14894,7 @@
           {
             "num": 1,
             "name": "ロードフォアエース",
-            "f": 11.1,
+            "f": 15.7,
             "fFund": 6.7,
             "q": 12.8,
             "odds": 6.4,
@@ -14868,7 +14903,7 @@
           {
             "num": 5,
             "name": "ヒシアイラ",
-            "f": 10.4,
+            "f": 14.7,
             "fFund": 7.4,
             "q": 10.3,
             "odds": 7.8,
@@ -14877,7 +14912,7 @@
           {
             "num": 10,
             "name": "ロジケープ",
-            "f": 9.9,
+            "f": 14.0,
             "fFund": 6.2,
             "q": 11.6,
             "odds": 7.0,
@@ -14886,7 +14921,7 @@
           {
             "num": 2,
             "name": "カンシン",
-            "f": 9.4,
+            "f": 13.3,
             "fFund": 6.2,
             "q": 10.8,
             "odds": 7.5,
@@ -14895,7 +14930,7 @@
           {
             "num": 12,
             "name": "メイショウヨゾラ",
-            "f": 8.7,
+            "f": 12.3,
             "fFund": 6.7,
             "q": 8.7,
             "odds": 9.1,
@@ -14904,7 +14939,7 @@
           {
             "num": 7,
             "name": "カウスリップ",
-            "f": 7.3,
+            "f": 10.3,
             "fFund": 6.8,
             "q": 6.5,
             "odds": 11.9,
@@ -14956,7 +14991,7 @@
           {
             "num": 11,
             "name": "ミッキーファイト",
-            "f": 26.0,
+            "f": 32.9,
             "fFund": 6.8,
             "q": 40.8,
             "odds": 2.1,
@@ -14965,7 +15000,7 @@
           {
             "num": 13,
             "name": "ダブルハートボンド",
-            "f": 14.7,
+            "f": 18.6,
             "fFund": 8.3,
             "q": 13.9,
             "odds": 5.7,
@@ -14974,7 +15009,7 @@
           {
             "num": 5,
             "name": "シルバーレシオ",
-            "f": 10.7,
+            "f": 13.5,
             "fFund": 6.0,
             "q": 11.8,
             "odds": 6.6,
@@ -14983,7 +15018,7 @@
           {
             "num": 12,
             "name": "ウィルソンテソーロ",
-            "f": 10.3,
+            "f": 13.0,
             "fFund": 7.2,
             "q": 9.4,
             "odds": 8.2,
@@ -14992,7 +15027,7 @@
           {
             "num": 10,
             "name": "ロードクロンヌ",
-            "f": 6.7,
+            "f": 8.5,
             "fFund": 5.2,
             "q": 6.6,
             "odds": 11.3,
@@ -15001,7 +15036,7 @@
           {
             "num": 8,
             "name": "ペリエール",
-            "f": 5.4,
+            "f": 6.8,
             "fFund": 6.8,
             "q": 3.6,
             "odds": 19.9,
@@ -15010,7 +15045,7 @@
           {
             "num": 4,
             "name": "パイロマンサー",
-            "f": 5.2,
+            "f": 6.6,
             "fFund": 7.2,
             "q": 3.0,
             "odds": 23.9,

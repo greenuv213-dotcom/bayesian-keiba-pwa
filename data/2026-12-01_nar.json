@@ -13,7 +13,7 @@
       "postTime": "18:55",
       "isNew": false,
       "isGraded": false,
-      "rank": "S",
+      "rank": "Pending",
       "skill": "app-bayesian-nar",
       "predicted": true,
       "aiPredicted": false,
@@ -215,8 +215,8 @@
           6
         ],
         [
-          4,
-          6
+          5,
+          9
         ]
       ],
       "portfolioRules": {
@@ -226,19 +226,21 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎5番破綻時は◯4-▲6の防衛線カバー。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "大井9R(ダ1200m・良) 実測N_lead=1頭 / 2-Stage融合(wR=0.66, M3=73.8%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全11頭を厳密演算。",
       "maxEv": 2.04,
-      "coreSyntheticOdds": 0.92,
-      "avgCoreWide": 3.4,
-      "pivotType": "Pass",
+      "coreSyntheticOdds": 0.87,
+      "avgCoreWide": 3.1,
+      "pivotType": "Pending",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "maxOverlayRatio": 2.79
+      "maxOverlayRatio": 2.79,
+      "preRank": "A",
+      "passReason": "AI本推論待機中（事前候補:A・AI完了後にS/A確定）"
     },
     {
       "raceId": "202644120110",
@@ -251,7 +253,7 @@
       "postTime": "19:30",
       "isNew": false,
       "isGraded": false,
-      "rank": "S",
+      "rank": "Pending",
       "skill": "app-bayesian-nar",
       "predicted": true,
       "aiPredicted": false,
@@ -533,8 +535,8 @@
           5
         ],
         [
-          1,
-          5
+          11,
+          7
         ]
       ],
       "portfolioRules": {
@@ -544,19 +546,21 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎11番破綻時は◯1-▲5の防衛線カバー。 危険視3番は単騎楽逃げ時のみ復活。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "大井10R(ダ1800m・良) 実測N_lead=7頭 / 2-Stage融合(wR=0.66, M3=52.2%)。3シナリオ混合(S1:25% / S2:35% / S3:40%)で全16頭を厳密演算。",
       "maxEv": 1.08,
-      "coreSyntheticOdds": 0.92,
-      "avgCoreWide": 3.07,
-      "pivotType": "Pass",
+      "coreSyntheticOdds": 1.07,
+      "avgCoreWide": 4.07,
+      "pivotType": "Pending",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "maxOverlayRatio": 1.4
+      "maxOverlayRatio": 1.4,
+      "preRank": "S",
+      "passReason": "AI本推論待機中（事前候補:S・AI完了後にS/A確定）"
     },
     {
       "raceId": "202644120111",
@@ -569,7 +573,7 @@
       "postTime": "20:10",
       "isNew": false,
       "isGraded": false,
-      "rank": "A",
+      "rank": "Pending",
       "skill": "app-bayesian-nar",
       "predicted": true,
       "aiPredicted": false,
@@ -771,8 +775,8 @@
           8
         ],
         [
-          10,
-          8
+          4,
+          3
         ]
       ],
       "portfolioRules": {
@@ -782,19 +786,21 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯10-▲8の防衛線カバー。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "大井11R(ダ1600m・良) 実測N_lead=4頭 / 2-Stage融合(wR=0.66, M3=61.0%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全11頭を厳密演算。",
       "maxEv": 0.95,
-      "coreSyntheticOdds": 0.83,
-      "avgCoreWide": 2.53,
-      "pivotType": "Pass",
+      "coreSyntheticOdds": 0.9,
+      "avgCoreWide": 2.9,
+      "pivotType": "Pending",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "maxOverlayRatio": 1.24
+      "maxOverlayRatio": 1.24,
+      "preRank": "A",
+      "passReason": "AI本推論待機中（事前候補:A・AI完了後にS/A確定）"
     },
     {
       "raceId": "202644120112",
@@ -1018,11 +1024,11 @@
       "coreConnections": [
         [
           1,
-          4
+          5
         ],
         [
           1,
-          12
+          4
         ]
       ],
       "portfolioRules": {
@@ -1032,11 +1038,11 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎1番破綻時は◯5-▲12の防衛線カバー。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "大井12R(ダ1800m・良) 実測N_lead=2頭 / 2-Stage融合(wR=0.66, M3=63.4%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全12頭を厳密演算。",
       "maxEv": 1.32,
-      "coreSyntheticOdds": 1.49,
-      "avgCoreWide": 3.0,
+      "coreSyntheticOdds": 1.11,
+      "avgCoreWide": 2.45,
       "pivotType": "Pass",
       "passReason": "NAR◎オッズ1.2倍が適正軸帯(1.3-6.5)外",
       "investedYen": 0,
@@ -1045,7 +1051,8 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "maxOverlayRatio": 1.93
+      "maxOverlayRatio": 1.93,
+      "preRank": "Pass"
     }
   ],
   "multiLeg": {
@@ -1310,7 +1317,7 @@
       "consistentR": 0
     }
   ],
-  "engineVer": "v12.4-neon",
+  "engineVer": "v12.6-neon",
   "aiPlan": "JRA:plan2_neon(Neon統一) / NAR:無料枠",
   "updatedAt": "2026-12-01 06:26 JST"
 }

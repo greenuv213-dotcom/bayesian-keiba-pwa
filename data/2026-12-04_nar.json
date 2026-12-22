@@ -215,8 +215,8 @@
           1
         ],
         [
-          8,
-          1
+          4,
+          6
         ]
       ],
       "portfolioRules": {
@@ -226,13 +226,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯8-▲1の防衛線カバー。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "大井9R(ダ1400m・良) 実測N_lead=5頭 / 2-Stage融合(wR=0.66, M3=61.2%)。3シナリオ混合(S1:25% / S2:35% / S3:40%)で全11頭を厳密演算。",
       "maxEv": 0.85,
-      "coreSyntheticOdds": 0.79,
-      "avgCoreWide": 2.6,
+      "coreSyntheticOdds": 0.81,
+      "avgCoreWide": 2.77,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:A）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -323,8 +323,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.16
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)",
+      "maxOverlayRatio": 1.16,
+      "preRank": "A"
     },
     {
       "raceId": "202644120410",
@@ -630,13 +631,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎11番破綻時は◯10-▲9の防衛線カバー。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "大井10R(ダ1200m・良) 実測N_lead=5頭 / 2-Stage融合(wR=0.66, M3=57.6%)。3シナリオ混合(S1:25% / S2:35% / S3:40%)で全16頭を厳密演算。",
       "maxEv": 0.91,
       "coreSyntheticOdds": 0.81,
       "avgCoreWide": 2.6,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:A）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -727,8 +728,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.17
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)",
+      "maxOverlayRatio": 1.17,
+      "preRank": "A"
     },
     {
       "raceId": "202644120411",
@@ -991,8 +993,8 @@
           14
         ],
         [
-          1,
-          14
+          12,
+          13
         ]
       ],
       "portfolioRules": {
@@ -1002,11 +1004,11 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎12番破綻時は◯1-▲14の防衛線カバー。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "大井11R(ダ1200m・良) 実測N_lead=3頭 / 2-Stage融合(wR=0.66, M3=45.3%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全14頭を厳密演算。",
       "maxEv": 0.93,
-      "coreSyntheticOdds": 0.96,
-      "avgCoreWide": 2.93,
+      "coreSyntheticOdds": 1.1,
+      "avgCoreWide": 3.6,
       "pivotType": "Pass",
       "investedYen": 0,
       "returnYen": 0,
@@ -1098,9 +1100,10 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
-      "maxOverlayRatio": 1.2
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)",
+      "passReason": "AI未到達のため見送り（事前候補:A）",
+      "maxOverlayRatio": 1.2,
+      "preRank": "A"
     },
     {
       "raceId": "202644120412",
@@ -1372,11 +1375,11 @@
       "coreConnections": [
         [
           13,
-          3
+          15
         ],
         [
           13,
-          11
+          3
         ]
       ],
       "portfolioRules": {
@@ -1386,11 +1389,11 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎13番破綻時は◯15-▲11の防衛線カバー。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "大井12R(ダ1400m・良) 実測N_lead=7頭 / 2-Stage融合(wR=0.66, M3=63.4%)。3シナリオ混合(S1:25% / S2:35% / S3:40%)で全15頭を厳密演算。",
       "maxEv": 0.99,
-      "coreSyntheticOdds": 1.62,
-      "avgCoreWide": 3.25,
+      "coreSyntheticOdds": 1.08,
+      "avgCoreWide": 2.45,
       "actualTop3": [
         {
           "rank": "1",
@@ -1481,10 +1484,11 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "resultStatus": "💤 AI未到達見送り (事前候補:S)",
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
-      "maxOverlayRatio": 1.4
+      "passReason": "AI未到達のため見送り（事前候補:S）",
+      "maxOverlayRatio": 1.4,
+      "preRank": "S"
     }
   ],
   "multiLeg": {
@@ -1839,7 +1843,7 @@
       "consistentR": 4
     }
   ],
-  "engineVer": "v12.4-neon",
+  "engineVer": "v12.6-neon",
   "aiPlan": "JRA:plan2_neon(v12.3 ROI最大化) ／ NAR:無料枠稼働",
   "updatedAt": "2026-12-06 02:13 JST"
 }

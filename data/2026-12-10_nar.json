@@ -260,8 +260,8 @@
           7
         ],
         [
-          9,
-          7
+          2,
+          6
         ]
       ],
       "portfolioRules": {
@@ -271,18 +271,18 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "2番9番の先行激化で7番6番差し台頭も、上位人気過小配当で期待値0.79と0.85未満のため見送り。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "先行流・好位差し優勢",
       "maxEv": 0.94,
-      "coreSyntheticOdds": 0.97,
-      "avgCoreWide": 3.0,
+      "coreSyntheticOdds": 1.01,
+      "avgCoreWide": 3.23,
       "pivotType": "Pass",
       "investedYen": 10000,
-      "returnYen": 1840,
-      "actualRoi": 18.4,
+      "returnYen": 920,
+      "actualRoi": 9.2,
       "isHit": true,
       "hitTickets": [
-        "単勝 2 (◎ メイクティアラ EV 0.73) (1,840円)"
+        "単勝 2 (◎ メイクティアラ 分割 EV 0.73) (920円)"
       ],
       "evalDone": true,
       "usedModel": "gemini-4-hydrogen(MEDIUM)",
@@ -375,7 +375,8 @@
         ]
       },
       "maxOverlayRatio": 1.22,
-      "resultStatus": "🎯 的中 払戻1,840円 (回収率18.4% / -8,160円)"
+      "resultStatus": "🎯 的中 払戻920円 (回収率9.2% / -9,080円)",
+      "preRank": "S"
     },
     {
       "raceId": "202643121010",
@@ -388,7 +389,7 @@
       "postTime": "19:39",
       "isNew": false,
       "isGraded": false,
-      "rank": "S",
+      "rank": "A",
       "skill": "app-bayesian-nar",
       "predicted": true,
       "aiPredicted": true,
@@ -652,8 +653,8 @@
           12
         ],
         [
-          5,
-          12
+          7,
+          10
         ]
       ],
       "portfolioRules": {
@@ -663,11 +664,11 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "7番がインに包まれる展開時は5番の単騎残りと外枠12番の押し切りが防衛線となりカバーする",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "イルカンダとシドニーホバートの先行争いも船橋1800mでペース落ち着き好位〜中団差しが届く持続戦",
       "maxEv": 0.88,
-      "coreSyntheticOdds": 1.16,
-      "avgCoreWide": 3.7,
+      "coreSyntheticOdds": 1.07,
+      "avgCoreWide": 3.23,
       "pivotType": "Pass",
       "investedYen": 10000,
       "returnYen": 0,
@@ -765,7 +766,8 @@
         ]
       },
       "maxOverlayRatio": 1.11,
-      "resultStatus": "❌ 不的中 回収率0.0%"
+      "resultStatus": "❌ 不的中 回収率0.0%",
+      "preRank": "A"
     },
     {
       "raceId": "202643121011",
@@ -1025,8 +1027,8 @@
           11
         ],
         [
-          9,
-          11
+          4,
+          3
         ]
       ],
       "portfolioRules": {
@@ -1036,20 +1038,20 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "4番が内枠で包まれ敗退時は9-11先行残りで防衛。1番は最内砂被り克服し差し届く展開なら浮上も割引。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "単騎逃げ9番を11番・6番が外から追い、直線スパイラルカーブから4番が安定差し切る平均〜やや先行有利展開（前残り45%・標準差し40%・波乱15%）。",
       "maxEv": 0.88,
-      "coreSyntheticOdds": 1.09,
-      "avgCoreWide": 3.43,
+      "coreSyntheticOdds": 1.05,
+      "avgCoreWide": 3.23,
       "pivotType": "Pass",
       "investedYen": 10000,
-      "returnYen": 14820,
-      "actualRoi": 148.2,
+      "returnYen": 13630,
+      "actualRoi": 136.3,
       "isHit": true,
       "hitTickets": [
-        "ワイド 4-9 (◎-◯ Core) (7,750円)",
-        "単勝 4 (◎ ナーサリーテイル EV 0.79) (1,760円)",
-        "馬連 4-9 (◎-◯ BOX) (5,310円)"
+        "ワイド 4-9 (◎-◯ NAR軸Core) (7,440円)",
+        "単勝 4 (◎ ナーサリーテイル 分割 EV 0.79) (880円)",
+        "馬連 4-9 (◎-◯ NAR軸流し) (5,310円)"
       ],
       "evalDone": true,
       "usedModel": "gemini-4-hydrogen(MEDIUM)",
@@ -1142,7 +1144,8 @@
         ]
       },
       "maxOverlayRatio": 1.09,
-      "resultStatus": "🎯 的中 払戻14,820円 (回収率148.2% / +4,820円)"
+      "resultStatus": "🎯 的中 払戻13,630円 (回収率136.3% / +3,630円)",
+      "preRank": "S"
     },
     {
       "raceId": "202643121012",
@@ -1155,7 +1158,7 @@
       "postTime": "20:50",
       "isNew": false,
       "isGraded": false,
-      "rank": "S",
+      "rank": "A",
       "skill": "app-bayesian-nar",
       "predicted": true,
       "aiPredicted": true,
@@ -1430,19 +1433,20 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "13番が出遅れ砂被り被災時は12番軸○-▲へ防衛移行。消し馬は前崩れ極端展開時のみ浮上。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "平均ペース・外枠差し優位。1番逃げを4番が追走、13番・12番が4角好位から抜け出す",
       "maxEv": 0.88,
       "coreSyntheticOdds": 0.86,
       "avgCoreWide": 3.07,
       "pivotType": "Pass",
       "investedYen": 10000,
-      "returnYen": 6120,
-      "actualRoi": 61.2,
+      "returnYen": 9540,
+      "actualRoi": 95.4,
       "isHit": true,
       "hitTickets": [
-        "ワイド 13-4 (◎-☆ 3点Core) (4,440円)",
-        "単勝 13 (◎ ネイティヴプライド EV 0.79) (1,680円)"
+        "ワイド 13-4 (◎-☆ NAR軸Core) (4,440円)",
+        "単勝 13 (◎ ネイティヴプライド 分割 EV 0.79) (840円)",
+        "馬連 13-4 (◎-☆ NAR軸流し) (4,260円)"
       ],
       "evalDone": true,
       "usedModel": "gemini-3.8-flash(MEDIUM)",
@@ -1535,7 +1539,8 @@
         ]
       },
       "maxOverlayRatio": 1.2,
-      "resultStatus": "🎯 的中 払戻6,120円 (回収率61.2% / -3,880円)"
+      "resultStatus": "🎯 的中 払戻9,540円 (回収率95.4% / -460円)",
+      "preRank": "A"
     },
     {
       "raceId": "202648121011",
@@ -1548,7 +1553,7 @@
       "postTime": "20:00",
       "isNew": false,
       "isGraded": true,
-      "rank": "Pass",
+      "rank": "A",
       "skill": "app-bayesian-nar",
       "predicted": true,
       "aiPredicted": true,
@@ -1761,8 +1766,8 @@
           8
         ],
         [
-          6,
-          8
+          4,
+          9
         ]
       ],
       "portfolioRules": {
@@ -1772,19 +1777,20 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "4番が包まれ失速時は6-8軸にスライド。10番の外差し急襲時はワイド下限防衛で回収担保。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "8番逃げ・4番6番9番の先行集団形成でミドルペース。外枠からスムーズに運べる6番が有利、内枠勢は砂被り被弾リスク。",
       "maxEv": 0.84,
-      "coreSyntheticOdds": 0.7,
-      "avgCoreWide": 2.2,
+      "coreSyntheticOdds": 0.72,
+      "avgCoreWide": 2.33,
       "pivotType": "Pass",
-      "passReason": "NAR低配当圧縮(3点合成0.7倍/平均W 2.2倍)",
-      "investedYen": 0,
-      "returnYen": 0,
-      "actualRoi": 0.0,
-      "isHit": false,
-      "hitTickets": [],
-      "evalDone": false,
+      "investedYen": 10000,
+      "returnYen": 820,
+      "actualRoi": 8.2,
+      "isHit": true,
+      "hitTickets": [
+        "3連複F (820円)"
+      ],
+      "evalDone": true,
       "usedModel": "gemini-3.8-flash(MEDIUM)",
       "hitRate": 64.2,
       "breakEvenRate": 51.0,
@@ -1875,7 +1881,8 @@
         ]
       },
       "maxOverlayRatio": 1.05,
-      "resultStatus": "💤 見送りPass (NAR低配当圧縮(3点合成0.7倍/平均W 2.2倍))"
+      "resultStatus": "🎯 的中 払戻820円 (回収率8.2% / -9,180円)",
+      "preRank": "A"
     }
   ],
   "multiLeg": {
@@ -1901,7 +1908,7 @@
           {
             "num": 7,
             "name": "アヤサンジョウタロ",
-            "f": 20.3,
+            "f": 27.3,
             "fFund": 8.3,
             "q": 28.6,
             "odds": 3.0,
@@ -1910,7 +1917,7 @@
           {
             "num": 5,
             "name": "イルカンダ",
-            "f": 11.4,
+            "f": 15.3,
             "fFund": 8.8,
             "q": 10.3,
             "odds": 7.7,
@@ -1919,7 +1926,7 @@
           {
             "num": 12,
             "name": "ベラジオエンペラー",
-            "f": 10.9,
+            "f": 14.7,
             "fFund": 6.7,
             "q": 12.4,
             "odds": 6.5,
@@ -1928,7 +1935,7 @@
           {
             "num": 10,
             "name": "デリュージョン",
-            "f": 9.7,
+            "f": 13.0,
             "fFund": 7.0,
             "q": 9.8,
             "odds": 8.1,
@@ -1937,7 +1944,7 @@
           {
             "num": 3,
             "name": "カーマンライン",
-            "f": 8.2,
+            "f": 11.0,
             "fFund": 7.0,
             "q": 7.5,
             "odds": 10.4,
@@ -1946,7 +1953,7 @@
           {
             "num": 13,
             "name": "ライラックデューン",
-            "f": 7.1,
+            "f": 9.5,
             "fFund": 7.0,
             "q": 5.9,
             "odds": 13.0,
@@ -1955,7 +1962,7 @@
           {
             "num": 14,
             "name": "コスモシェルベット",
-            "f": 6.8,
+            "f": 9.1,
             "fFund": 7.7,
             "q": 5.0,
             "odds": 15.0,
@@ -2007,7 +2014,7 @@
           {
             "num": 4,
             "name": "ナーサリーテイル",
-            "f": 23.8,
+            "f": 27.9,
             "fFund": 24.5,
             "q": 26.0,
             "odds": 3.3,
@@ -2016,7 +2023,7 @@
           {
             "num": 9,
             "name": "プリンセスデイジー",
-            "f": 16.6,
+            "f": 19.5,
             "fFund": 18.5,
             "q": 15.9,
             "odds": 5.2,
@@ -2025,7 +2032,7 @@
           {
             "num": 11,
             "name": "ピーチピーチ",
-            "f": 12.2,
+            "f": 14.3,
             "fFund": 13.5,
             "q": 11.2,
             "odds": 7.2,
@@ -2034,7 +2041,7 @@
           {
             "num": 3,
             "name": "ティーズセラフ",
-            "f": 10.4,
+            "f": 12.2,
             "fFund": 10.0,
             "q": 10.4,
             "odds": 7.7,
@@ -2043,7 +2050,7 @@
           {
             "num": 6,
             "name": "グレイスカリヨン",
-            "f": 9.8,
+            "f": 11.5,
             "fFund": 11.5,
             "q": 7.9,
             "odds": 9.9,
@@ -2052,7 +2059,7 @@
           {
             "num": 10,
             "name": "グレアネオンライト",
-            "f": 6.8,
+            "f": 8.0,
             "fFund": 7.5,
             "q": 5.6,
             "odds": 13.6,
@@ -2061,7 +2068,7 @@
           {
             "num": 7,
             "name": "トウキョーアンナ",
-            "f": 5.7,
+            "f": 6.7,
             "fFund": 4.5,
             "q": 6.3,
             "odds": 12.3,
@@ -2113,7 +2120,7 @@
           {
             "num": 13,
             "name": "ネイティヴプライド",
-            "f": 35.9,
+            "f": 40.7,
             "fFund": 35.7,
             "q": 38.7,
             "odds": 2.2,
@@ -2122,7 +2129,7 @@
           {
             "num": 12,
             "name": "アンパト",
-            "f": 24.9,
+            "f": 28.2,
             "fFund": 23.4,
             "q": 26.7,
             "odds": 3.1,
@@ -2131,7 +2138,7 @@
           {
             "num": 5,
             "name": "ボーゲンモーント",
-            "f": 6.4,
+            "f": 7.3,
             "fFund": 6.0,
             "q": 6.5,
             "odds": 11.5,
@@ -2140,7 +2147,7 @@
           {
             "num": 4,
             "name": "テリオスボス",
-            "f": 6.1,
+            "f": 6.9,
             "fFund": 6.8,
             "q": 5.1,
             "odds": 14.4,
@@ -2149,7 +2156,7 @@
           {
             "num": 10,
             "name": "シェナスーパー",
-            "f": 5.9,
+            "f": 6.7,
             "fFund": 5.2,
             "q": 6.3,
             "odds": 11.8,
@@ -2158,7 +2165,7 @@
           {
             "num": 14,
             "name": "ファイナルワンダー",
-            "f": 4.8,
+            "f": 5.4,
             "fFund": 4.2,
             "q": 4.9,
             "odds": 14.8,
@@ -2167,7 +2174,7 @@
           {
             "num": 6,
             "name": "ハヴィティペイ",
-            "f": 4.2,
+            "f": 4.8,
             "fFund": 8.2,
             "q": 1.6,
             "odds": 43.0,
@@ -2238,7 +2245,7 @@
       "consistentR": 12
     }
   ],
-  "engineVer": "v12.4-neon",
+  "engineVer": "v12.6-neon",
   "aiPlan": "JRA:v12.4 Neon統一 ／ NAR:無料枠稼働",
   "updatedAt": "2026-12-11 10:33 JST",
   "narEarlyResults": {

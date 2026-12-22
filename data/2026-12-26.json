@@ -166,18 +166,18 @@
   "trackBiases": [
     {
       "venue": "中山",
-      "surf": "v12.4 (JRA:plan2_neon)",
+      "surf": "v12.6 (JRA:plan2_neon)",
       "trend": "中山[芝]: 前半確定なし（標準バイアス・±5%上限） ／ 中山[ダ]: 前半確定なし（標準バイアス・±5%上限）",
       "consistentR": 0
     },
     {
       "venue": "阪神",
-      "surf": "v12.4 (JRA:plan2_neon)",
+      "surf": "v12.6 (JRA:plan2_neon)",
       "trend": "阪神[芝]: 前半確定なし（標準バイアス・±5%上限） ／ 阪神[ダ]: 前半確定なし（標準バイアス・±5%上限）",
       "consistentR": 0
     }
   ],
-  "engineVer": "v12.4-neon",
-  "aiPlan": "JRA:v12.4 Neon統一 ／ NAR:無料枠稼働",
-  "updatedAt": "2026-12-22 21:21 JST"
+  "engineVer": "v12.6-neon",
+  "aiPlan": "JRA:v12.6 Neon統一 ／ NAR:無料枠稼働",
+  "updatedAt": "2026-12-23 00:26 JST"
 }

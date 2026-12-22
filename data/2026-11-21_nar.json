@@ -284,11 +284,12 @@
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "avgCoreWide": 85.77,
-      "maxOverlayRatio": 1.01
+      "maxOverlayRatio": 1.01,
+      "preRank": "Pass"
     },
     {
       "raceId": "202654112110",
@@ -540,11 +541,11 @@
       "coreConnections": [
         [
           3,
-          10
+          8
         ],
         [
           3,
-          8
+          10
         ]
       ],
       "pivotType": "Pass",
@@ -556,9 +557,10 @@
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "avgCoreWide": 5.85,
-      "maxOverlayRatio": 1.18
+      "maxOverlayRatio": 1.18,
+      "preRank": "Pass"
     },
     {
       "raceId": "202654112111",
@@ -841,11 +843,12 @@
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "avgCoreWide": 5.0,
-      "maxOverlayRatio": 1.06
+      "maxOverlayRatio": 1.06,
+      "preRank": "Pass"
     },
     {
       "raceId": "202654112112",
@@ -1119,7 +1122,7 @@
       "resultStatus": "💤 見送りPass (NAR下級平場・対象外見送り(南関9-12R/重賞限定))",
       "isGraded": false,
       "m3": 42.0,
-      "coreSyntheticOdds": 1.86,
+      "coreSyntheticOdds": 1.39,
       "coreConnections": [
         [
           4,
@@ -1130,8 +1133,8 @@
           12
         ],
         [
-          6,
-          12
+          4,
+          1
         ]
       ],
       "pivotType": "Pass",
@@ -1143,9 +1146,10 @@
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
-      "avgCoreWide": 6.17,
-      "maxOverlayRatio": 1.18
+      "strategyProfile": "v12.6_nar_axis_split",
+      "avgCoreWide": 4.27,
+      "maxOverlayRatio": 1.18,
+      "preRank": "Pass"
     },
     {
       "raceId": "202655112109",
@@ -1413,9 +1417,10 @@
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "avgCoreWide": 9.35,
-      "maxOverlayRatio": 1.33
+      "maxOverlayRatio": 1.33,
+      "preRank": "Pass"
     },
     {
       "raceId": "202655112110",
@@ -1667,11 +1672,11 @@
       "coreConnections": [
         [
           3,
-          4
+          8
         ],
         [
           3,
-          8
+          4
         ]
       ],
       "maxEv": 4.68,
@@ -1681,11 +1686,12 @@
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "pivotType": "Pass",
       "passReason": "NAR下級平場・対象外見送り(南関9-12R/重賞限定)",
       "avgCoreWide": 22.75,
-      "maxOverlayRatio": 1.04
+      "maxOverlayRatio": 1.04,
+      "preRank": "Pass"
     },
     {
       "raceId": "202655112111",
@@ -2009,9 +2015,10 @@
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "avgCoreWide": 3.07,
-      "maxOverlayRatio": 0.9
+      "maxOverlayRatio": 0.9,
+      "preRank": "Pass"
     }
   ],
   "trackBiases": [
@@ -2032,5 +2039,5 @@
     }
   ],
   "updatedAt": "2026-11-21 23:13 JST",
-  "engineVer": "v12.4-neon"
+  "engineVer": "v12.6-neon"
 }

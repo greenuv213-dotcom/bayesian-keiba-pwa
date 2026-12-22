@@ -354,7 +354,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎10番破綻時は◯15-▲12の防衛線カバー。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "京都1R(ダ1400m・良) 実測N_lead=8頭 / 2-Stage融合(wR=0.65, M3=69.8%)。3シナリオ混合(S1:25% / S2:35% / S3:40%)で全16頭を厳密演算。",
       "actualTop3": [
         {
@@ -443,16 +443,17 @@
       "maxEv": 0.9,
       "coreSyntheticOdds": 0.66,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "Core低配当圧縮(3点合成0.66倍/平均W 2.07倍)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "resultStatus": "💤 見送りPass (Core低配当圧縮(3点合成0.66倍/平均W 2.07倍))",
       "avgCoreWide": 2.07,
-      "maxOverlayRatio": 1.29
+      "maxOverlayRatio": 1.29,
+      "preRank": "Pass"
     },
     {
       "raceId": "202608050702",
@@ -724,7 +725,7 @@
       "coreConnections": [
         [
           5,
-          3
+          7
         ],
         [
           5,
@@ -738,7 +739,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎5番破綻時は◯7-▲8の防衛線カバー。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "京都2R(ダ1800m・良) 実測N_lead=1頭 / 2-Stage融合(wR=0.65, M3=71.9%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全12頭を厳密演算。",
       "actualTop3": [
         {
@@ -825,7 +826,7 @@
         ]
       },
       "maxEv": 1.2,
-      "coreSyntheticOdds": 1.54,
+      "coreSyntheticOdds": 0.96,
       "pivotType": "Pass",
       "investedYen": 0,
       "returnYen": 0,
@@ -833,10 +834,11 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "avgCoreWide": 3.35,
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
-      "maxOverlayRatio": 1.75
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)",
+      "avgCoreWide": 2.0,
+      "passReason": "AI未到達のため見送り（事前候補:A）",
+      "maxOverlayRatio": 1.75,
+      "preRank": "A"
     },
     {
       "raceId": "202608050703",
@@ -1190,7 +1192,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎15番破綻時は◯7-▲1の防衛線カバー。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "京都3R(芝1600m・良) 実測N_lead=5頭 / 2-Stage融合(wR=0.65, M3=48.6%)。3シナリオ混合(S1:25% / S2:35% / S3:40%)で全16頭を厳密演算。",
       "maxEv": 0.88,
       "coreSyntheticOdds": 1.3,
@@ -1284,11 +1286,12 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "resultStatus": "💤 AI未到達見送り (事前候補:S)",
       "avgCoreWide": 4.27,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
-      "maxOverlayRatio": 1.11
+      "passReason": "AI未到達のため見送り（事前候補:S）",
+      "maxOverlayRatio": 1.11,
+      "preRank": "S"
     },
     {
       "raceId": "202608050705",
@@ -1543,7 +1546,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎9番破綻時は◯11-▲3の防衛線カバー。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "京都5R(芝1600m・良) 実測N_lead=1頭 / 2-Stage融合(wR=0.72, M3=53.1%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全13頭を厳密演算。",
       "evalDone": false,
       "wideOddsMap": {
@@ -1687,10 +1690,11 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "resultStatus": "💤 AI未到達見送り (事前候補:New)",
       "avgCoreWide": 3.63,
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
-      "maxOverlayRatio": 0.94
+      "passReason": "AI未到達のため見送り（事前候補:New）",
+      "maxOverlayRatio": 0.94,
+      "preRank": "New"
     },
     {
       "raceId": "202608050706",
@@ -1993,7 +1997,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎12番破綻時は◯14-▲6の防衛線カバー。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "京都6R(ダ1400m・良) 実測N_lead=1頭 / 2-Stage融合(wR=0.72, M3=44.2%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全16頭を厳密演算。",
       "evalDone": false,
       "wideOddsMap": {
@@ -2137,10 +2141,11 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "resultStatus": "💤 AI未到達見送り (事前候補:New)",
       "avgCoreWide": 5.7,
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
-      "maxOverlayRatio": 1.1
+      "passReason": "AI未到達のため見送り（事前候補:New）",
+      "maxOverlayRatio": 1.1,
+      "preRank": "New"
     },
     {
       "raceId": "202608050707",
@@ -2525,7 +2530,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯14-▲9の防衛線カバー。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "京都7R(芝1800m・良) 実測N_lead=4頭 / 2-Stage融合(wR=0.65, M3=36.8%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全18頭を厳密演算。",
       "maxEv": 0.73,
       "coreSyntheticOdds": 2.07,
@@ -2620,10 +2625,11 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)",
       "avgCoreWide": 6.57,
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
-      "maxOverlayRatio": 0.89
+      "passReason": "AI未到達のため見送り（事前候補:A）",
+      "maxOverlayRatio": 0.89,
+      "preRank": "A"
     },
     {
       "raceId": "202608050708",
@@ -2960,7 +2966,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎9番破綻時は◯2-▲13の防衛線カバー。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "京都8R(ダ1200m・良) 実測N_lead=4頭 / 2-Stage融合(wR=0.65, M3=40.9%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全15頭を厳密演算。",
       "maxEv": 1.07,
       "coreSyntheticOdds": 2.09,
@@ -3055,11 +3061,12 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "resultStatus": "💤 AI未到達見送り (事前候補:S)",
       "avgCoreWide": 6.97,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
-      "maxOverlayRatio": 1.38
+      "passReason": "AI未到達のため見送り（事前候補:S）",
+      "maxOverlayRatio": 1.38,
+      "preRank": "S"
     },
     {
       "raceId": "202608050709",
@@ -3089,7 +3096,7 @@
           "name": "ジーニアスバローズ",
           "style": "先",
           "weight": "454(0)",
-          "f": 22.4,
+          "f": 18.0,
           "fFund": 7.4,
           "q": 8.4,
           "wUsed": 0.65,
@@ -3105,7 +3112,7 @@
           "name": "レッドイステル",
           "style": "先",
           "weight": "492(+10)",
-          "f": 21.4,
+          "f": 18.0,
           "fFund": 6.7,
           "q": 8.7,
           "wUsed": 0.65,
@@ -3137,7 +3144,7 @@
           "name": "マハートマーベル",
           "style": "差",
           "weight": "466(+6)",
-          "f": 11.8,
+          "f": 13.2,
           "fFund": 7.2,
           "q": 3.2,
           "wUsed": 0.65,
@@ -3153,7 +3160,7 @@
           "name": "ストロングエース",
           "style": "追",
           "weight": "486(-8)",
-          "f": 9.1,
+          "f": 12.0,
           "fFund": 8.0,
           "q": 2.0,
           "wUsed": 0.65,
@@ -3164,60 +3171,12 @@
         },
         {
           "mark": "△",
-          "role": "超穴抑え上限",
-          "num": 9,
-          "name": "フォーワンセルフ",
-          "style": "追",
-          "weight": "528(+12)",
-          "f": 8.4,
-          "fFund": 6.2,
-          "q": 0.8,
-          "wUsed": 0.18,
-          "top2": 16.0,
-          "top3": 23.5,
-          "odds": 82.6,
-          "comment": "F:1800m+馬体+12kg(H:TypeII減点) / F:父:パイロ/母父:フ(H:血"
-        },
-        {
-          "mark": "△",
-          "role": "超穴抑え上限",
-          "num": 8,
-          "name": "スカイドゥエラー",
-          "style": "追",
-          "weight": "458(+4)",
-          "f": 5.9,
-          "fFund": 8.0,
-          "q": 1.0,
-          "wUsed": 0.65,
-          "top2": 11.2,
-          "top3": 16.5,
-          "odds": 68.3,
-          "comment": "F:父:キズナ/母父:フ(H:血統適性)"
-        },
-        {
-          "mark": "無",
-          "role": "超穴抑え上限",
-          "num": 10,
-          "name": "クリノラピダス",
-          "style": "追",
-          "weight": "466(0)",
-          "f": 5.7,
-          "fFund": 7.2,
-          "q": 1.0,
-          "wUsed": 0.65,
-          "top2": 10.8,
-          "top3": 16.0,
-          "odds": 63.7,
-          "comment": "F:7枠・近走平均7.5着"
-        },
-        {
-          "mark": "無",
           "role": "最安定Top-3軸",
           "num": 1,
           "name": "ロイスター",
           "style": "追",
           "weight": "458(-4)",
-          "f": 0.5,
+          "f": 2.8,
           "fFund": 0.2,
           "q": 24.8,
           "wUsed": 0.53,
@@ -3227,13 +3186,13 @@
           "comment": "F:馬体-4kg好仕上/1枠減点ソフト上限でH展開向き"
         },
         {
-          "mark": "無",
+          "mark": "△",
           "role": "融合上位強制結線",
           "num": 11,
           "name": "アートレスマインド",
           "style": "先",
           "weight": "478(-8)",
-          "f": 0.5,
+          "f": 2.8,
           "fFund": 0.2,
           "q": 13.9,
           "wUsed": 0.65,
@@ -3249,7 +3208,7 @@
           "name": "リメンバーヒム",
           "style": "差",
           "weight": "454(+8)",
-          "f": 0.2,
+          "f": 1.1,
           "fFund": 0.1,
           "q": 13.2,
           "wUsed": 0.65,
@@ -3265,7 +3224,7 @@
           "name": "ナイトスラッガー",
           "style": "差",
           "weight": "528(-4)",
-          "f": 0.2,
+          "f": 1.1,
           "fFund": 0.2,
           "q": 7.8,
           "wUsed": 0.65,
@@ -3281,7 +3240,7 @@
           "name": "テイエムパイロット",
           "style": "先",
           "weight": "504(-2)",
-          "f": 0.2,
+          "f": 1.1,
           "fFund": 0.1,
           "q": 11.9,
           "wUsed": 0.18,
@@ -3289,10 +3248,58 @@
           "top3": 0.6,
           "odds": 6.7,
           "comment": "F:-2kg+パイロ血統/2枠砂被り警戒も内好位圏"
+        },
+        {
+          "mark": "無",
+          "role": "超穴抑え上限",
+          "num": 9,
+          "name": "フォーワンセルフ",
+          "style": "追",
+          "weight": "528(+12)",
+          "f": 5.5,
+          "fFund": 6.2,
+          "q": 0.8,
+          "wUsed": 0.18,
+          "top2": 16.0,
+          "top3": 23.5,
+          "odds": 82.6,
+          "comment": "F:1800m+馬体+12kg(H:TypeII減点) / F:父:パイロ/母父:フ(H:血"
+        },
+        {
+          "mark": "無",
+          "role": "超穴抑え上限",
+          "num": 8,
+          "name": "スカイドゥエラー",
+          "style": "追",
+          "weight": "458(+4)",
+          "f": 5.5,
+          "fFund": 8.0,
+          "q": 1.0,
+          "wUsed": 0.65,
+          "top2": 11.2,
+          "top3": 16.5,
+          "odds": 68.3,
+          "comment": "F:父:キズナ/母父:フ(H:血統適性)"
+        },
+        {
+          "mark": "無",
+          "role": "超穴抑え上限",
+          "num": 10,
+          "name": "クリノラピダス",
+          "style": "追",
+          "weight": "466(0)",
+          "f": 5.5,
+          "fFund": 7.2,
+          "q": 1.0,
+          "wUsed": 0.65,
+          "top2": 10.8,
+          "top3": 16.0,
+          "odds": 63.7,
+          "comment": "F:7枠・近走平均7.5着"
         }
       ],
       "wR": 0.7,
-      "m3": 57.3,
+      "m3": 49.5,
       "coreConnections": [
         [
           6,
@@ -3314,7 +3321,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎11番が久々取消明けで反応鈍く4着以下の場合、外枠▲13番と地力◯1番の1-13ラインおよび6番絡みで防衛。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "先行5頭でHペース想定。1枠ソフト上限の1番と外枠好仕上げ11番を核、差し中穴を翼へ。",
       "coreSyntheticOdds": 3.35,
       "pivotType": "Pass",
@@ -3373,7 +3380,7 @@
         "12-13": 11.7
       },
       "hasLiveOdds": true,
-      "maxEv": 2.78,
+      "maxEv": 3.02,
       "weightsAnnounced": true,
       "usedModel": "gemini-4-neon(MEDIUM)",
       "hitRate": 58.5,
@@ -3467,8 +3474,9 @@
       },
       "resultStatus": "💤 見送りPass (◎オッズ9.3倍が上位軸適正帯(1.4-7.0)外)",
       "avgCoreWide": 16.13,
-      "maxOverlayRatio": 3.86,
-      "passReason": "◎オッズ9.3倍が上位軸適正帯(1.4-7.0)外"
+      "maxOverlayRatio": 4.12,
+      "passReason": "◎オッズ9.3倍が上位軸適正帯(1.4-7.0)外",
+      "preRank": "Pass"
     },
     {
       "raceId": "202608050710",
@@ -3498,7 +3506,7 @@
           "name": "アイルシャイン",
           "style": "追",
           "weight": "",
-          "f": 18.4,
+          "f": 17.9,
           "fFund": 5.8,
           "q": 7.9,
           "wUsed": 0.65,
@@ -3514,7 +3522,7 @@
           "name": "セブンマジシャン",
           "style": "差",
           "weight": "",
-          "f": 13.5,
+          "f": 13.6,
           "fFund": 7.0,
           "q": 4.0,
           "wUsed": 0.65,
@@ -3530,7 +3538,7 @@
           "name": "ミストレス",
           "style": "追",
           "weight": "",
-          "f": 11.9,
+          "f": 12.0,
           "fFund": 6.4,
           "q": 3.6,
           "wUsed": 0.65,
@@ -3733,7 +3741,7 @@
         }
       ],
       "wR": 0.7,
-      "m3": 43.8,
+      "m3": 43.5,
       "coreConnections": [
         [
           7,
@@ -3755,7 +3763,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎15が外差し不発で4着以下なら◯3−▲13軸の3連複・馬連で防衛。1人気3の内枠詰まりが最大波乱要因。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "逃げ2頭の標準ペース。内枠好位差しの3番と実力15番を核、5-15倍帯の0.2s差組を翼。",
       "evalDone": false,
       "wideOddsMap": {
@@ -3807,7 +3815,7 @@
       },
       "hasLiveOdds": true,
       "isGraded": false,
-      "maxEv": 2.54,
+      "maxEv": 2.56,
       "coreSyntheticOdds": 7.06,
       "pivotType": "Pass",
       "investedYen": 0,
@@ -3906,8 +3914,9 @@
       },
       "resultStatus": "💤 見送りPass (◎オッズ10.0倍が上位軸適正帯(1.4-7.0)外)",
       "avgCoreWide": 44.33,
-      "maxOverlayRatio": 3.38,
-      "passReason": "◎オッズ10.0倍が上位軸適正帯(1.4-7.0)外"
+      "maxOverlayRatio": 3.4,
+      "passReason": "◎オッズ10.0倍が上位軸適正帯(1.4-7.0)外",
+      "preRank": "Pass"
     },
     {
       "raceId": "202608050711",
@@ -3937,7 +3946,7 @@
           "name": "アーケントレイル",
           "style": "先",
           "weight": "438(-2)",
-          "f": 32.2,
+          "f": 12.7,
           "fFund": 9.5,
           "q": 2.7,
           "wUsed": 0.65,
@@ -3953,7 +3962,7 @@
           "name": "フェイマスジャズ",
           "style": "逃",
           "weight": "460(-2)",
-          "f": 23.1,
+          "f": 11.8,
           "fFund": 8.6,
           "q": 1.8,
           "wUsed": 0.65,
@@ -3964,44 +3973,12 @@
         },
         {
           "mark": "▲",
-          "role": "超穴抑え上限",
-          "num": 7,
-          "name": "ポルトブルー",
-          "style": "逃",
-          "weight": "490(-2)",
-          "f": 20.3,
-          "fFund": 9.5,
-          "q": 1.3,
-          "wUsed": 0.65,
-          "top2": 38.6,
-          "top3": 56.8,
-          "odds": 50.3,
-          "comment": "F:馬体-2kg絞り(H:好仕上) / F:父:エピファネイア/(H:血統適性)"
-        },
-        {
-          "mark": "☆",
-          "role": "超穴抑え上限",
-          "num": 11,
-          "name": "サノノキセキ",
-          "style": "先",
-          "weight": "464(+2)",
-          "f": 18.2,
-          "fFund": 9.5,
-          "q": 1.1,
-          "wUsed": 0.65,
-          "top2": 34.6,
-          "top3": 51.0,
-          "odds": 59.2,
-          "comment": "F:0.2s差実績(H:巻き返し)"
-        },
-        {
-          "mark": "△",
           "role": "最安定Top-3軸",
           "num": 10,
           "name": "ドラゴンバルド",
           "style": "先",
           "weight": "484(-2)",
-          "f": 2.1,
+          "f": 21.5,
           "fFund": 0.3,
           "q": 26.6,
           "wUsed": 0.65,
@@ -4012,12 +3989,44 @@
         },
         {
           "mark": "△",
+          "role": "超穴抑え上限",
+          "num": 7,
+          "name": "ポルトブルー",
+          "style": "逃",
+          "weight": "490(-2)",
+          "f": 5.5,
+          "fFund": 9.5,
+          "q": 1.3,
+          "wUsed": 0.65,
+          "top2": 38.6,
+          "top3": 56.8,
+          "odds": 50.3,
+          "comment": "F:馬体-2kg絞り(H:好仕上) / F:父:エピファネイア/(H:血統適性)"
+        },
+        {
+          "mark": "△",
+          "role": "超穴抑え上限",
+          "num": 11,
+          "name": "サノノキセキ",
+          "style": "先",
+          "weight": "464(+2)",
+          "f": 5.5,
+          "fFund": 9.5,
+          "q": 1.1,
+          "wUsed": 0.65,
+          "top2": 34.6,
+          "top3": 51.0,
+          "odds": 59.2,
+          "comment": "F:0.2s差実績(H:巻き返し)"
+        },
+        {
+          "mark": "☆",
           "role": "融合上位強制結線",
           "num": 8,
           "name": "ノヴァヴェローチェ",
           "style": "逃",
           "weight": "514(+4)",
-          "f": 1.4,
+          "f": 14.3,
           "fFund": 0.2,
           "q": 27.6,
           "wUsed": 0.65,
@@ -4033,7 +4042,7 @@
           "name": "ゴールデンプロミス",
           "style": "先",
           "weight": "472(0)",
-          "f": 0.7,
+          "f": 7.2,
           "fFund": 0.2,
           "q": 11.2,
           "wUsed": 0.65,
@@ -4043,13 +4052,13 @@
           "comment": "F:0.2s差+坂井騎手+コントレイル/5-15倍帯筆頭翼"
         },
         {
-          "mark": "無",
+          "mark": "△",
           "role": "展開・連勝特注穴",
           "num": 5,
           "name": "エトワールハマー",
           "style": "先",
           "weight": "518(+6)",
-          "f": 0.7,
+          "f": 7.2,
           "fFund": 0.1,
           "q": 10.3,
           "wUsed": 0.65,
@@ -4059,13 +4068,13 @@
           "comment": "F:0.2s差実績+武豊騎手/5-15倍帯の好位翼"
         },
         {
-          "mark": "無",
+          "mark": "△",
           "role": "展開・連勝特注穴",
           "num": 3,
           "name": "ショウナンバトレニ",
           "style": "先",
           "weight": "514(+14)",
-          "f": 0.7,
+          "f": 7.2,
           "fFund": 0.1,
           "q": 11.8,
           "wUsed": 0.18,
@@ -4081,7 +4090,7 @@
           "name": "シャローチャンプ",
           "style": "差",
           "weight": "516(-10)",
-          "f": 0.7,
+          "f": 7.2,
           "fFund": 0.1,
           "q": 5.7,
           "wUsed": 0.65,
@@ -4092,15 +4101,15 @@
         }
       ],
       "wR": 0.6,
-      "m3": 75.6,
+      "m3": 48.5,
       "coreConnections": [
         [
           1,
-          8
+          4
         ],
         [
           1,
-          4
+          8
         ]
       ],
       "portfolioRules": {
@@ -4110,7 +4119,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎10番破綻時は◯8-▲6の防衛線カバー。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "2歳重賞でwR=0.60・上限30%適用。10・8番を核とし5-15倍帯の実績馬へ広く展開。",
       "evalDone": false,
       "wideOddsMap": {
@@ -4162,7 +4171,7 @@
       },
       "hasLiveOdds": true,
       "isGraded": true,
-      "maxEv": 8.85,
+      "maxEv": 4.52,
       "coreSyntheticOdds": 11.0,
       "pivotType": "Pass",
       "investedYen": 0,
@@ -4259,7 +4268,8 @@
       },
       "resultStatus": "💤 見送りPass (◎オッズ26.0倍が上位軸適正帯(1.4-7.0)外)",
       "avgCoreWide": 36.4,
-      "maxOverlayRatio": 12.83
+      "maxOverlayRatio": 6.56,
+      "preRank": "Pass"
     },
     {
       "raceId": "202608050712",
@@ -4644,18 +4654,18 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎13が前崩れで4着以下でも◯2-▲18で防衛。内枠2番の大外一気は馬連で網羅し、+12kgの10番復調時のみリスク。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "外枠優勢高速S-M(55%) / 外差し決着(30%) / 内枠残存・前残り波乱(15%)",
       "maxEv": 1.62,
       "coreSyntheticOdds": 1.67,
       "pivotType": "Pass",
       "investedYen": 10000,
-      "returnYen": 13360,
-      "actualRoi": 133.6,
+      "returnYen": 12080,
+      "actualRoi": 120.8,
       "isHit": true,
       "hitTickets": [
         "ワイド 13-2 (◎-◯ Core) (8,280円)",
-        "単勝 13 (◎ フロムレイブン EV 1.2) (2,560円)",
+        "単勝 13 (◎ フロムレイブン 分割 EV 1.2) (1,280円)",
         "馬連 13-2 (◎-◯ BOX) (2,520円)"
       ],
       "evalDone": true,
@@ -4751,8 +4761,9 @@
         ]
       },
       "avgCoreWide": 10.07,
-      "resultStatus": "🎯 的中 払戻13,360円 (回収率133.6% / +3,360円)",
-      "maxOverlayRatio": 2.18
+      "resultStatus": "🎯 的中 払戻12,080円 (回収率120.8% / +2,080円)",
+      "maxOverlayRatio": 2.18,
+      "preRank": "S"
     },
     {
       "raceId": "202605050701",
@@ -5042,7 +5053,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎12番破綻時は◯10-▲6の防衛線カバー。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "東京1R(ダ1600m・良) 実測N_lead=2頭 / 2-Stage融合(wR=0.65, M3=71.0%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全12頭を厳密演算。",
       "actualTop3": [
         {
@@ -5131,16 +5142,17 @@
       "maxEv": 0.91,
       "coreSyntheticOdds": 0.69,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "Core低配当圧縮(3点合成0.69倍/平均W 2.13倍)",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "resultStatus": "💤 見送りPass (Core低配当圧縮(3点合成0.69倍/平均W 2.13倍))",
       "avgCoreWide": 2.13,
-      "maxOverlayRatio": 1.13
+      "maxOverlayRatio": 1.13,
+      "preRank": "Pass"
     },
     {
       "raceId": "202605050702",
@@ -5460,11 +5472,11 @@
       "coreConnections": [
         [
           13,
-          1
+          12
         ],
         [
           13,
-          2
+          1
         ]
       ],
       "portfolioRules": {
@@ -5474,7 +5486,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎13番破綻時は◯12-▲2の防衛線カバー。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "東京2R(ダ1400m・良) 実測N_lead=5頭 / 2-Stage融合(wR=0.65, M3=72.1%)。3シナリオ混合(S1:25% / S2:35% / S3:40%)で全15頭を厳密演算。",
       "actualTop3": [
         {
@@ -5561,18 +5573,19 @@
         ]
       },
       "maxEv": 0.87,
-      "coreSyntheticOdds": 1.4,
+      "coreSyntheticOdds": 1.11,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "◎オッズ1.2倍が上位軸適正帯(1.4-7.0)外",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "avgCoreWide": 2.85,
-      "maxOverlayRatio": 1.22
+      "resultStatus": "💤 見送りPass (◎オッズ1.2倍が上位軸適正帯(1.4-7.0)外)",
+      "avgCoreWide": 2.45,
+      "maxOverlayRatio": 1.22,
+      "preRank": "Pass"
     },
     {
       "raceId": "202605050703",
@@ -5958,7 +5971,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎13番破綻時は◯14-▲6の防衛線カバー。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "東京3R(芝1800m・良) 実測N_lead=1頭 / 2-Stage融合(wR=0.65, M3=54.6%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全18頭を厳密演算。",
       "maxEv": 0.8,
       "coreSyntheticOdds": 1.12,
@@ -6053,10 +6066,11 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "resultStatus": "💤 AI未到達見送り (事前候補:S)",
       "avgCoreWide": 3.47,
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
-      "maxOverlayRatio": 1.01
+      "passReason": "AI未到達のため見送り（事前候補:S）",
+      "maxOverlayRatio": 1.01,
+      "preRank": "S"
     },
     {
       "raceId": "202605050704",
@@ -6245,11 +6259,11 @@
       "coreConnections": [
         [
           8,
-          2
+          1
         ],
         [
           8,
-          3
+          2
         ]
       ],
       "portfolioRules": {
@@ -6259,7 +6273,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎8番破綻時は◯1-▲2の防衛線カバー。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "東京4R(ダ1400m・良) 実測N_lead=1頭 / 2-Stage融合(wR=0.72, M3=58.9%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全10頭を厳密演算。",
       "evalDone": false,
       "wideOddsMap": {
@@ -6312,7 +6326,7 @@
       "hasLiveOdds": true,
       "isGraded": false,
       "maxEv": 0.83,
-      "coreSyntheticOdds": 1.75,
+      "coreSyntheticOdds": 1.58,
       "pivotType": "Pass",
       "investedYen": 0,
       "returnYen": 0,
@@ -6404,10 +6418,11 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "avgCoreWide": 3.5,
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
-      "maxOverlayRatio": 1.09
+      "resultStatus": "💤 AI未到達見送り (事前候補:New)",
+      "avgCoreWide": 3.2,
+      "passReason": "AI未到達のため見送り（事前候補:New）",
+      "maxOverlayRatio": 1.09,
+      "preRank": "New"
     },
     {
       "raceId": "202605050705",
@@ -6646,7 +6661,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎3出遅れ・内詰まり時は◯2−▲8結線で防衛。但し調教・馬体重未発表で期待値不足かつ低配当圧縮のため見送り。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "S1(45%):標準〜スロー外目好位差し / S2(35%):スロー瞬発力勝負 / S3(20%):外枠先行粘り込み・ショック分岐（午前2R内0/外2を±5%上限で反映）",
       "evalDone": true,
       "wideOddsMap": {
@@ -6702,12 +6717,12 @@
       "coreSyntheticOdds": 1.6,
       "pivotType": "Pass",
       "investedYen": 10000,
-      "returnYen": 9710,
-      "actualRoi": 97.1,
+      "returnYen": 9110,
+      "actualRoi": 91.1,
       "isHit": true,
       "hitTickets": [
         "ワイド 3-8 (◎-▲ Core) (8,510円)",
-        "単勝 3 (◎ デカントラップ EV 0.74) (1,200円)"
+        "単勝 3 (◎ デカントラップ 分割 EV 0.74) (600円)"
       ],
       "usedModel": "gemini-4-neon(MEDIUM)",
       "hitRate": 54.2,
@@ -6798,9 +6813,10 @@
           }
         ]
       },
-      "resultStatus": "🎯 的中 払戻9,710円 (回収率97.1% / -290円)",
+      "resultStatus": "🎯 的中 払戻9,110円 (回収率91.1% / -890円)",
       "avgCoreWide": 5.67,
-      "maxOverlayRatio": 1.26
+      "maxOverlayRatio": 1.26,
+      "preRank": "New"
     },
     {
       "raceId": "202605050706",
@@ -6957,11 +6973,11 @@
       "coreConnections": [
         [
           7,
-          8
+          6
         ],
         [
           7,
-          6
+          2
         ]
       ],
       "portfolioRules": {
@@ -6971,7 +6987,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎7番破綻時は◯6-▲2の防衛線カバー。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "東京6R(ダ1600m・良) 実測N_lead=1頭 / 2-Stage融合(wR=0.72, M3=61.5%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全8頭を厳密演算。",
       "evalDone": false,
       "wideOddsMap": {
@@ -7007,7 +7023,7 @@
       "hasLiveOdds": true,
       "isGraded": false,
       "maxEv": 1.04,
-      "coreSyntheticOdds": 1.71,
+      "coreSyntheticOdds": 1.21,
       "pivotType": "Pass",
       "investedYen": 0,
       "returnYen": 0,
@@ -7098,10 +7114,11 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "avgCoreWide": 3.7,
+      "resultStatus": "💤 見送りPass (少頭数(8頭)・低配当圧縮(平均W 2.45倍))",
+      "avgCoreWide": 2.45,
       "maxOverlayRatio": 1.37,
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外"
+      "passReason": "少頭数(8頭)・低配当圧縮(平均W 2.45倍)",
+      "preRank": "Pass"
     },
     {
       "raceId": "202605050707",
@@ -7390,7 +7407,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎3番破綻時は◯12-▲9の防衛線カバー。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "東京7R(ダ2100m・良) 実測N_lead=2頭 / 2-Stage融合(wR=0.65, M3=46.2%)。3シナリオ混合(S1:50% / S2:35% / S3:15%)で全12頭を厳密演算。",
       "maxEv": 0.85,
       "coreSyntheticOdds": 1.06,
@@ -7485,10 +7502,11 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)",
       "avgCoreWide": 3.3,
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
-      "maxOverlayRatio": 1.06
+      "passReason": "AI未到達のため見送り（事前候補:A）",
+      "maxOverlayRatio": 1.06,
+      "preRank": "A"
     },
     {
       "raceId": "202605050708",
@@ -7825,7 +7843,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎2番破綻時は◯10-▲15の防衛線カバー。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "東京8R(芝1600m・良) 実測N_lead=4頭 / 2-Stage融合(wR=0.65, M3=47.6%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全15頭を厳密演算。",
       "maxEv": 0.87,
       "coreSyntheticOdds": 1.38,
@@ -7859,10 +7877,11 @@
         "umatan": [],
         "sanrenpuku": []
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)",
       "avgCoreWide": 4.4,
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
-      "maxOverlayRatio": 1.11
+      "passReason": "AI未到達のため見送り（事前候補:A）",
+      "maxOverlayRatio": 1.11,
+      "preRank": "A"
     },
     {
       "raceId": "202605050709",
@@ -8133,7 +8152,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎14番が外回し届かず4着以下時は11-10・11-6のAlpha馬連・3連複で防衛。+10kgの3番単騎逃げ残りに警戒。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "S1(45%)3番単騎マイペース好位外目決着 / S2(35%)中盤締まり外差し台頭 / S3(20%)スロー前残り",
       "evalDone": true,
       "wideOddsMap": {
@@ -8189,13 +8208,14 @@
       "coreSyntheticOdds": 1.71,
       "pivotType": "Pass",
       "investedYen": 10000,
-      "returnYen": 31330,
-      "actualRoi": 313.3,
+      "returnYen": 32690,
+      "actualRoi": 326.9,
       "isHit": true,
       "hitTickets": [
         "ワイド 14-11 (◎-◯ Core) (7,920円)",
         "ワイド 14-10 (◎-▲ Core) (5,670円)",
         "ワイド 11-10 (◯-▲ タテ目防衛) (7,500円)",
+        "単勝 11 (◯ ウィロークリーク 分割 EV 0.86) (1,360円)",
         "馬連 11-10 (◯-▲ 裏目BOX) (9,060円)",
         "3連複F (1,180円)"
       ],
@@ -8290,9 +8310,10 @@
           }
         ]
       },
-      "resultStatus": "🎯 的中 払戻31,330円 (回収率313.3% / +21,330円)",
+      "resultStatus": "🎯 的中 払戻32,690円 (回収率326.9% / +22,690円)",
       "avgCoreWide": 5.33,
-      "maxOverlayRatio": 1.77
+      "maxOverlayRatio": 1.77,
+      "preRank": "S"
     },
     {
       "raceId": "202605050710",
@@ -8317,46 +8338,14 @@
       "horses": [
         {
           "mark": "◎",
-          "role": "3番手Triangle軸",
-          "num": 12,
-          "name": "サンドブラスト",
-          "style": "差",
-          "weight": "",
-          "f": 21.0,
-          "fFund": 14.8,
-          "q": 14.5,
-          "wUsed": 0.35,
-          "top2": 39.9,
-          "top3": 58.8,
-          "odds": 96.0,
-          "comment": "6枠スムーズ+戸崎圭騎手で3番手評価"
-        },
-        {
-          "mark": "◯",
-          "role": "展開ハマり警戒",
-          "num": 9,
-          "name": "レーウィン",
-          "style": "差",
-          "weight": "",
-          "f": 18.3,
-          "fFund": 5.2,
-          "q": 4.2,
-          "wUsed": 0.35,
-          "top2": 34.8,
-          "top3": 51.2,
-          "odds": 102.1,
-          "comment": "0.2s差実績ある差し馬で展開ハマり警戒"
-        },
-        {
-          "mark": "▲",
           "role": "☆_closer(50倍超6%上限)",
           "num": 14,
           "name": "レッドラパルマ",
           "style": "追",
           "weight": "",
-          "f": 12.6,
+          "f": 12.1,
           "fFund": 3.8,
-          "q": 2.4,
+          "q": 2.1,
           "wUsed": 0.35,
           "top2": 23.9,
           "top3": 35.3,
@@ -8364,15 +8353,15 @@
           "comment": "ヘニーヒューズ+0.2s差実績の追込穴(6%上限)"
         },
         {
-          "mark": "☆",
+          "mark": "◯",
           "role": "外枠抑え候補",
           "num": 16,
           "name": "モーニングマジック",
           "style": "差",
           "weight": "",
-          "f": 12.2,
+          "f": 12.7,
           "fFund": 3.2,
-          "q": 3.3,
+          "q": 2.7,
           "wUsed": 0.35,
           "top2": 23.2,
           "top3": 34.2,
@@ -8380,31 +8369,15 @@
           "comment": "8枠外目枠利も近走平均7.5着で抑えまで"
         },
         {
-          "mark": "△",
-          "role": "中枠先行割引",
-          "num": 8,
-          "name": "アイファースキャン",
-          "style": "先",
-          "weight": "",
-          "f": 8.8,
-          "fFund": 2.2,
-          "q": 2.5,
-          "wUsed": 0.35,
-          "top2": 16.7,
-          "top3": 24.6,
-          "odds": 263.9,
-          "comment": "4枠先行も中枠砂被り懸念と近走7.5着で割引"
-        },
-        {
-          "mark": "△",
+          "mark": "▲",
           "role": "1枠砂被りハザード",
           "num": 1,
           "name": "パフ",
           "style": "追",
           "weight": "",
-          "f": 7.3,
+          "f": 11.4,
           "fFund": 1.5,
-          "q": 2.8,
+          "q": 1.4,
           "wUsed": 0.35,
           "top2": 13.9,
           "top3": 20.4,
@@ -8413,30 +8386,30 @@
         },
         {
           "mark": "△",
-          "role": "2枠追込砂被り割引",
-          "num": 3,
-          "name": "シゲルソロソロ",
-          "style": "追",
+          "role": "3番手Triangle軸",
+          "num": 12,
+          "name": "サンドブラスト",
+          "style": "差",
           "weight": "",
-          "f": 6.9,
-          "fFund": 1.5,
-          "q": 2.6,
+          "f": 5.5,
+          "fFund": 14.8,
+          "q": 0.7,
           "wUsed": 0.35,
-          "top2": 13.1,
-          "top3": 19.3,
-          "odds": 75.2,
-          "comment": "0.2s差実績も2枠追込で砂被りリスク大"
+          "top2": 39.9,
+          "top3": 58.8,
+          "odds": 96.0,
+          "comment": "6枠スムーズ+戸崎圭騎手で3番手評価"
         },
         {
-          "mark": "無",
+          "mark": "☆",
           "role": "決定力不足割引",
           "num": 10,
           "name": "バルダンツァ",
           "style": "差",
           "weight": "",
-          "f": 4.6,
+          "f": 12.2,
           "fFund": 1.0,
-          "q": 1.5,
+          "q": 2.2,
           "wUsed": 0.35,
           "top2": 8.7,
           "top3": 12.9,
@@ -8444,15 +8417,31 @@
           "comment": "5枠差しも決定力不足+近走平均7.5着と低調"
         },
         {
-          "mark": "無",
+          "mark": "△",
+          "role": "展開ハマり警戒",
+          "num": 9,
+          "name": "レーウィン",
+          "style": "差",
+          "weight": "",
+          "f": 5.5,
+          "fFund": 5.2,
+          "q": 0.6,
+          "wUsed": 0.35,
+          "top2": 34.8,
+          "top3": 51.2,
+          "odds": 102.1,
+          "comment": "0.2s差実績ある差し馬で展開ハマり警戒"
+        },
+        {
+          "mark": "△",
           "role": "1枠砂被りハザード",
           "num": 2,
           "name": "キョウエイカンセ",
           "style": "差",
           "weight": "",
-          "f": 3.1,
+          "f": 10.8,
           "fFund": 0.7,
-          "q": 0.9,
+          "q": 3.1,
           "wUsed": 0.35,
           "top2": 5.9,
           "top3": 8.7,
@@ -8460,15 +8449,15 @@
           "comment": "ナダル+0.2s差実績も1枠砂被りハザード大"
         },
         {
-          "mark": "無",
+          "mark": "△",
           "role": "超人気薄追込",
           "num": 5,
           "name": "メイショウツヨキ",
           "style": "追",
           "weight": "",
-          "f": 1.5,
+          "f": 5.2,
           "fFund": 0.2,
-          "q": 0.3,
+          "q": 4.4,
           "wUsed": 0.35,
           "top2": 2.8,
           "top3": 4.2,
@@ -8476,15 +8465,15 @@
           "comment": "ルメール騎乗も追込脚質+超人気薄で上位困難"
         },
         {
-          "mark": "無",
+          "mark": "△",
           "role": "内枠砂被り懸念",
           "num": 6,
           "name": "マジッククッキー",
           "style": "差",
           "weight": "",
-          "f": 1.1,
+          "f": 3.8,
           "fFund": 0.2,
-          "q": 2.2,
+          "q": 50.9,
           "wUsed": 0.35,
           "top2": 2.1,
           "top3": 3.1,
@@ -8498,9 +8487,9 @@
           "name": "セギレエルビエント",
           "style": "先",
           "weight": "",
-          "f": 0.8,
+          "f": 2.8,
           "fFund": 0.2,
-          "q": 22.5,
+          "q": 6.0,
           "wUsed": 0.3,
           "top2": 1.5,
           "top3": 2.2,
@@ -8514,9 +8503,9 @@
           "name": "サンマルノヴェル",
           "style": "差",
           "weight": "",
-          "f": 0.8,
+          "f": 2.8,
           "fFund": 0.2,
-          "q": 0.1,
+          "q": 2.5,
           "wUsed": 0.35,
           "top2": 1.5,
           "top3": 2.2,
@@ -8530,9 +8519,9 @@
           "name": "アルデトップガン",
           "style": "差",
           "weight": "",
-          "f": 0.4,
+          "f": 1.4,
           "fFund": 0.1,
-          "q": 8.5,
+          "q": 5.4,
           "wUsed": 0.35,
           "top2": 0.8,
           "top3": 1.1,
@@ -8546,9 +8535,9 @@
           "name": "カルパ",
           "style": "先",
           "weight": "",
-          "f": 0.4,
+          "f": 1.4,
           "fFund": 0.2,
-          "q": 3.5,
+          "q": 10.1,
           "wUsed": 0.35,
           "top2": 0.8,
           "top3": 1.1,
@@ -8562,18 +8551,50 @@
           "name": "ジャンヌドゥレーヴ",
           "style": "追",
           "weight": "",
-          "f": 0.4,
+          "f": 1.4,
           "fFund": 0.1,
-          "q": 2.0,
+          "q": 6.9,
           "wUsed": 0.35,
           "top2": 0.8,
           "top3": 1.1,
           "odds": 10.8,
           "comment": "F:0.2s差実績の5-15倍帯追込/前崩れ時の翼抑え"
+        },
+        {
+          "mark": "無",
+          "role": "中枠先行割引",
+          "num": 8,
+          "name": "アイファースキャン",
+          "style": "先",
+          "weight": "",
+          "f": 5.5,
+          "fFund": 2.2,
+          "q": 0.2,
+          "wUsed": 0.35,
+          "top2": 16.7,
+          "top3": 24.6,
+          "odds": 263.9,
+          "comment": "4枠先行も中枠砂被り懸念と近走7.5着で割引"
+        },
+        {
+          "mark": "無",
+          "role": "2枠追込砂被り割引",
+          "num": 3,
+          "name": "シゲルソロソロ",
+          "style": "追",
+          "weight": "",
+          "f": 5.5,
+          "fFund": 1.5,
+          "q": 0.8,
+          "wUsed": 0.35,
+          "top2": 13.1,
+          "top3": 19.3,
+          "odds": 75.2,
+          "comment": "0.2s差実績も2枠追込で砂被りリスク大"
         }
       ],
       "wR": 0.75,
-      "m3": 51.9,
+      "m3": 57.1,
       "coreConnections": [
         [
           12,
@@ -8595,7 +8616,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "15が揉まれ崩れでも18-12-11の6〜8枠差し網で防衛可",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "芝発進16頭立てTypeB+。1.7倍6番の砂被り警戒しつつ7-8枠先行と差し1番手を評価。",
       "coreSyntheticOdds": 6.82,
       "pivotType": "Pass",
@@ -8605,7 +8626,7 @@
       "expectedRoi": 118.5,
       "intradayBiasConsistentR": 0,
       "isGraded": false,
-      "maxEv": 4.12,
+      "maxEv": 3.96,
       "wideOddsMap": {
         "2-5": 45.3,
         "2-6": 7.1,
@@ -8747,7 +8768,8 @@
       },
       "resultStatus": "💤 見送りPass (◎オッズ96.0倍が上位軸適正帯(1.4-7.0)外)",
       "avgCoreWide": 36.37,
-      "maxOverlayRatio": 5.25
+      "maxOverlayRatio": 5.76,
+      "preRank": "Pass"
     },
     {
       "raceId": "202605050711",
@@ -8777,7 +8799,7 @@
           "name": "シャンパンカラー",
           "style": "追",
           "weight": "514(-2)",
-          "f": 14.0,
+          "f": 12.5,
           "fFund": 6.4,
           "q": 2.5,
           "wUsed": 0.65,
@@ -8789,27 +8811,11 @@
         {
           "mark": "◯",
           "role": "強調材料乏しい",
-          "num": 2,
-          "name": "レッドシュヴェルト",
-          "style": "追",
-          "weight": "478(0)",
-          "f": 13.6,
-          "fFund": 5.8,
-          "q": 2.7,
-          "wUsed": 0.65,
-          "top2": 25.8,
-          "top3": 38.1,
-          "odds": 26.9,
-          "comment": "F:ルメール騎手(H:Top騎手)"
-        },
-        {
-          "mark": "▲",
-          "role": "強調材料乏しい",
           "num": 7,
           "name": "ウイントワイライト",
           "style": "追",
           "weight": "462(-2)",
-          "f": 13.6,
+          "f": 12.8,
           "fFund": 5.4,
           "q": 2.8,
           "wUsed": 0.65,
@@ -8819,13 +8825,29 @@
           "comment": "F:馬体-2kg絞り(H:好仕上)"
         },
         {
+          "mark": "▲",
+          "role": "強調材料乏しい",
+          "num": 2,
+          "name": "レッドシュヴェルト",
+          "style": "追",
+          "weight": "478(0)",
+          "f": 12.7,
+          "fFund": 5.8,
+          "q": 2.7,
+          "wUsed": 0.65,
+          "top2": 25.8,
+          "top3": 38.1,
+          "odds": 26.9,
+          "comment": "F:ルメール騎手(H:Top騎手)"
+        },
+        {
           "mark": "☆",
           "role": "強調材料乏しい",
           "num": 14,
           "name": "エンペラーズソード",
           "style": "逃",
           "weight": "506(+6)",
-          "f": 11.3,
+          "f": 12.2,
           "fFund": 4.5,
           "q": 2.6,
           "wUsed": 0.65,
@@ -8841,7 +8863,7 @@
           "name": "ガロンヌ",
           "style": "追",
           "weight": "466(0)",
-          "f": 11.0,
+          "f": 11.7,
           "fFund": 6.6,
           "q": 1.7,
           "wUsed": 0.65,
@@ -8857,7 +8879,7 @@
           "name": "キョウエイブリッサ",
           "style": "追",
           "weight": "488(+4)",
-          "f": 9.6,
+          "f": 10.4,
           "fFund": 4.9,
           "q": 1.9,
           "wUsed": 0.65,
@@ -8868,108 +8890,12 @@
         },
         {
           "mark": "△",
-          "role": "超穴抑え上限",
-          "num": 13,
-          "name": "ブルーミンデザイン",
-          "style": "先",
-          "weight": "496(+4)",
-          "f": 6.3,
-          "fFund": 6.1,
-          "q": 0.8,
-          "wUsed": 0.65,
-          "top2": 12.0,
-          "top3": 17.6,
-          "odds": 87.1,
-          "comment": "F:0.2s差実績(H:巻き返し)"
-        },
-        {
-          "mark": "無",
-          "role": "超穴抑え上限",
-          "num": 8,
-          "name": "クルゼイロドスル",
-          "style": "追",
-          "weight": "502(+4)",
-          "f": 5.3,
-          "fFund": 4.9,
-          "q": 0.7,
-          "wUsed": 0.65,
-          "top2": 10.1,
-          "top3": 14.8,
-          "odds": 91.3,
-          "comment": "F:4枠・近走平均7.5着"
-        },
-        {
-          "mark": "無",
-          "role": "超穴抑え上限",
-          "num": 9,
-          "name": "ファインライン",
-          "style": "追",
-          "weight": "490(-8)",
-          "f": 4.7,
-          "fFund": 5.4,
-          "q": 0.5,
-          "wUsed": 0.65,
-          "top2": 8.9,
-          "top3": 13.2,
-          "odds": 119.2,
-          "comment": "F:馬体-8kg絞り(H:好仕上)"
-        },
-        {
-          "mark": "無",
-          "role": "超穴抑え上限",
-          "num": 1,
-          "name": "シンフォーエバー",
-          "style": "先",
-          "weight": "518(0)",
-          "f": 3.7,
-          "fFund": 5.0,
-          "q": 0.4,
-          "wUsed": 0.65,
-          "top2": 7.0,
-          "top3": 10.4,
-          "odds": 160.7,
-          "comment": "F:1枠・近走平均7.5着"
-        },
-        {
-          "mark": "無",
-          "role": "超穴抑え上限",
-          "num": 18,
-          "name": "レディントン",
-          "style": "先",
-          "weight": "470(+4)",
-          "f": 2.3,
-          "fFund": 5.0,
-          "q": 0.2,
-          "wUsed": 0.65,
-          "top2": 4.4,
-          "top3": 6.4,
-          "odds": 270.4,
-          "comment": "F:8枠・近走平均7.5着"
-        },
-        {
-          "mark": "無",
-          "role": "超穴抑え上限",
-          "num": 12,
-          "name": "レディマリオン",
-          "style": "差",
-          "weight": "452(0)",
-          "f": 1.7,
-          "fFund": 4.9,
-          "q": 0.1,
-          "wUsed": 0.65,
-          "top2": 3.2,
-          "top3": 4.8,
-          "odds": 427.9,
-          "comment": "F:6枠・近走平均7.5着"
-        },
-        {
-          "mark": "無",
           "role": "最安定Top-3軸",
           "num": 4,
           "name": "マジックサンズ",
           "style": "追",
           "weight": "514(-2)",
-          "f": 0.7,
+          "f": 0.8,
           "fFund": 0.2,
           "q": 21.5,
           "wUsed": 0.65,
@@ -8985,7 +8911,7 @@
           "name": "ダノンセンチュリー",
           "style": "差",
           "weight": "456(-4)",
-          "f": 0.7,
+          "f": 0.8,
           "fFund": 0.2,
           "q": 18.4,
           "wUsed": 0.65,
@@ -9001,7 +8927,7 @@
           "name": "アドマイヤクワッズ",
           "style": "先",
           "weight": "478(0)",
-          "f": 0.7,
+          "f": 0.8,
           "fFund": 0.2,
           "q": 13.8,
           "wUsed": 0.65,
@@ -9057,18 +8983,114 @@
           "top3": 0.8,
           "odds": 14.7,
           "comment": "H:モーリス産駒の5-15倍帯差し穴/展開嵌り抑え"
+        },
+        {
+          "mark": "無",
+          "role": "超穴抑え上限",
+          "num": 13,
+          "name": "ブルーミンデザイン",
+          "style": "先",
+          "weight": "496(+4)",
+          "f": 5.5,
+          "fFund": 6.1,
+          "q": 0.8,
+          "wUsed": 0.65,
+          "top2": 12.0,
+          "top3": 17.6,
+          "odds": 87.1,
+          "comment": "F:0.2s差実績(H:巻き返し)"
+        },
+        {
+          "mark": "無",
+          "role": "超穴抑え上限",
+          "num": 8,
+          "name": "クルゼイロドスル",
+          "style": "追",
+          "weight": "502(+4)",
+          "f": 5.5,
+          "fFund": 4.9,
+          "q": 0.7,
+          "wUsed": 0.65,
+          "top2": 10.1,
+          "top3": 14.8,
+          "odds": 91.3,
+          "comment": "F:4枠・近走平均7.5着"
+        },
+        {
+          "mark": "無",
+          "role": "超穴抑え上限",
+          "num": 9,
+          "name": "ファインライン",
+          "style": "追",
+          "weight": "490(-8)",
+          "f": 5.1,
+          "fFund": 5.4,
+          "q": 0.5,
+          "wUsed": 0.65,
+          "top2": 8.9,
+          "top3": 13.2,
+          "odds": 119.2,
+          "comment": "F:馬体-8kg絞り(H:好仕上)"
+        },
+        {
+          "mark": "無",
+          "role": "超穴抑え上限",
+          "num": 1,
+          "name": "シンフォーエバー",
+          "style": "先",
+          "weight": "518(0)",
+          "f": 4.0,
+          "fFund": 5.0,
+          "q": 0.4,
+          "wUsed": 0.65,
+          "top2": 7.0,
+          "top3": 10.4,
+          "odds": 160.7,
+          "comment": "F:1枠・近走平均7.5着"
+        },
+        {
+          "mark": "無",
+          "role": "超穴抑え上限",
+          "num": 18,
+          "name": "レディントン",
+          "style": "先",
+          "weight": "470(+4)",
+          "f": 2.5,
+          "fFund": 5.0,
+          "q": 0.2,
+          "wUsed": 0.65,
+          "top2": 4.4,
+          "top3": 6.4,
+          "odds": 270.4,
+          "comment": "F:8枠・近走平均7.5着"
+        },
+        {
+          "mark": "無",
+          "role": "超穴抑え上限",
+          "num": 12,
+          "name": "レディマリオン",
+          "style": "差",
+          "weight": "452(0)",
+          "f": 1.8,
+          "fFund": 4.9,
+          "q": 0.1,
+          "wUsed": 0.65,
+          "top2": 3.2,
+          "top3": 4.8,
+          "odds": 427.9,
+          "comment": "F:6枠・近走平均7.5着"
         }
       ],
       "wR": 0.7,
-      "m3": 49.3,
+      "m3": 48.2,
       "coreConnections": [
         [
           5,
-          2
+          7
         ],
         [
           5,
-          7
+          2
         ],
         [
           5,
@@ -9082,7 +9104,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎4番破綻時は◯15-▲3の防衛線カバー。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "東京芝1600の瞬発戦。好仕上げ4・15番を核に、内枠先行3番と絞り11番の中穴を翼優先。",
       "coreSyntheticOdds": 11.53,
       "pivotType": "Pass",
@@ -9142,7 +9164,7 @@
         "16-17": 48.1
       },
       "hasLiveOdds": true,
-      "maxEv": 4.0,
+      "maxEv": 3.58,
       "weightsAnnounced": true,
       "actualTop3": [
         {
@@ -9231,7 +9253,8 @@
       "resultStatus": "💤 見送りPass (◎オッズ28.6倍が上位軸適正帯(1.4-7.0)外)",
       "usedModel": "gemini-4-neon(MEDIUM)",
       "avgCoreWide": 50.07,
-      "maxOverlayRatio": 5.6
+      "maxOverlayRatio": 5.0,
+      "preRank": "Pass"
     },
     {
       "raceId": "202605050712",
@@ -9616,7 +9639,7 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎14番破綻時は◯8-▲10の防衛線カバー。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_jra_box_split",
       "scenario": "東京12R(芝2400m・良) 実測N_lead=3頭 / 2-Stage融合(wR=0.65, M3=43.8%)。3シナリオ混合(S1:35% / S2:40% / S3:25%)で全18頭を厳密演算。",
       "maxEv": 0.87,
       "coreSyntheticOdds": 1.19,
@@ -9651,10 +9674,11 @@
         "umatan": [],
         "sanrenpuku": []
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)",
       "avgCoreWide": 3.7,
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
-      "maxOverlayRatio": 1.13
+      "passReason": "AI未到達のため見送り（事前候補:A）",
+      "maxOverlayRatio": 1.13,
+      "preRank": "A"
     }
   ],
   "trackBiases": [
@@ -9671,7 +9695,7 @@
       "consistentR": 12
     }
   ],
-  "engineVer": "v12.4-neon",
+  "engineVer": "v12.6-neon",
   "updatedAt": "2026-11-28 20:12 JST",
   "aiPlan": "JRA:plan2_neon(Neon統一) / NAR:無料枠",
   "multiLeg": {

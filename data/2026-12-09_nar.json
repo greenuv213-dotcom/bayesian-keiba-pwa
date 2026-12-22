@@ -243,8 +243,8 @@
           8
         ],
         [
-          12,
-          8
+          11,
+          10
         ]
       ],
       "portfolioRules": {
@@ -254,13 +254,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎11番破綻時は◯12-▲8の防衛線カバー。 期待値(EV)重視設計。 妙味の薄い危険視1番は割引。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "船橋9R(ダ1200m・良) 3シナリオ混合(S1:35% / S3:25%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.82,
-      "coreSyntheticOdds": 1.02,
-      "avgCoreWide": 3.23,
+      "coreSyntheticOdds": 0.98,
+      "avgCoreWide": 3.03,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:S）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -351,8 +351,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.01
+      "resultStatus": "💤 AI未到達見送り (事前候補:S)",
+      "maxOverlayRatio": 1.01,
+      "preRank": "S"
     },
     {
       "raceId": "202643120910",
@@ -595,8 +596,8 @@
           4
         ],
         [
-          11,
-          4
+          9,
+          5
         ]
       ],
       "portfolioRules": {
@@ -606,13 +607,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎9番破綻時は◯11-▲4の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "船橋10R(ダ1200m・良) 3シナリオ混合(S1:25% / S3:40%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.89,
-      "coreSyntheticOdds": 1.06,
-      "avgCoreWide": 3.4,
+      "coreSyntheticOdds": 1.01,
+      "avgCoreWide": 3.17,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:A）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -703,8 +704,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.13
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)",
+      "maxOverlayRatio": 1.13,
+      "preRank": "A"
     },
     {
       "raceId": "202643120911",
@@ -981,8 +983,8 @@
           7
         ],
         [
-          12,
-          7
+          13,
+          5
         ]
       ],
       "portfolioRules": {
@@ -992,13 +994,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎13番破綻時は◯12-▲7の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "船橋11R(ダ1000m・良) 3シナリオ混合(S1:25% / S3:40%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.92,
-      "coreSyntheticOdds": 1.13,
-      "avgCoreWide": 3.47,
+      "coreSyntheticOdds": 1.15,
+      "avgCoreWide": 3.53,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:S）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -1089,8 +1091,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.16
+      "resultStatus": "💤 AI未到達見送り (事前候補:S)",
+      "maxOverlayRatio": 1.16,
+      "preRank": "S"
     },
     {
       "raceId": "202643120912",
@@ -1343,11 +1346,11 @@
       "coreConnections": [
         [
           5,
-          6
+          4
         ],
         [
           5,
-          10
+          6
         ]
       ],
       "portfolioRules": {
@@ -1357,13 +1360,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎5番破綻時は◯4-▲6の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "船橋12R(ダ1000m・良) 3シナリオ混合(S1:25% / S3:40%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 1.21,
-      "coreSyntheticOdds": 1.45,
-      "avgCoreWide": 2.9,
+      "coreSyntheticOdds": 1.18,
+      "avgCoreWide": 2.45,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:S）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -1454,8 +1457,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.6
+      "resultStatus": "💤 AI未到達見送り (事前候補:S)",
+      "maxOverlayRatio": 1.6,
+      "preRank": "S"
     },
     {
       "raceId": "202650120911",
@@ -1681,8 +1685,8 @@
           5
         ],
         [
-          8,
-          5
+          10,
+          6
         ]
       ],
       "portfolioRules": {
@@ -1692,13 +1696,13 @@
         "singleLongshotCapPct": 0.25
       },
       "counterfactualAudit": "◎10番破綻時は◯8-▲5の防衛線カバー。 期待値(EV)重視設計。",
-      "strategyProfile": "v12.4_box_overlay",
+      "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "園田11R(ダ1870m・良) 3シナリオ混合(S1:30% / S3:35%)で全頭を厳密期待値演算。v12.3 ROI特化",
       "maxEv": 0.93,
-      "coreSyntheticOdds": 0.91,
-      "avgCoreWide": 2.87,
+      "coreSyntheticOdds": 0.89,
+      "avgCoreWide": 2.8,
       "pivotType": "Pass",
-      "passReason": "AI未到達(事前算出のみ)のため実購入対象外",
+      "passReason": "AI未到達のため見送り（事前候補:A）",
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -1789,8 +1793,9 @@
           }
         ]
       },
-      "resultStatus": "💤 見送りPass (AI未到達(事前算出のみ)のため実購入対象外)",
-      "maxOverlayRatio": 1.21
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)",
+      "maxOverlayRatio": 1.21,
+      "preRank": "A"
     }
   ],
   "multiLeg": {
@@ -1815,7 +1820,7 @@
           {
             "num": 9,
             "name": "フークアンビション",
-            "f": 19.1,
+            "f": 24.2,
             "fFund": 7.8,
             "q": 27.5,
             "odds": 3.1,
@@ -1824,7 +1829,7 @@
           {
             "num": 11,
             "name": "ラジエーション",
-            "f": 14.7,
+            "f": 18.6,
             "fFund": 7.5,
             "q": 19.3,
             "odds": 4.3,
@@ -1833,7 +1838,7 @@
           {
             "num": 5,
             "name": "クニノハッピー",
-            "f": 10.5,
+            "f": 13.3,
             "fFund": 8.6,
             "q": 10.1,
             "odds": 7.8,
@@ -1842,7 +1847,7 @@
           {
             "num": 4,
             "name": "クラウンブラヴォー",
-            "f": 10.2,
+            "f": 12.9,
             "fFund": 9.3,
             "q": 9.0,
             "odds": 8.7,
@@ -1851,7 +1856,7 @@
           {
             "num": 6,
             "name": "ゴルトリッチ",
-            "f": 9.3,
+            "f": 11.8,
             "fFund": 7.8,
             "q": 9.2,
             "odds": 8.5,
@@ -1860,7 +1865,7 @@
           {
             "num": 2,
             "name": "ビットコイン",
-            "f": 7.9,
+            "f": 10.0,
             "fFund": 9.1,
             "q": 6.2,
             "odds": 12.3,
@@ -1869,7 +1874,7 @@
           {
             "num": 3,
             "name": "セイショウフジ",
-            "f": 7.2,
+            "f": 9.1,
             "fFund": 9.5,
             "q": 5.2,
             "odds": 14.5,
@@ -1921,7 +1926,7 @@
           {
             "num": 13,
             "name": "ハーフブルー",
-            "f": 15.6,
+            "f": 21.6,
             "fFund": 7.2,
             "q": 21.0,
             "odds": 4.0,
@@ -1930,7 +1935,7 @@
           {
             "num": 12,
             "name": "キングスバリー",
-            "f": 12.7,
+            "f": 17.6,
             "fFund": 8.8,
             "q": 12.7,
             "odds": 6.4,
@@ -1939,7 +1944,7 @@
           {
             "num": 7,
             "name": "ギガース",
-            "f": 12.0,
+            "f": 16.6,
             "fFund": 6.3,
             "q": 15.9,
             "odds": 5.2,
@@ -1948,7 +1953,7 @@
           {
             "num": 5,
             "name": "コパノパサディナ",
-            "f": 10.4,
+            "f": 14.4,
             "fFund": 9.2,
             "q": 9.0,
             "odds": 8.8,
@@ -1957,7 +1962,7 @@
           {
             "num": 8,
             "name": "ワンダーランド",
-            "f": 7.6,
+            "f": 10.5,
             "fFund": 8.5,
             "q": 6.0,
             "odds": 12.8,
@@ -1966,7 +1971,7 @@
           {
             "num": 9,
             "name": "メンコイボクチャン",
-            "f": 7.1,
+            "f": 9.8,
             "fFund": 6.3,
             "q": 7.1,
             "odds": 10.9,
@@ -1975,7 +1980,7 @@
           {
             "num": 3,
             "name": "ザイデルバスト",
-            "f": 6.9,
+            "f": 9.5,
             "fFund": 7.0,
             "q": 6.3,
             "odds": 12.2,
@@ -2027,7 +2032,7 @@
           {
             "num": 5,
             "name": "ミルフルール",
-            "f": 37.6,
+            "f": 42.9,
             "fFund": 8.4,
             "q": 54.8,
             "odds": 1.6,
@@ -2036,7 +2041,7 @@
           {
             "num": 4,
             "name": "マナフラッシュ",
-            "f": 14.2,
+            "f": 16.2,
             "fFund": 8.6,
             "q": 12.3,
             "odds": 6.4,
@@ -2045,7 +2050,7 @@
           {
             "num": 6,
             "name": "エクセレンアーサー",
-            "f": 10.4,
+            "f": 11.9,
             "fFund": 10.2,
             "q": 6.5,
             "odds": 11.6,
@@ -2054,7 +2059,7 @@
           {
             "num": 10,
             "name": "クリノウィリアム",
-            "f": 10.0,
+            "f": 11.4,
             "fFund": 7.4,
             "q": 8.3,
             "odds": 9.2,
@@ -2063,7 +2068,7 @@
           {
             "num": 8,
             "name": "チェルカトローヴァ",
-            "f": 5.8,
+            "f": 6.6,
             "fFund": 7.4,
             "q": 3.6,
             "odds": 19.7,
@@ -2072,7 +2077,7 @@
           {
             "num": 1,
             "name": "ボディコンシャス",
-            "f": 5.6,
+            "f": 6.4,
             "fFund": 7.8,
             "q": 7.0,
             "odds": 10.8,
@@ -2081,7 +2086,7 @@
           {
             "num": 3,
             "name": "フィレタン",
-            "f": 4.0,
+            "f": 4.6,
             "fFund": 7.0,
             "q": 2.2,
             "odds": 31.9,
@@ -2152,7 +2157,7 @@
       "consistentR": 12
     }
   ],
-  "engineVer": "v12.4-neon",
+  "engineVer": "v12.6-neon",
   "aiPlan": "JRA:v12.4 Neon統一 ／ NAR:無料枠稼働",
   "updatedAt": "2026-12-10 22:06 JST",
   "narEarlyResults": {
