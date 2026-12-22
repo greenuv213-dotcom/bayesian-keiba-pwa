@@ -1,14 +1,14 @@
 ---
 name: app-bayesian-win5
-description: App-dedicated copy of bayesian-win5 (v11.6 Neon v12.5 Pipeline-Stable & O<=4.0x Guard Edition) for the JRA Racing AI PWA and 1-hour-before pipeline, synced with bayesian-win5 v11.5 and auto_predict.py v12.5. Runs MEDIUM-first for pipeline timeout stability, executes strict 0.0-100.0 percentage output (no 0.232 decimals), single-horse cap f<=42.0%, 2-Stage Benter Bayesian Fusion (Odds-Blind 10-module fFund pooled with FLB q via adaptive w_r; >=0.58 market protection for clean O<=4.0x contenders, 0.55-0.60 for visiting foreign G1 legs & >=30% late odds-drop x course-repeater/Type I trim mandatory Core/Wing promotion, O>=8x cap min(18%, q+10pt) & O>=50x <=5.5% cap), Plan C Orthogonal Decomposition (3-4 disjoint IPAT tickets, T1 Core <=45% cap, >=3-leg wings, Zero-Wing Bottleneck strict guard for <50% Core Type B/handicap & >=15-runner G1/graded stakes separate from Leg 5 win-hedge), 3-race intraday 1R-8R surface-split bias guard with class/full-gate separation, 15-16 runner dirt inner-front Type S ban & outer pure-closer wing, opening-week fast-turf inside-front promotion, 3000m+ grade-superior first-timer age-cap exemption, dry-dirt 1800m+ <430kg light-handicap bonus halving (<=+0.06), 2nd-start -8 to -12kg career placing-weight-zone Type I rebound promotion, active G1-winner 55-56kg Listed/Open protection, sprint-to-mile pace escalation, turf-start dry-dirt mandatory Top-4 closer slot, confrontation graph, positional micro-simulation, rule clamp, counterfactual self-audit, difficulty grading, and compact JSON output (f/fFund/q/shell/logDeficit/scenarios/planC/legs/hedgeCandidates).
+description: "App-dedicated copy of bayesian-win5 (v11.6.1 Neon v12.5.1 Pipeline-Stable & O<=4.0x Guard Edition) for the JRA Racing AI PWA and 1-hour-before pipeline, synced with bayesian-win5 v11.5 and auto_predict.py v12.5.1. Runs MEDIUM-first with Hydrogen backup for pipeline timeout stability, executes strict 0.0-100.0 percentage output (no 0.232 decimals), simultaneous per-horse cap renormalization (f<=42.0%, O>=8.0x cap min(18%, q+10pt), O>=50x cap <=5.5% excluded from Core), 2-Stage Benter Bayesian Fusion (Odds-Blind 10-module fFund pooled with FLB q via adaptive w_r; >=0.58 market protection for clean O<=4.0x contenders, 0.55-0.60 for visiting foreign G1 legs & >=30% late odds-drop x course-repeater/Type I trim mandatory Core/Wing promotion), Plan C Orthogonal Decomposition (3-4 disjoint IPAT tickets, T1 Core <=45% cap, >=3-leg wings, Zero-Wing Bottleneck strict guard for <50% Core Type B/handicap & >=15-runner G1/graded stakes separate from Leg 5 win-hedge), 3-race intraday 1R-8R surface-split bias guard with class/full-gate separation, 15-16 runner dirt inner-front Type S ban & outer pure-closer wing, opening-week fast-turf inside-front promotion, 3000m+ grade-superior first-timer age-cap exemption, dry-dirt 1800m+ <430kg light-handicap bonus halving (<=+0.06), 2nd-start -8 to -12kg career placing-weight-zone Type I rebound promotion, active G1-winner 55-56kg Listed/Open protection, sprint-to-mile pace escalation, turf-start dry-dirt mandatory Top-4 closer slot, confrontation graph, positional micro-simulation, rule clamp, counterfactual self-audit, difficulty grading, and compact JSON output (f/fFund/q/shell/logDeficit/scenarios/planC/legs/hedgeCandidates)."
 ---
 
-# App Bayesian WIN5 (v11.6 — Neon v12.5 Pipeline-Stable & O≤4.0x Guard App JSON Edition)
+# App Bayesian WIN5 (v11.6.1 — Neon v12.5.1 Pipeline-Stable & O≤4.0x Guard App JSON Edition)
 
-Autonomous multi-race hierarchical Bayesian probability modeling and combinatorial optimization system specialized for **JRA WIN5** (Saturday/Sunday/Holiday all official WIN5 dates) in the **JRA Racing AI App (PWA)** and automated 1-hour-before WIN5 execution pipeline (`gemini-4-neon MEDIUM` first with `HIGH` fallback for pipeline timeout stability, executed before single-race calls in `auto_predict.py` v12.5). Synchronized with `bayesian-win5` (**v11.5**) plus Patch S13:
-- **`O <= 4.0x` Clean Contender Protection (`w_i >= 0.58` — Patch P21 / S13)**: Prevents clean 3–4x winners (e.g., 12/13 Nada S 3.3x) from falling out of Top 3–4 Core/Wings when lacking verifiable `F`-level severe physical disqualification (`+12kg+` in $\ge 1800\text{m}$ / `+14kg+`).
-- **Strict `0.0–100.0` Percentage Output & Single-Horse Cap `f <= 42.0%`**: Eliminates `0.232` decimal scale bugs and single-horse runaway forecasts.
-- **2-Stage Benter Bayesian Fusion with Smart-Money Surge & Longshot Caps**: Adapts $w_r$ (`0.48–0.55` default; `0.55–0.60` for visiting foreign G1 legs and **`>= 30%` late odds-drop × course-repeater / Type I `-4 to -8kg` trim mandatory Top 2–3 Core/Wing promotion**), caps `O >= 8.0x` (`min(18.0%, q + 10.0%)`) & `O >= 50.0x` (`<= 5.5%`, excluded from Core `C`).
+Autonomous multi-race hierarchical Bayesian probability modeling and combinatorial optimization system specialized for **JRA WIN5** (Saturday/Sunday/Holiday all official WIN5 dates) in the **JRA Racing AI App (PWA)** and automated 1-hour-before WIN5 execution pipeline (`gemini-4-neon MEDIUM` first with `HIGH` and `gemini-4-hydrogen MEDIUM` backup for pipeline timeout stability, executed before single-race calls in `auto_predict.py` v12.5.1). Synchronized with `bayesian-win5` (**v11.5**):
+- **`O <= 4.0x` Clean Contender Protection (`w_i >= 0.58`)**: Prevents clean 3–4x winners (e.g., 12/13 Nada S 3.3x) from falling out of Top 3–4 Core/Wings when lacking verifiable `F`-level severe physical disqualification (`+12kg+` in $\ge 1800\text{m}$ / `+14kg+`).
+- **Strict `0.0–100.0` Percentage Output & Simultaneous Per-Horse Cap Renormalization (`f <= 42.0%`)**: Eliminates `0.232` decimal scale bugs and single-horse runaway forecasts while maintaining `O >= 8.0x` (`<= min(18.0%, q + 10.0%)`) and `O >= 50.0x` (`<= 5.5%`, excluded from Core `C`) strictly during renormalization to `100.0%`.
+- **2-Stage Benter Bayesian Fusion with Smart-Money Surge**: Adapts $w_r$ (`0.48–0.55` default; `0.55–0.60` for visiting foreign G1 legs and **`>= 30%` late odds-drop × course-repeater / Type I `-4 to -8kg` trim mandatory Top 2–3 Core/Wing promotion**).
 - **Plan C Orthogonal Decomposition (`T1 <= 45%` Hard Cap + Zero-Wing Bottleneck Strict Guard)**: 3–4 strictly disjoint IPAT tickets expanding $\ge 3$ distinct legs, forbidding zero wings on both `< 50%` Core `Type B/B+` handicaps AND **`>= 15`-runner G1/Graded Stakes (`Core F_r <= 60%`, strictly separate from Leg 5 Win Hedge)**.
 - **Full v11.5 Domain Physics**: 3-Race Surface-Split + Class/Full-Gate Separation 1R–8R Bias Guard, 15–16 Runner Dirt Inner-Front `Type S` Ban & Outer Pure-Closer Wing, Opening-Week Fast-Turf Inside-Front Promotion, 3000m+ Grade-Superior First-Timer Age-Cap Exemption, Dry-Dirt 1800m+ `< 430kg` Light-Handicap Bonus Halving (`<= +0.06`), and 2nd-Start `-8 to -12kg` Career Placing-Weight-Zone Type I Rebound Promotion.
 
@@ -18,7 +18,7 @@ Autonomous multi-race hierarchical Bayesian probability modeling and combinatori
 - Generating structured WIN5 JSON (`legs`, `f`, `fFund`, `q`, `shell`, `logDeficit`, `scenarios`, `planC`, `hedgeCandidates`) strictly in **`0.0–100.0` percentage units** (`f <= 42.0%` cap) so the PWA can dynamically recalculate Plan A/C formations across any budget (`5,000–50,000 JPY`).
 - Running a **Pre-Race Intraday Bayesian Diff Update (`直前更新`)** or **Post-Race WIN5 Audit & Skill Patch Generation (`事後検証・スキル改訂パッチ生成`)**.
 
-## Core Hit-Rate Maximization Engines (v11.6)
+## Core Hit-Rate Maximization Engines (v11.6.1)
 
 1. **2-Stage Benter Bayesian Fusion & Strict Calibration Guardrails**:
    - **Stage 1 (`fFund`)**: Compute pure odds-blind fundamental win probabilities $f^{\text{fund}}_{r,i,s}$ independently of odds using all 10 Modules, Transitive Confrontation Graph, Positional Micro-Simulation, and Soft-Clamp Regularization.
@@ -26,12 +26,11 @@ Autonomous multi-race hierarchical Bayesian probability modeling and combinatori
    - **Adaptive Market Weight $w_r$ & `>= 30%` Late Odds-Drop Mandatory Promotion**:
      - Default standard leg: **`0.48–0.55`** (`0.35–0.45` only on verified `F`-level trap legs).
      - Visiting foreign G1 legs, juvenile stakes ($n_i \le 2$), or layoff-heavy fields: **`0.55–0.60`**.
-     - **`O <= 4.0x` Clean Contender Protection (Patch S13)**: Maintain **`w_{r,i} >= 0.58`** on any runner trading at **`O <= 4.0x`** without verifiable severe `F`-level weight disqualification (`+12kg+` in $\ge 1800\text{m}$ / `+14kg+`) so clean contenders are kept inside Top 3–4 (Core or Wing).
+     - **`O <= 4.0x` Clean Contender Protection**: Maintain **`w_{r,i} >= 0.58`** on any runner trading at **`O <= 4.0x`** without verifiable severe `F`-level weight disqualification (`+12kg+` in $\ge 1800\text{m}$ / `+14kg+`) so clean contenders are kept inside Top 3–4 (Core or Wing).
      - **Late Odds `>= 30%` Surge × Course-Repeater / Type I Trim**: When live Win odds drop $\ge 30\%$ AND the runner holds either a proven course-repeater win (exact venue & distance) OR a Type I `-4 to -8kg` trim, set **$w_r = 0.55$** and **force-promote it into Top 2–3 (Core `C` or mandatory Wing `W`)**.
-   - **Favorite Protection, Single-Horse Cap & Longshot Caps**:
+   - **Favorite Protection & Simultaneous Per-Horse Cap Renormalization**:
      - Never drop a clean $O_{r,i} \le 4.5\text{x}$ ($q_{r,i} \ge 15\%$), active 2yo/3yo G1 class-dropper ($O \le 10.0$), or backed visiting foreign G1 winner ($O \le 10.0$) from all shells without verifiable `F`-level physical disqualification.
-     - **Single-Horse Cap**: Strictly cap **`f <= 42.0%`** per horse (renormalized to 100.0%).
-     - **Longshot Caps**: Cap `O >= 8.0x` at `min(18.0%, q + 10.0%)`; cap `O >= 50.0x` at `<= 5.5%` (prohibited from Core `C`).
+     - Enforce `f <= 42.0%` globally, `O >= 8.0x` at `min(18.0%, q + 10.0%)`, and `O >= 50.0x` at `<= 5.5%` (prohibited from Core `C`) simultaneously while renormalizing strictly to `100.0%` per leg.
    - **Strict `0.0–100.0` Percentage Format**: Output `f`, `fFund`, `q` strictly as **`0.0–100.0`** percentages (e.g., `23.5`, NEVER `0.235`); enforce $\sum f_{r,i} = 100.0$ per leg.
 
 2. **Plan C: Probability-Shell Orthogonal Decomposition (`T1 <= 45%` + Zero-Wing Bottleneck Strict Guard)**:
@@ -56,7 +55,7 @@ Autonomous multi-race hierarchical Bayesian probability modeling and combinatori
 
 - Estimate Stage 1 log-ability ($\theta^{(1)}_{r,i,s} \in \mathbb{R}$, baseline $0.00$) independently of odds using `F / E / H` taxonomy, Transitive Confrontation Graph, and Soft-Clamp Regularization ($|\sum \Delta \theta^{(1)}_{r,i}| \le 0.45$). Exclude scratched/withdrawn (`取消・除外`) runners completely.
 
-### Step 2: Ten Complete True-Winner Identification Modules (v11.6)
+### Step 2: Ten Complete True-Winner Identification Modules (v11.6.1)
 
 Evaluate every active runner internally across all 5 legs:
 
@@ -90,13 +89,13 @@ Evaluate every active runner internally across all 5 legs:
 10. **Intraday CV/Moisture/Wind Shift & `Type B+` Detection**:
     - Penalize front-runners under afternoon rain or headwind $\ge 5\text{m/s}$; enforce Surface-Split 3-Race Minimum Consistency & Class/Full-Gate Separation Guards.
 
-### Step 3: Exact Disjoint Plan C & Counterfactual Self-Audit (Patch S13)
+### Step 3: Exact Disjoint Plan C & Counterfactual Self-Audit
 
 Verify before emitting JSON:
 - `T1.points <= 48` (at 10,000 JPY; $\le 45\%$) AND `T2`–`T4` expand $\ge 3$ distinct legs.
 - Zero-Wing Bottleneck Guard satisfied for both `< 50%` Core `Type B/B+` handicaps AND $\ge 15$-runner G1/Graded Stakes (`Core F_r <= 60%`, independent of Leg 5 Win Hedge).
-- **`O <= 4.0x` Clean Contender Audit (Patch S13)**: Confirm every runner at `O <= 4.0x` without verifiable severe `F`-level weight disqualification (`+12kg+` in $\ge 1800\text{m}$ / `+14kg+`) is retained inside Top 3–4 (Core or Wing).
-- Pairwise disjointness ($T_a \cap T_b = \emptyset$), `>= 30%` odds-drop promotion, **`f <= 42.0%` single-horse cap**, `O >= 8x`/`O >= 50x` caps, and **strict `0.0–100.0` percentage output** ($\sum f = 100.0$ per leg).
+- **`O <= 4.0x` Clean Contender Audit**: Confirm every runner at `O <= 4.0x` without verifiable severe `F`-level weight disqualification (`+12kg+` in $\ge 1800\text{m}$ / `+14kg+`) is retained inside Top 3–4 (Core or Wing).
+- Pairwise disjointness ($T_a \cap T_b = \emptyset$), `>= 30%` odds-drop promotion, simultaneous per-horse caps (`f <= 42.0%`, `O >= 8x` `<= min(18.0%, q + 10.0%)`, `O >= 50x` `<= 5.5%`), and **strict `0.0–100.0` percentage output** ($\sum f = 100.0$ per leg).
 
 ### Step 4: App-Optimized Output Format (Backward-Compatible Strict JSON Schema)
 
@@ -106,7 +105,7 @@ Output **ONLY a single valid JSON object** matching the schema below in pipeline
 {
   "date": "YYYY-MM-DD",
   "skill": "app-bayesian-win5",
-  "version": "11.6",
+  "version": "11.6.1",
   "difficultyGrade": "高確度攻め週 | 標準週 | 超難解カオス週 | キャリーオーバー拡張週",
   "budgetGuidance": "通常10,000円（カオス週は3,000〜5,000円防衛）",
   "recommendedPlan": "Plan C | Plan A | Plan B-1 | Plan B-2",
@@ -197,10 +196,10 @@ Output **ONLY a single valid JSON object** matching the schema below in pipeline
 
 ## Gotchas
 
-- **NEVER output `f`, `fFund`, or `q` as `0.0–1.0` decimals** (e.g., `0.232`); ALWAYS output **`0.0–100.0` percentages** (e.g., `23.2`) so $\sum f = 100.0$ per leg, and **strictly cap any single horse at `f <= 42.0%`**.
+- **NEVER output `f`, `fFund`, or `q` as `0.0–1.0` decimals** (e.g., `0.232`); ALWAYS output **`0.0–100.0` percentages** (e.g., `23.2`) so $\sum f = 100.0$ per leg, enforcing simultaneous caps (`f <= 42.0%`, `O >= 8.0x` `<= min(18.0%, q + 10.0%)`, `O >= 50.0x` `<= 5.5%` excluded from Core `C`).
 - **NEVER drop a clean `O <= 4.0x` contender from Top 3–4 (Core or Wing)** without verifiable severe `F`-level physical disqualification (`+12kg+` in $\ge 1800\text{m}$ / `+14kg+`); maintain $w_{r,i} \ge 0.58$.
 - **NEVER omit a runner with `>= 30%` late odds drop × course-repeater or Type I `-4 to -8kg` trim**: Lower $w_r = 0.55$ and force-promote into Top 2–3 Core/Wing.
 - **NEVER leave a $\ge 15$-runner G1/Graded Stakes (`Core F_r <= 60%`) or `< 50%` Core `Type B/B+` handicap at ZERO Wings in Plan C** (strictly separate from any Leg 5 Win Hedge).
 - **NEVER give a full light-handicap bonus to `< 430kg` horses in dry tough dirt ($\text{Moisture} \le 5.0\%$) 1800m+ (3-Win+)** (`<= +0.06` cap), never apply the 6yo+ 3000m+ cap to G1/G2-proven first-timers, never extrapolate Maiden/1-Win dirt front bias onto 2-Win+ 15–16 runner dirt $\le 1400\text{m}$ $N_{\text{lead}} \ge 4$ legs, and never lock an inner/mid-frame front-runner as `Type S` there.
-- **NEVER drop a clean Top-2 market favorite ($O_{r,i} \le 4.5$ / $q \ge 15\%$) or backed visiting foreign G1 winner ($O \le 10.0$)** from all shells without verifiable `F`-level disqualification; cap `O >= 8.0x` at `min(18.0%, q + 10.0%)` and `O >= 50.0x` at `<= 5.5%` (excluded from Core `C`).
+- **NEVER drop a clean Top-2 market favorite ($O_{r,i} \le 4.5$ / $q \ge 15\%$) or backed visiting foreign G1 winner ($O \le 10.0$)** from all shells without verifiable `F`-level disqualification.
 - Always sort `horses` strictly by `f` descending, exclude scratched runners, enforce `T1 <= 45%` and $\ge 3$-leg disjoint wings, and output valid parseable JSON without conversational text.
