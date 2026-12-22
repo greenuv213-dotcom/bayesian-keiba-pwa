@@ -26,16 +26,19 @@ if AI_PLAN == "plan2_neon":
     JRA_WIN5_G1_MODEL = CUSTOM_HIGH_MODEL or "gemini-4-neon"
     JRA_HIGH_MODEL = CUSTOM_HIGH_MODEL or "gemini-4-neon"
     JRA_FAST_MODEL = CUSTOM_FAST_MODEL or "gemini-4-neon"
+    JRA_BACKUP_MODEL = "gemini-4-hydrogen"
     DEFAULT_MAX_JRA_CALLS = 10
 elif AI_PLAN == "plan1_hydrogen":
     JRA_WIN5_G1_MODEL = CUSTOM_HIGH_MODEL or "gemini-4-hydrogen"
     JRA_HIGH_MODEL = CUSTOM_HIGH_MODEL or "gemini-4-hydrogen"
     JRA_FAST_MODEL = CUSTOM_FAST_MODEL or "gemini-4-hydrogen"
+    JRA_BACKUP_MODEL = "gemini-3.8-flash"
     DEFAULT_MAX_JRA_CALLS = 10
 else:
     JRA_WIN5_G1_MODEL = CUSTOM_HIGH_MODEL or "gemini-4-hydrogen"
     JRA_HIGH_MODEL = CUSTOM_HIGH_MODEL or "gemini-4-hydrogen"
     JRA_FAST_MODEL = CUSTOM_FAST_MODEL or "gemini-3.8-flash"
+    JRA_BACKUP_MODEL = "gemini-3.8-flash"
     DEFAULT_MAX_JRA_CALLS = 6
 
 NAR_FREE_HIGH_MODEL = "gemini-4-hydrogen"
@@ -52,13 +55,13 @@ def make_client(api_key: str, timeout_ms: int):
     except Exception:
         return genai.Client(api_key=api_key)
 
-# v12.5: リトライ連鎖による時間切れを防ぐため55秒/50秒上限へ短縮
+# リトライ連鎖による時間切れを防ぐため55秒/50秒上限
 jra_client = make_client(JRA_API_KEY, 55000)
 nar_free_client = make_client(NAR_FREE_API_KEY, 50000)
 
 os.makedirs("data", exist_ok=True)
 
-ENGINE_VER = "v12.5-neon"
+ENGINE_VER = "v12.5.1-neon"
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124.0.0.0"}
 
 # スレッド別Session（並列スクレイピングの安全性確保）
@@ -113,24 +116,29 @@ def get_soup(url: str) -> BeautifulSoup:
     txt = raw.decode("utf-8", errors="ignore") if b"utf-8" in raw[:1024].lower() else raw.decode("euc_jp", errors="ignore")
     return BeautifulSoup(txt, "html.parser")
 
-def cap_and_renormalize_probs(probs: list, cap: float = 45.0) -> list:
+def cap_and_renormalize_probs(probs: list, cap: float = 45.0, per_caps: list | None = None) -> list:
+    """単一馬上限＋馬別キャップ（50倍超5.5% / 8倍超min(18%, q+10pt)）を同時維持しつつ合計100%へ厳密再正規化"""
     if not probs:
         return []
+    n = len(probs)
     vals = [max(0.05, float(x)) for x in probs]
+    caps = [min(cap, float(per_caps[i])) for i in range(n)] if (per_caps and len(per_caps) == n) else [cap] * n
     s = sum(vals)
     if s <= 0:
-        return [100.0 / len(vals)] * len(vals)
-    vals = [x * 100.0 / s for x in vals]
-    if len(vals) * cap <= 100.0:
-        return vals
-    for _ in range(10):
-        over = [i for i, v in enumerate(vals) if v > cap + 1e-6]
+        vals = [100.0 / n] * n
+    else:
+        vals = [x * 100.0 / s for x in vals]
+    if sum(caps) <= 100.0 + 1e-6:
+        sc = max(1e-6, sum(caps))
+        return [c * 100.0 / sc for c in caps]
+    for _ in range(16):
+        over = [i for i in range(n) if vals[i] > caps[i] + 1e-6]
         if not over:
             break
-        excess = sum(vals[i] - cap for i in over)
+        excess = sum(vals[i] - caps[i] for i in over)
         for i in over:
-            vals[i] = cap
-        under = [i for i in range(len(vals)) if vals[i] < cap - 1e-6]
+            vals[i] = caps[i]
+        under = [i for i in range(n) if vals[i] < caps[i] - 1e-6]
         if not under:
             break
         u_sum = sum(vals[i] for i in under)
@@ -268,7 +276,7 @@ def fetch_race_list(ymd: str, mode: str = "jra") -> list:
             races.append({
                 "raceId": rid, "mode": mode, "venue": v, "raceNumber": rnum, "venueLabel": f"{v}{rnum}R",
                 "name": name, "surfaceDist": sdist or "", "postTime": ptime, "isNew": is_new, "isGraded": is_graded,
-                "rank": "Pending" if not is_new else "Pending", "preRank": "New" if is_new else "Pass",
+                "rank": "Pending", "preRank": "New" if is_new else "Pass",
                 "skill": skill, "predicted": False, "aiPredicted": False
             })
         return races
@@ -420,7 +428,6 @@ def fetch_full_shutuba(rid: str, mode: str = "jra", need_shutuba: bool = True, n
         odds_map, wide_map = fetch_live_odds_multi(base, rid, mode)
 
         if odds_only:
-            # 発走直前T-5〜T-38m高速オッズ更新モード（過去走HTMLをスキップ）
             for u_int, val in odds_map.items():
                 runners_by_num[u_int] = {"num": u_int, "odds": val}
             return "", [], list(runners_by_num.values()), "", "", {}, wide_map, False, ""
@@ -690,8 +697,19 @@ def sync_morning_odds_and_drops(old_horses: list, new_horses: list, has_live_odd
         else:
             h.pop("oddsDropPct", None)
 
+def build_per_horse_caps(odds_list: list, q_probs: list, has_live: bool, max_f_cap: float) -> list:
+    caps = []
+    for i, o in enumerate(odds_list):
+        if has_live and o >= 50.0:
+            caps.append(min(max_f_cap, 5.5))
+        elif has_live and o >= 8.0 and q_probs:
+            caps.append(min(max_f_cap, min(18.0, q_probs[i] + 10.0)))
+        else:
+            caps.append(max_f_cap)
+    return caps
+
 def enforce_prob_and_mark_caps(race: dict, max_f_cap: float = 45.0):
-    """Patch P19: 過去AI済キャッシュの45%超・50倍超▲進入違反を歪み最小で正規化修復"""
+    """過去AI済キャッシュの45%超・50倍超5.5%/▲禁止違反を馬別上限維持のまま正規化修復"""
     horses = race.get("horses") or []
     n = len(horses)
     if n < 3:
@@ -704,25 +722,15 @@ def enforce_prob_and_mark_caps(race: dict, max_f_cap: float = 45.0):
         inv_p = [math.pow(max(1.1, o if o > 1.0 else 99.0), -1.08) for o in odds_list]
         s_inv = max(1e-6, sum(inv_p))
         q_probs = [x * 100.0 / s_inv for x in inv_p]
+    per_caps = build_per_horse_caps(odds_list, q_probs, has_live, max_f_cap)
     f_vals = [max(0.05, float(h.get("f", 1.0) or 1.0)) for h in horses]
-    changed = False
+    changed = any(f_vals[i] > per_caps[i] + 0.05 for i in range(n))
     for i, o in enumerate(odds_list):
-        if has_live and o >= 50.0:
-            if f_vals[i] > 5.5:
-                f_vals[i] = 5.5
-                changed = True
-            if horses[i].get("mark") in ("◎", "◯", "▲"):
-                horses[i]["mark"] = "△"
-                changed = True
-        elif has_live and o >= 8.0 and q_probs:
-            cap_v = min(18.0, q_probs[i] + 10.0)
-            if f_vals[i] > cap_v + 0.05:
-                f_vals[i] = cap_v
-                changed = True
-    if max(f_vals) > max_f_cap + 0.05:
-        changed = True
+        if has_live and o >= 50.0 and horses[i].get("mark") in ("◎", "◯", "▲"):
+            horses[i]["mark"] = "△"
+            changed = True
     if changed:
-        f_vals = cap_and_renormalize_probs(f_vals, cap=max_f_cap)
+        f_vals = cap_and_renormalize_probs(f_vals, cap=max_f_cap, per_caps=per_caps)
         for i, h in enumerate(horses):
             h["f"] = round(f_vals[i], 1)
             if q_probs:
@@ -812,23 +820,9 @@ def apply_python_benter_fusion(race: dict, w_mkt_base: float = 0.55, max_f_cap: 
 
     max_pl = max(post_logits)
     w_post = [math.exp(x - max_pl) for x in post_logits]
-    f_probs = [x * 100.0 / max(1e-6, sum(w_post)) for x in w_post]
-
-    capped = False
-    for i, o in enumerate(live_odds):
-        if o >= 50.0 and f_probs[i] > 5.5:
-            f_probs[i] = 5.5
-            capped = True
-        elif o >= 8.0:
-            cap_val = min(18.0, q_probs[i] + 10.0)
-            if f_probs[i] > cap_val:
-                f_probs[i] = cap_val
-                capped = True
-    if capped:
-        sf = max(1.0, sum(f_probs))
-        f_probs = [x * 100.0 / sf for x in f_probs]
-
-    f_probs = cap_and_renormalize_probs(f_probs, cap=max_f_cap)
+    raw_f = [x * 100.0 / max(1e-6, sum(w_post)) for x in w_post]
+    per_caps = build_per_horse_caps(live_odds, q_probs, True, max_f_cap)
+    f_probs = cap_and_renormalize_probs(raw_f, cap=max_f_cap, per_caps=per_caps)
 
     raw_t2, raw_t3 = [], []
     for i, h in enumerate(horses):
@@ -993,7 +987,6 @@ def compute_bayesian_full_field(raw_runners: list, race_meta: dict, track_cond: 
     std_f = math.sqrt(sum((x - mean_f) ** 2 for x in ln_f_list) / max(1, n))
     f_gain = min(1.85, max(1.0, (std_q / max(0.28, std_f)) * 0.72)) if has_live_odds else 1.0
 
-    # Patch P21: 事前算出でも明確な物理欠格がない O<=4.0倍の上位人気へ市場重み>=0.58を付与（12/13灘S 3.3倍脱落防止）
     post_logits, w_used_list = [], []
     for i in range(n):
         severe_disq = has_severe_weight_disqualify(raw_runners[i], dist=dist, is_new=is_new, is_dirt=is_dirt)
@@ -1013,24 +1006,9 @@ def compute_bayesian_full_field(raw_runners: list, race_meta: dict, track_cond: 
 
     max_pl = max(post_logits)
     w_post = [math.exp(x - max_pl) for x in post_logits]
-    f_probs = [x / sum(w_post) * 100.0 for x in w_post]
-
-    if has_live_odds:
-        capped_any = False
-        for i in range(n):
-            if final_odds[i] >= 50.0 and f_probs[i] > 5.5:
-                f_probs[i] = 5.5
-                capped_any = True
-            elif final_odds[i] >= 8.0:
-                cap_v = min(18.0, q_probs[i] + 10.0)
-                if f_probs[i] > cap_v:
-                    f_probs[i] = cap_v
-                    capped_any = True
-        if capped_any:
-            sf_c = max(1.0, sum(f_probs))
-            f_probs = [x * 100.0 / sf_c for x in f_probs]
-
-    f_probs = cap_and_renormalize_probs(f_probs, cap=45.0)
+    raw_f = [x / sum(w_post) * 100.0 for x in w_post]
+    per_caps = build_per_horse_caps(final_odds, q_probs, has_live_odds, 45.0)
+    f_probs = cap_and_renormalize_probs(raw_f, cap=45.0, per_caps=per_caps)
 
     w2 = [math.exp((post_logits[i] + place_deltas[i]) - max_pl) for i in range(n)]
     p2_raw = [0.46 * f_probs[i] + 0.54 * (w2[i] / sum(w2) * 100.0) for i in range(n)]
@@ -1110,9 +1088,16 @@ def lookup_wide_odds(wide_map: dict, a: int, b: int, fallback: float) -> float:
     return fallback
 
 def build_neon_core_shield_specs(race: dict, B: int = 10000) -> tuple[list, dict, dict]:
-    """Patch P20: Core 60% (2点Coreは☆<=8.0倍を優先比較) + Alpha 40% (単勝◎+◯分割 + ◎◯▲馬連3点BOX + M3>=40%時3連複)"""
+    """v12.5.1: Core 60% (2点Coreは◯原則保護・第2相手のみ▲/☆比較) + Alpha 40% (単勝◎+◯分割 + ◎◯▲馬連BOX + 予算整合3連複)"""
     horses = race.get("horses") or []
     n_active = len(horses)
+    if n_active < 3:
+        return [], {"trioSet": set(), "trioPts": 1, "trioAmt": 0}, {
+            "coreSyntheticOdds": 0.0, "avgCoreWide": 0.0, "coreLines": 0,
+            "maxEv": 0.0, "maxOverlayRatio": 1.0, "top1Odds": 99.0, "popRankH1": 9, "top1Ev": 0.0,
+            "top2Odds": [], "coreConnections": [],
+        }
+
     sorted_h = sorted(horses, key=lambda x: (float(x.get("f", 0)) * 0.56 + float(x.get("top3", 0)) * 0.44), reverse=True)
     valid = [h for h in sorted_h if h.get("mark") not in ("消", "危", "無")]
     pool = valid if len(valid) >= 4 else [h for h in sorted_h if h.get("mark") != "消"]
@@ -1137,22 +1122,22 @@ def build_neon_core_shield_specs(race: dict, B: int = 10000) -> tuple[list, dict
 
     core_budget = int(round((B * 0.60) / 100) * 100)
     alpha_budget = max(500, B - core_budget)
-    max_longshot = int(B * 0.25)
+    max_longshot = (int(B * 0.25) // 100) * 100
 
     w12 = lookup_wide_odds(wm, h1["num"], h2["num"], max(1.3, round(math.sqrt(o1 * o2) * 0.62, 1)))
     w13 = lookup_wide_odds(wm, h1["num"], h3["num"], max(1.5, round(math.sqrt(o1 * o3) * 0.68, 1)))
     w23 = lookup_wide_odds(wm, h2["num"], h3["num"], max(1.8, round(math.sqrt(o2 * o3) * 0.72, 1)))
     w14 = lookup_wide_odds(wm, h1["num"], h4["num"], max(1.9, round(math.sqrt(o1 * o4) * 0.75, 1)))
 
-    # Patch P20: 2点Coreは forced_fav → w>=1.9 → O<=8.0倍(より低オッズで決着しやすい相手) → ワイドオッズ の順で選定
+    # v12.5.1: 2点Coreは1点目に◎-◯を原則保護し、2点目を▲と☆(or forced_fav)から最適選択
     if n_active <= 10 or o1 <= 1.8:
-        cand_partners = [
-            (h2, w12, o2, f"ワイド {h1['num']}-{h2['num']} (◎-◯ 2点Core)", False),
+        first_pair = ("wide", [h1["num"], h2["num"]], w12, f"ワイド {h1['num']}-{h2['num']} (◎-◯ 2点Core)", o1 >= 10 or o2 >= 10)
+        sec_cands = [
             (h3, w13, o3, f"ワイド {h1['num']}-{h3['num']} (◎-▲ 2点Core)", False),
         ]
-        if h4["num"] != h3["num"]:
-            cand_partners.append((h4, w14, o4, f"ワイド {h1['num']}-{h4['num']} (◎-{'人気馬' if forced_fav else '☆'} 2点Core)", forced_fav))
-        cand_partners.sort(
+        if h4["num"] not in (h1["num"], h2["num"], h3["num"]):
+            sec_cands.append((h4, w14, o4, f"ワイド {h1['num']}-{h4['num']} (◎-{'人気馬' if forced_fav else '☆'} 2点Core)", forced_fav))
+        sec_cands.sort(
             key=lambda x: (
                 1 if x[4] else 0,
                 1 if x[1] >= 1.9 else 0,
@@ -1162,8 +1147,9 @@ def build_neon_core_shield_specs(race: dict, B: int = 10000) -> tuple[list, dict
             ),
             reverse=True,
         )
-        chosen = cand_partners[:2]
-        core_pairs = [("wide", [h1["num"], p[0]["num"]], p[1], p[3], o1 >= 10 or p[2] >= 10) for p in chosen]
+        p2 = sec_cands[0]
+        second_pair = ("wide", [h1["num"], p2[0]["num"]], p2[1], p2[3], o1 >= 10 or p2[2] >= 10)
+        core_pairs = [first_pair, second_pair]
     else:
         core_pairs = [
             ("wide", [h1["num"], h2["num"]], w12, f"ワイド {h1['num']}-{h2['num']} (◎-◯ Core)", o1 >= 10 or o2 >= 10),
@@ -1188,7 +1174,7 @@ def build_neon_core_shield_specs(race: dict, B: int = 10000) -> tuple[list, dict
     used_core = 0
     for idx, (tk, nums, est_o, label, is_ls) in enumerate(core_pairs):
         amt = max(100, int(round((raw_w[idx] / sum_rw * core_budget) / 100) * 100))
-        if is_ls: amt = min(amt, max_longshot)
+        if is_ls: amt = min(amt, max(100, max_longshot))
         specs.append({"poolKey": tk, "nums": nums, "amt": amt, "label": label, "zone": "Core"})
         used_core += amt
     if used_core != core_budget and specs:
@@ -1196,38 +1182,55 @@ def build_neon_core_shield_specs(race: dict, B: int = 10000) -> tuple[list, dict
         if specs[0]["amt"] + diff >= 100:
             specs[0]["amt"] += diff
 
+    # v12.5.1: 少額予算でも点数×100円単位に厳密収束する3連複F
     m3_cur = round(sum(sorted([float(h.get("f", 0)) for h in horses], reverse=True)[:3]), 1)
     trio_meta = {"trioSet": set(), "trioPts": 1, "trioAmt": 0}
-    if m3_cur >= 40.0:
+    trio_cap_budget = min(int(round((alpha_budget * 0.25) / 100) * 100), max(0, alpha_budget - 600))
+    max_trio_pts = trio_cap_budget // 100
+    if m3_cur >= 40.0 and max_trio_pts >= 3:
         himos = [h for h in sorted_h if h["num"] not in (h1["num"], h2["num"], h3["num"], h4["num"]) and h.get("mark") != "消"][:2]
         row1 = [h1["num"], h2["num"]]
         row2 = sorted({h2["num"], h3["num"]})
-        row3 = sorted({h3["num"], h4["num"]} | {x["num"] for x in himos})
-        trio_set = {tuple(sorted((a, b, c))) for a in row1 for b in row2 if a != b for c in row3 if c != a and c != b}
-        trio_pts = max(1, len(trio_set))
-        trio_cap = int(round((alpha_budget * 0.25) / 100) * 100)
-        trio_amt = min(max(400, trio_cap), trio_pts * 100)
-        trio_meta = {"trioSet": trio_set, "trioPts": trio_pts, "trioAmt": trio_amt}
+        r3_ordered = []
+        for x in [h3["num"], h4["num"]] + [hm["num"] for hm in himos]:
+            if x not in r3_ordered:
+                r3_ordered.append(x)
+
+        def build_trio_set(r1_l, r2_l, r3_l):
+            return {tuple(sorted((a, b, c))) for a in r1_l for b in r2_l if a != b for c in r3_l if c != a and c != b}
+
+        trio_set = build_trio_set(row1, row2, r3_ordered)
+        while len(trio_set) > max_trio_pts and len(r3_ordered) > 2:
+            r3_ordered.pop()
+            trio_set = build_trio_set(row1, row2, r3_ordered)
+        if len(trio_set) > max_trio_pts:
+            trio_set = build_trio_set([h1["num"]], row2, r3_ordered)
+        if 1 <= len(trio_set) <= max_trio_pts:
+            trio_pts = len(trio_set)
+            unit_trio = max(100, (trio_cap_budget // (trio_pts * 100)) * 100)
+            trio_amt = trio_pts * unit_trio
+            trio_meta = {"trioSet": trio_set, "trioPts": trio_pts, "trioAmt": trio_amt}
 
     f1_val = float(h1.get("f") or 18.0) / 100.0
     f2_val = float(h2.get("f") or 14.0) / 100.0
     h1_ev = round(f1_val * o1, 2)
     h2_ev = round(f2_val * o2, 2)
 
-    # Patch P20: 単勝枠を◎+◯へ2頭分割（一択切替による取りこぼし根絶）
-    rem_after_trio = max(600, alpha_budget - trio_meta["trioAmt"])
-    win_budget = max(400, int(round((rem_after_trio * 0.28) / 100) * 100))
+    # 単勝枠を◎+◯へ2頭分割（100円単位・合計B完全一致保証）
+    rem_after_trio = max(500, alpha_budget - trio_meta["trioAmt"])
+    win_budget = min(max(200, int(round((rem_after_trio * 0.28) / 100) * 100)), max(200, rem_after_trio - 300))
     if o1 < 1.8:
         w1_amt = max(100, int(round((win_budget * 0.25) / 100) * 100))
         w2_amt = max(100, win_budget - w1_amt)
     else:
-        w1_amt = max(200, int(((win_budget + 100) // 200) * 100))
+        w1_amt = max(100, ((win_budget + 100) // 200) * 100)
         w2_amt = max(100, win_budget - w1_amt)
 
+    half_ls_cap = max(200, ((max_longshot // 2) // 100) * 100)
     if o2 >= 10.0:
-        w2_amt = min(w2_amt, max(200, max_longshot // 2))
+        w2_amt = min(w2_amt, half_ls_cap)
     if o1 >= 10.0:
-        w1_amt = min(w1_amt, max(200, max_longshot // 2))
+        w1_amt = min(w1_amt, half_ls_cap)
     win_budget = w1_amt + w2_amt
 
     specs.append({"poolKey": "win", "nums": [h1["num"]], "amt": w1_amt, "label": f"単勝 {h1['num']} (◎ {h1['name']} 分割 EV {h1_ev})", "zone": "Alpha"})
@@ -1276,7 +1279,7 @@ def compute_market_m3(horses: list) -> tuple[float, bool]:
     return round(sum(q_sorted[:3]), 1), has_spread
 
 def apply_auto_pass_and_rank(r: dict, is_historical: bool = False):
-    """v12.5 Option ①: AI到達済のみ S / A / New を表示（未到達の事前通過レースは Pending=AI待機、確定後未到達は Pass）"""
+    """Option ①: AI到達済のみ S / A / New を表示（未到達の事前通過レースは Pending=AI待機、確定後未到達は Pass）"""
     horses = r.get("horses") or []
     if len(horses) < 3:
         return
@@ -1363,7 +1366,6 @@ def apply_auto_pass_and_rank(r: dict, is_historical: bool = False):
             r["resultStatus"] = f"💤 見送りPass ({pass_reason})"
         return
 
-    # Patch P20: Rank S / A の明確な再分離（空洞化解消）
     s_synth_floor = 1.06 if lines <= 2 else 0.94
     has_strong_info = bool(r.get("weightsAnnounced") or r.get("aiPredictedWithWeights") or r.get("isGraded") or m3_eval >= 50.0)
     if is_new:
@@ -1380,7 +1382,6 @@ def apply_auto_pass_and_rank(r: dict, is_historical: bool = False):
 
     r["preRank"] = eval_rank
 
-    # Option ①: AI到達済のみ S / A / New を表示し、事前算出の段階では Pending(AI待機) へ統一
     if not is_ai:
         r["investedYen"] = 0; r["returnYen"] = 0; r["actualRoi"] = 0.0; r["isHit"] = False
         r["hitTickets"] = []; r["evalDone"] = False
@@ -1458,15 +1459,15 @@ def call_gemini(skill: str, prompt: str, tier: str = "flash", mode: str = "jra",
         else:
             return {}
         active_client = jra_client
-        # Patch P18: WIN5一括は安定通過実績の高いMEDIUMを先頭、G1単発はHIGH優先、通常S/A/新馬はMEDIUMでタイムアウト連鎖防止
+        # v12.5.1: Neon混雑時の保険としてJRA_BACKUP_MODEL(gemini-4-hydrogen MEDIUM)を3段目に追加
         if skill == "app-bayesian-win5":
-            candidates = [(JRA_WIN5_G1_MODEL, "MEDIUM"), (JRA_WIN5_G1_MODEL, "HIGH")]
+            candidates = [(JRA_WIN5_G1_MODEL, "MEDIUM"), (JRA_WIN5_G1_MODEL, "HIGH"), (JRA_BACKUP_MODEL, "MEDIUM")]
         elif is_g1_override or tier == "g1_win5":
-            candidates = [(JRA_WIN5_G1_MODEL, "HIGH"), (JRA_WIN5_G1_MODEL, "MEDIUM")]
+            candidates = [(JRA_WIN5_G1_MODEL, "HIGH"), (JRA_WIN5_G1_MODEL, "MEDIUM"), (JRA_BACKUP_MODEL, "MEDIUM")]
         elif tier == "high_h":
-            candidates = [(JRA_HIGH_MODEL, "MEDIUM"), (JRA_HIGH_MODEL, "HIGH")]
+            candidates = [(JRA_HIGH_MODEL, "MEDIUM"), (JRA_HIGH_MODEL, "HIGH"), (JRA_BACKUP_MODEL, "MEDIUM")]
         else:
-            candidates = [(JRA_FAST_MODEL, "MEDIUM"), (JRA_HIGH_MODEL, "HIGH")]
+            candidates = [(JRA_FAST_MODEL, "MEDIUM"), (JRA_HIGH_MODEL, "HIGH"), (JRA_BACKUP_MODEL, "MEDIUM")]
 
     p = f"skills/{skill}/SKILL.md"
     sys_inst = open(p, "r", encoding="utf-8").read() if os.path.exists(p) else "Output valid JSON only."
@@ -1683,7 +1684,7 @@ def build_multileg_with_ai(races: list, mode: str, date_str: str, nar_early_resu
         "predicted": True, "aiPredicted": nar_ai_ready, "usedModel": nar_model_used,
         "isNarMulti": (mode == "nar"),
         "date": date_str, "engineVer": ENGINE_VER,
-        "summary": f"【{date_str} Neon v12.5 2-Stage融合編成（{'南関トリプル馬単50円・裏目マルチ対応' if mode=='nar' else 'JRA WIN5 Plan A/C直交3枚・f≤42%制限'}）】",
+        "summary": f"【{date_str} Neon v12.5.1 2-Stage融合編成（{'南関トリプル馬単50円・裏目マルチ対応' if mode=='nar' else 'JRA WIN5 Plan A/C直交3枚・f≤42%制限'}）】",
         "legs": legs, "hedges": hedges
     }
 
@@ -1742,7 +1743,6 @@ def process_kaisai_day(date_str: str, races: list, now: datetime, is_today: bool
         if is_today or date_str <= now.strftime("%Y-%m-%d"):
             update_nar_early_bias_cache(day_db, date_str, now)
 
-    # Patch P18: スクレイピング対象をリスト化し並列実行（3場36Rの取得時間を大幅短縮）
     scrape_tasks = []
     task_flags = {}
     for r in day_db.get("races", []):
@@ -1768,7 +1768,6 @@ def process_kaisai_day(date_str: str, races: list, now: datetime, is_today: bool
         can_have_result = should_check_result(date_str, r.get("postTime", ""), now)
         need_res = can_have_result and ((not r.get("evalDone") and r.get("rank") not in ("Pass", "Pending")) or is_unsettled or contaminated)
 
-        # Patch P19: T-5〜T-38mは weightsAnnounced 済でも10分ごとに単勝/ワイドを再取得して再融合
         in_live_win = is_today and is_pre_post_window(date_str, r.get("postTime", ""), now, 10, 95)
         in_final_win = is_today and is_pre_post_window(date_str, r.get("postTime", ""), now, 5, 38)
         need_periodic_final = in_final_win and has_real and needs_periodic_live_refresh(r, now, min_interval_min=10)
@@ -1776,7 +1775,6 @@ def process_kaisai_day(date_str: str, races: list, now: datetime, is_today: bool
         need_sh = contaminated or (not has_real) or bad_time or missing_dist or missing_live_odds or need_ver_refresh or (not has_neon and is_unsettled) or need_live_refresh
 
         if need_sh or need_res:
-            # 既に出馬表・体重済でT-5〜T-38mのオッズ更新だけなら高速odds_onlyモード
             odds_only = bool(
                 need_periodic_final
                 and has_real and has_neon and r.get("weightsAnnounced")
@@ -1808,7 +1806,6 @@ def process_kaisai_day(date_str: str, races: list, now: datetime, is_today: bool
             elif not r.get("surfaceDist"): r["surfaceDist"] = "ダ1400m" if mode == "nar" else "ダ1600m"
 
             if need_sh and odds_only and raw_runners:
-                # 高速オッズのみ更新（馬番・馬名ズレ防止＋6倍超異常値ガード）
                 prev_horses = r.get("horses") or []
                 odds_by_num = {int(x["num"]): float(x["odds"]) for x in raw_runners if float(x.get("odds", 0)) > 1.0}
                 if odds_by_num:
@@ -1849,7 +1846,6 @@ def process_kaisai_day(date_str: str, races: list, now: datetime, is_today: bool
                     r["horses"] = [h for h in r["horses"] if h["num"] in by_num_raw]
                     for h in r["horses"]:
                         rw = by_num_raw[h["num"]]
-                        # 馬名一致確認で馬番ズレ・オッズ誤代入を防止
                         if normalize_horse_name(rw.get("name", "")) != normalize_horse_name(h.get("name", "")):
                             log(f"[Name Mismatch Skip] {r.get('venueLabel')} {h.get('num')}番 {h.get('name')} vs {rw.get('name')}")
                             continue
@@ -1886,15 +1882,13 @@ def process_kaisai_day(date_str: str, races: list, now: datetime, is_today: bool
 
     is_past_day = date_str < now.strftime("%Y-%m-%d")
 
-    # JRA WIN5一括AI推論（安定MEDIUM優先で個別より先）
+    # JRA WIN5一括AI推論（安定MEDIUM優先・フォールバック済モデルの無限再実行を防止）
     if mode == "jra" and not is_past_day and not time_exceeded():
         cur_ml = day_db.get("multiLeg") or {}
         has_ml = isinstance(cur_ml.get("legs"), list) and len(cur_ml["legs"]) == 5
-        need_ml_ai = (
-            (not has_ml)
-            or (not cur_ml.get("aiPredicted"))
-            or (cur_ml.get("engineVer") != ENGINE_VER and JRA_WIN5_G1_MODEL not in str(cur_ml.get("usedModel", "")))
-        )
+        used_ml = str(cur_ml.get("usedModel", ""))
+        ml_model_ok = (JRA_WIN5_G1_MODEL in used_ml) or (JRA_BACKUP_MODEL in used_ml)
+        need_ml_ai = (not has_ml) or (not cur_ml.get("aiPredicted")) or (cur_ml.get("engineVer") != ENGINE_VER and not ml_model_ok)
         if need_ml_ai:
             mleg = build_multileg_with_ai(day_db.get("races", []), "jra", date_str)
             if mleg:
@@ -1924,11 +1918,13 @@ def process_kaisai_day(date_str: str, races: list, now: datetime, is_today: bool
             tier = classify_race_tier(r)
             used = str(r.get("usedModel", ""))
             if mode == "nar":
-                target_model = NAR_FREE_HIGH_MODEL if tier in ("g1_win5", "high_h", "med_h") else NAR_FREE_FAST_MODEL
+                acceptable_models = (NAR_FREE_HIGH_MODEL, NAR_FREE_FAST_MODEL)
             else:
                 target_model = JRA_WIN5_G1_MODEL if tier == "g1_win5" else (JRA_HIGH_MODEL if tier in ("high_h", "med_h") else JRA_FAST_MODEL)
+                acceptable_models = (target_model, JRA_BACKUP_MODEL)
+            model_already_ok = any(m in used for m in acceptable_models)
             need_weight_repredict = bool(r.get("weightsAnnounced")) and not bool(r.get("aiPredictedWithWeights"))
-            needs_ai = (not r.get("aiPredicted")) or (target_model not in used) or need_weight_repredict
+            needs_ai = (not r.get("aiPredicted")) or (not model_already_ok) or need_weight_repredict
             if not needs_ai:
                 continue
             prio = -10 if is_g1 else (-8 if eff_pre_rk == "S" else (-5 if eff_pre_rk == "New" else (-3 if eff_pre_rk == "A" else 0)))
@@ -1940,7 +1936,6 @@ def process_kaisai_day(date_str: str, races: list, now: datetime, is_today: bool
             ai_candidates.append((prio, tier, is_g1, r))
 
     ai_candidates.sort(key=lambda x: x[0])
-    # 翌日分の上限を3枠に抑えて当日レースを優先保護
     per_day_limit = MAX_AI_CALLS_NAR if mode == "nar" else (8 if (is_today and AI_PLAN != "free") else (3 if AI_PLAN != "free" else 2))
     nar_early = day_db.get("narEarlyResults") if mode == "nar" else None
 
@@ -1960,7 +1955,7 @@ def process_kaisai_day(date_str: str, races: list, now: datetime, is_today: bool
         wt_note = "公式馬体重発表済（Type I〜III・1800m+の+12kg+・ダート新馬<420kg補正必須）" if r.get("weightsAnnounced") else "馬体重未発表"
         pred = call_gemini(
             r["skill"],
-            f"【モード: 標準（Neon v12.5 Core60%/Alpha40%馬連BOX・単勝◎+◯分割・上位軸保護・全頭評価 / {wt_note}）】日付:{date_str} {r['venueLabel']} {r['name']} ({r['surfaceDist']}・{r.get('trackCond','良')}・{len(r['horses'])}頭)\n"
+            f"【モード: 標準（Neon v12.5.1 Core60%/Alpha40%馬連BOX・単勝◎+◯分割・上位軸保護・全頭評価 / {wt_note}）】日付:{date_str} {r['venueLabel']} {r['name']} ({r['surfaceDist']}・{r.get('trackCond','良')}・{len(r['horses'])}頭)\n"
             f"【当日バイアス(芝ダ分離・NAR1-8R込・3R一致ガード)】{bias_info}\n"
             f"{drop_line}"
             f"【重要厳守】f, fFund, top2, top3 は必ず 0.0〜100.0 のパーセント表記（小数禁止）。単一馬fは45%上限。単勝4.5倍以下の1〜2番人気を明確な馬体失格なしに全消し・消扱いしてはならない。単勝8倍以上の馬のfはmin(18%, q+10pt)上限、50倍超は5.5%上限。開幕週Aコース高速芝(CV>=9.5)・N_lead<=3では外回りでも1〜3枠先行/好位馬を評価し7〜8枠差し馬のみで◎◯を固めない。ポートフォリオはCore60%(ワイド2〜3点)/Alpha40%(◎◯▲馬連3点BOX＋単勝◎+◯分割＋M3>=40%時3連複)。\n"
@@ -2020,12 +2015,12 @@ def process_kaisai_day(date_str: str, races: list, now: datetime, is_today: bool
         if mode == "jra":
             t_txt, t_cnt = summarize_intraday_track_bias(day_db.get("races", []), v, surface="芝")
             d_txt, d_cnt = summarize_intraday_track_bias(day_db.get("races", []), v, surface="ダ")
-            day_db["trackBiases"].append({"venue": v, "surf": f"v12.5 ({route_desc})", "trend": f"{t_txt} ／ {d_txt}", "consistentR": max(t_cnt, d_cnt)})
+            day_db["trackBiases"].append({"venue": v, "surf": f"v12.5.1 ({route_desc})", "trend": f"{t_txt} ／ {d_txt}", "consistentR": max(t_cnt, d_cnt)})
         else:
             b_txt, b_cnt = summarize_intraday_track_bias(day_db.get("races", []), v, surface="ダ", nar_early_results=nar_early)
-            day_db["trackBiases"].append({"venue": v, "surf": f"v12.5 ({route_desc})", "trend": b_txt, "consistentR": b_cnt})
+            day_db["trackBiases"].append({"venue": v, "surf": f"v12.5.1 ({route_desc})", "trend": b_txt, "consistentR": b_cnt})
     day_db["engineVer"] = ENGINE_VER
-    day_db["aiPlan"] = f"JRA:v12.5 Neon統一 ／ NAR:{'無料枠稼働' if nar_free_client else '無料キー未設定'}"
+    day_db["aiPlan"] = f"JRA:v12.5.1 Neon統一 ／ NAR:{'無料枠稼働' if nar_free_client else '無料キー未設定'}"
     day_db["updatedAt"] = now.strftime("%Y-%m-%d %H:%M JST")
     json.dump(day_db, open(db_path, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     log(f"Saved {db_path}")
@@ -2142,7 +2137,7 @@ def update_global_stats(now: datetime):
         except Exception: pass
     payload = {
         "updatedAt": now.strftime("%Y-%m-%d %H:%M JST"),
-        "aiPlan": f"JRA:v12.5 Neon統一 ／ NAR:{'無料枠稼働' if nar_free_client else '無料キー未設定'}",
+        "aiPlan": f"JRA:v12.5.1 Neon統一 ／ NAR:{'無料枠稼働' if nar_free_client else '無料キー未設定'}",
         "narFreeKeyActive": nar_free_client is not None,
         **scopes, "dailyTrend": daily_trend[:16], "recentResults": recent
     }
@@ -2179,7 +2174,6 @@ def run_pipeline():
         if time_exceeded(): break
         process_kaisai_day(dt.strftime("%Y-%m-%d"), rs, now, is_td, "jra")
 
-    # 過去日は確定結果が未完了のファイルが残っている場合のみ実行
     for off in [-1, -2, -3, -4, -5]:
         if time_exceeded() or scrape_non_today_exceeded(): break
         dt = now + timedelta(days=off)
