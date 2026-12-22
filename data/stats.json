@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-22 02:55 JST",
+  "updatedAt": "2026-12-22 19:37 JST",
   "aiPlan": "JRA:v12.4 Neon統一 ／ NAR:無料枠稼働",
   "narFreeKeyActive": true,
   "all": {
-    "races": 48,
-    "hits": 32,
-    "invest": 480000,
-    "ret": 336730,
-    "passCount": 536,
-    "passSaved": 5360000,
+    "races": 49,
+    "hits": 33,
+    "invest": 490000,
+    "ret": 344350,
+    "passCount": 539,
+    "passSaved": 5390000,
     "byRank": {
       "S": {
         "races": 40,
@@ -17,10 +17,10 @@
         "ret": 302140
       },
       "A": {
-        "races": 6,
-        "hits": 5,
-        "invest": 60000,
-        "ret": 24880
+        "races": 7,
+        "hits": 6,
+        "invest": 70000,
+        "ret": 32500
       },
       "New": {
         "races": 2,
@@ -37,10 +37,10 @@
     },
     "bySource": {
       "ai": {
-        "races": 48,
-        "hits": 32,
-        "invest": 480000,
-        "ret": 336730
+        "races": 49,
+        "hits": 33,
+        "invest": 490000,
+        "ret": 344350
       },
       "baseline": {
         "races": 0,
@@ -99,12 +99,12 @@
     }
   },
   "nar": {
-    "races": 26,
-    "hits": 16,
-    "invest": 260000,
-    "ret": 101220,
-    "passCount": 187,
-    "passSaved": 1870000,
+    "races": 27,
+    "hits": 17,
+    "invest": 270000,
+    "ret": 108840,
+    "passCount": 190,
+    "passSaved": 1900000,
     "byRank": {
       "S": {
         "races": 20,
@@ -113,10 +113,10 @@
         "ret": 76340
       },
       "A": {
-        "races": 6,
-        "hits": 5,
-        "invest": 60000,
-        "ret": 24880
+        "races": 7,
+        "hits": 6,
+        "invest": 70000,
+        "ret": 32500
       },
       "New": {
         "races": 0,
@@ -133,10 +133,10 @@
     },
     "bySource": {
       "ai": {
-        "races": 26,
-        "hits": 16,
-        "invest": 260000,
-        "ret": 101220
+        "races": 27,
+        "hits": 17,
+        "invest": 270000,
+        "ret": 108840
       },
       "baseline": {
         "races": 0,
@@ -147,6 +147,15 @@
     }
   },
   "dailyTrend": [
+    {
+      "date": "2026-12-22",
+      "mode": "nar",
+      "races": 1,
+      "hits": 1,
+      "invest": 10000,
+      "ret": 7620,
+      "roi": 76.2
+    },
     {
       "date": "2026-12-17",
       "mode": "nar",
@@ -281,18 +290,26 @@
       "invest": 30000,
       "ret": 54400,
       "roi": 181.3
-    },
-    {
-      "date": "2026-11-22",
-      "mode": "jra",
-      "races": 6,
-      "hits": 4,
-      "invest": 60000,
-      "ret": 66070,
-      "roi": 110.1
     }
   ],
   "recentResults": [
+    {
+      "date": "2026-12-22",
+      "mode": "nar",
+      "rank": "A",
+      "isGraded": false,
+      "ai": true,
+      "race": "浦和12R 冬の星特別(B2B3)",
+      "status": "🎯 的中 払戻7,620円 (回収率76.2% / -2,380円)",
+      "roi": 76.2,
+      "returnYen": 7620,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 6-1 (◎-◯ Core) (5,100円)",
+        "馬連 6-1 (◎-◯ BOX) (2,520円)"
+      ]
+    },
     {
       "date": "2026-12-17",
       "mode": "nar",
