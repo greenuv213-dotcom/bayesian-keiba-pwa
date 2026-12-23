@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-23 00:53 JST",
+  "updatedAt": "2026-12-23 19:38 JST",
   "aiPlan": "JRA:v12.6 Neon統一 ／ NAR:無料枠稼働",
   "narFreeKeyActive": true,
   "all": {
-    "races": 49,
-    "hits": 37,
-    "invest": 490000,
-    "ret": 360150,
-    "passCount": 540,
-    "passSaved": 5400000,
-    "pendingCount": 16,
+    "races": 50,
+    "hits": 38,
+    "invest": 500000,
+    "ret": 361110,
+    "passCount": 543,
+    "passSaved": 5430000,
+    "pendingCount": 36,
     "byRank": {
       "S": {
         "races": 27,
@@ -18,10 +18,10 @@
         "ret": 240010
       },
       "A": {
-        "races": 20,
-        "hits": 15,
-        "invest": 200000,
-        "ret": 111030
+        "races": 21,
+        "hits": 16,
+        "invest": 210000,
+        "ret": 111990
       },
       "New": {
         "races": 2,
@@ -38,10 +38,10 @@
     },
     "bySource": {
       "ai": {
-        "races": 49,
-        "hits": 37,
-        "invest": 490000,
-        "ret": 360150
+        "races": 50,
+        "hits": 38,
+        "invest": 500000,
+        "ret": 361110
       },
       "baseline": {
         "races": 0,
@@ -58,7 +58,7 @@
     "ret": 236130,
     "passCount": 349,
     "passSaved": 3490000,
-    "pendingCount": 0,
+    "pendingCount": 23,
     "byRank": {
       "S": {
         "races": 18,
@@ -101,13 +101,13 @@
     }
   },
   "nar": {
-    "races": 27,
-    "hits": 18,
-    "invest": 270000,
-    "ret": 124020,
-    "passCount": 191,
-    "passSaved": 1910000,
-    "pendingCount": 16,
+    "races": 28,
+    "hits": 19,
+    "invest": 280000,
+    "ret": 124980,
+    "passCount": 194,
+    "passSaved": 1940000,
+    "pendingCount": 13,
     "byRank": {
       "S": {
         "races": 9,
@@ -116,10 +116,10 @@
         "ret": 34150
       },
       "A": {
-        "races": 18,
-        "hits": 13,
-        "invest": 180000,
-        "ret": 89870
+        "races": 19,
+        "hits": 14,
+        "invest": 190000,
+        "ret": 90830
       },
       "New": {
         "races": 0,
@@ -136,10 +136,10 @@
     },
     "bySource": {
       "ai": {
-        "races": 27,
-        "hits": 18,
-        "invest": 270000,
-        "ret": 124020
+        "races": 28,
+        "hits": 19,
+        "invest": 280000,
+        "ret": 124980
       },
       "baseline": {
         "races": 0,
@@ -150,6 +150,15 @@
     }
   },
   "dailyTrend": [
+    {
+      "date": "2026-12-23",
+      "mode": "nar",
+      "races": 1,
+      "hits": 1,
+      "invest": 10000,
+      "ret": 960,
+      "roi": 9.6
+    },
     {
       "date": "2026-12-22",
       "mode": "nar",
@@ -284,18 +293,25 @@
       "invest": 60000,
       "ret": 77970,
       "roi": 129.9
-    },
-    {
-      "date": "2026-11-28",
-      "mode": "jra",
-      "races": 3,
-      "hits": 3,
-      "invest": 30000,
-      "ret": 53880,
-      "roi": 179.6
     }
   ],
   "recentResults": [
+    {
+      "date": "2026-12-23",
+      "mode": "nar",
+      "rank": "A",
+      "isGraded": false,
+      "ai": true,
+      "race": "浦和12R サイレントナイト特...(C2C3)",
+      "status": "🎯 的中 払戻960円 (回収率9.6% / -9,040円)",
+      "roi": 9.6,
+      "returnYen": 960,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "単勝 4 (◯ エクセルグラン 分割 EV 0.77) (960円)"
+      ]
+    },
     {
       "date": "2026-12-22",
       "mode": "nar",
