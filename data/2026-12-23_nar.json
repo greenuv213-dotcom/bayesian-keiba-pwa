@@ -1962,18 +1962,103 @@
       "maxOverlayRatio": 1.06,
       "coreSyntheticOdds": 0.77,
       "avgCoreWide": 2.4,
-      "investedYen": 0,
+      "investedYen": 10000,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
-      "evalDone": false,
+      "evalDone": true,
       "pivotType": "Single-Pivot",
       "usedModel": "gemini-4-hydrogen(HIGH)",
       "hitRate": 66.4,
       "breakEvenRate": 55.2,
       "expectedRoi": 108.4,
-      "intradayBiasConsistentR": 0
+      "intradayBiasConsistentR": 0,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 8,
+          "num": 11,
+          "name": "ロンギングフォユー",
+          "odds": "5.1"
+        },
+        {
+          "rank": "2",
+          "waku": 7,
+          "num": 10,
+          "name": "オディロン",
+          "odds": "9.1"
+        },
+        {
+          "rank": "3",
+          "waku": 2,
+          "num": 2,
+          "name": "ワンダーディーン",
+          "odds": "3.2"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              11
+            ],
+            "pay": 510
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              10,
+              11
+            ],
+            "pay": 3030
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              10,
+              11
+            ],
+            "pay": 870
+          },
+          {
+            "nums": [
+              2,
+              11
+            ],
+            "pay": 380
+          },
+          {
+            "nums": [
+              2,
+              10
+            ],
+            "pay": 440
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              11,
+              10
+            ],
+            "pay": 4750
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              2,
+              10,
+              11
+            ],
+            "pay": 2870
+          }
+        ]
+      },
+      "resultStatus": "❌ 不的中 回収率0.0%"
     }
   ],
   "narEarlyResults": {
@@ -2376,8 +2461,8 @@
     {
       "venue": "名古屋",
       "surf": "v12.6 (NAR:free)",
-      "trend": "名古屋[ダ](1R参考・3R未満±5%上限): 内0/外1",
-      "consistentR": 1
+      "trend": "名古屋[ダ](2R参考・3R未満±5%上限): 内0/外2",
+      "consistentR": 2
     },
     {
       "venue": "浦和",
@@ -2388,5 +2473,5 @@
   ],
   "engineVer": "v12.6-neon",
   "aiPlan": "JRA:v12.6 Neon統一 ／ NAR:無料枠稼働",
-  "updatedAt": "2026-12-23 19:38 JST"
+  "updatedAt": "2026-12-23 21:06 JST"
 }

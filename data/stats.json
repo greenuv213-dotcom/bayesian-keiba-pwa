@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-23 19:38 JST",
+  "updatedAt": "2026-12-23 21:06 JST",
   "aiPlan": "JRA:v12.6 Neon統一 ／ NAR:無料枠稼働",
   "narFreeKeyActive": true,
   "all": {
-    "races": 50,
+    "races": 51,
     "hits": 38,
-    "invest": 500000,
+    "invest": 510000,
     "ret": 361110,
     "passCount": 543,
     "passSaved": 5430000,
@@ -18,9 +18,9 @@
         "ret": 240010
       },
       "A": {
-        "races": 21,
+        "races": 22,
         "hits": 16,
-        "invest": 210000,
+        "invest": 220000,
         "ret": 111990
       },
       "New": {
@@ -38,9 +38,9 @@
     },
     "bySource": {
       "ai": {
-        "races": 50,
+        "races": 51,
         "hits": 38,
-        "invest": 500000,
+        "invest": 510000,
         "ret": 361110
       },
       "baseline": {
@@ -101,9 +101,9 @@
     }
   },
   "nar": {
-    "races": 28,
+    "races": 29,
     "hits": 19,
-    "invest": 280000,
+    "invest": 290000,
     "ret": 124980,
     "passCount": 194,
     "passSaved": 1940000,
@@ -116,9 +116,9 @@
         "ret": 34150
       },
       "A": {
-        "races": 19,
+        "races": 20,
         "hits": 14,
-        "invest": 190000,
+        "invest": 200000,
         "ret": 90830
       },
       "New": {
@@ -136,9 +136,9 @@
     },
     "bySource": {
       "ai": {
-        "races": 28,
+        "races": 29,
         "hits": 19,
-        "invest": 280000,
+        "invest": 290000,
         "ret": 124980
       },
       "baseline": {
@@ -153,11 +153,11 @@
     {
       "date": "2026-12-23",
       "mode": "nar",
-      "races": 1,
+      "races": 2,
       "hits": 1,
-      "invest": 10000,
+      "invest": 20000,
       "ret": 960,
-      "roi": 9.6
+      "roi": 4.8
     },
     {
       "date": "2026-12-22",
@@ -311,6 +311,20 @@
       "hits": [
         "単勝 4 (◯ エクセルグラン 分割 EV 0.77) (960円)"
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "mode": "nar",
+      "rank": "A",
+      "isGraded": true,
+      "ai": true,
+      "race": "名古屋10R 名古屋大賞典",
+      "status": "❌ 不的中 回収率0.0%",
+      "roi": 0.0,
+      "returnYen": 0,
+      "investedYen": 10000,
+      "isHit": false,
+      "hits": []
     },
     {
       "date": "2026-12-22",
