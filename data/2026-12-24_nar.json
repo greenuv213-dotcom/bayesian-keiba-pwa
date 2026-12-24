@@ -13,7 +13,7 @@
       "postTime": "17:00",
       "isNew": false,
       "isGraded": false,
-      "rank": "Pending",
+      "rank": "Pass",
       "preRank": "A",
       "skill": "app-bayesian-nar",
       "predicted": true,
@@ -230,8 +230,93 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "pivotType": "Pending",
-      "passReason": "AI本推論待機中（事前候補:A・AI完了後にS/A確定）"
+      "pivotType": "Pass",
+      "passReason": "AI未到達のため見送り（事前候補:A）",
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 4,
+          "num": 4,
+          "name": "アラビアンレイン",
+          "odds": "1.1"
+        },
+        {
+          "rank": "2",
+          "waku": 8,
+          "num": 9,
+          "name": "ボディコンシャス",
+          "odds": "47.2"
+        },
+        {
+          "rank": "3",
+          "waku": 5,
+          "num": 5,
+          "name": "オルタスグロウ",
+          "odds": "11.4"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              4
+            ],
+            "pay": 110
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              4,
+              9
+            ],
+            "pay": 1060
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              4,
+              9
+            ],
+            "pay": 620
+          },
+          {
+            "nums": [
+              4,
+              5
+            ],
+            "pay": 220
+          },
+          {
+            "nums": [
+              5,
+              9
+            ],
+            "pay": 2200
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              4,
+              9
+            ],
+            "pay": 1340
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              4,
+              5,
+              9
+            ],
+            "pay": 2280
+          }
+        ]
+      },
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)"
     },
     {
       "raceId": "202642122411",
@@ -244,7 +329,7 @@
       "postTime": "17:35",
       "isNew": false,
       "isGraded": false,
-      "rank": "Pending",
+      "rank": "Pass",
       "preRank": "A",
       "skill": "app-bayesian-nar",
       "predicted": true,
@@ -516,8 +601,93 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "pivotType": "Pending",
-      "passReason": "AI本推論待機中（事前候補:A・AI完了後にS/A確定）"
+      "pivotType": "Pass",
+      "passReason": "AI未到達のため見送り（事前候補:A）",
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 8,
+          "num": 13,
+          "name": "サンズ",
+          "odds": "4.9"
+        },
+        {
+          "rank": "2",
+          "waku": 6,
+          "num": 8,
+          "name": "ドレッド",
+          "odds": "10.8"
+        },
+        {
+          "rank": "3",
+          "waku": 5,
+          "num": 7,
+          "name": "ランニングビーチ",
+          "odds": "3.5"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              13
+            ],
+            "pay": 490
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              8,
+              13
+            ],
+            "pay": 2980
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              8,
+              13
+            ],
+            "pay": 940
+          },
+          {
+            "nums": [
+              7,
+              13
+            ],
+            "pay": 480
+          },
+          {
+            "nums": [
+              7,
+              8
+            ],
+            "pay": 530
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              13,
+              8
+            ],
+            "pay": 5520
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              7,
+              8,
+              13
+            ],
+            "pay": 3250
+          }
+        ]
+      },
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)"
     },
     {
       "raceId": "202642122412",
@@ -530,7 +700,7 @@
       "postTime": "18:10",
       "isNew": false,
       "isGraded": false,
-      "rank": "Pending",
+      "rank": "Pass",
       "preRank": "S",
       "skill": "app-bayesian-nar",
       "predicted": true,
@@ -785,8 +955,93 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "pivotType": "Pending",
-      "passReason": "AI本推論待機中（事前候補:S・AI完了後にS/A確定）"
+      "pivotType": "Pass",
+      "passReason": "AI未到達のため見送り（事前候補:S）",
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 7,
+          "num": 9,
+          "name": "ハイテイラオユエ",
+          "odds": "7.0"
+        },
+        {
+          "rank": "2",
+          "waku": 6,
+          "num": 8,
+          "name": "ラッキースウィッチ",
+          "odds": "3.8"
+        },
+        {
+          "rank": "3",
+          "waku": 8,
+          "num": 11,
+          "name": "ゴールドアムレット",
+          "odds": "13.5"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              9
+            ],
+            "pay": 700
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              8,
+              9
+            ],
+            "pay": 1240
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              8,
+              9
+            ],
+            "pay": 620
+          },
+          {
+            "nums": [
+              9,
+              11
+            ],
+            "pay": 1210
+          },
+          {
+            "nums": [
+              8,
+              11
+            ],
+            "pay": 950
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              9,
+              8
+            ],
+            "pay": 2700
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              8,
+              9,
+              11
+            ],
+            "pay": 5660
+          }
+        ]
+      },
+      "resultStatus": "💤 AI未到達見送り (事前候補:S)"
     },
     {
       "raceId": "202644122409",
@@ -799,7 +1054,7 @@
       "postTime": "19:35",
       "isNew": false,
       "isGraded": false,
-      "rank": "Pending",
+      "rank": "Pass",
       "preRank": "S",
       "skill": "app-bayesian-nar",
       "predicted": true,
@@ -1054,8 +1309,93 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "pivotType": "Pending",
-      "passReason": "AI本推論待機中（事前候補:S・AI完了後にS/A確定）"
+      "pivotType": "Pass",
+      "passReason": "AI未到達のため見送り（事前候補:S）",
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 7,
+          "num": 10,
+          "name": "グラマラス",
+          "odds": "1.5"
+        },
+        {
+          "rank": "2",
+          "waku": 5,
+          "num": 5,
+          "name": "エスカラムサ",
+          "odds": "113.8"
+        },
+        {
+          "rank": "3",
+          "waku": 8,
+          "num": 12,
+          "name": "スターティングナウ",
+          "odds": "2.4"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              10
+            ],
+            "pay": 150
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              5,
+              10
+            ],
+            "pay": 2710
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              5,
+              10
+            ],
+            "pay": 440
+          },
+          {
+            "nums": [
+              10,
+              12
+            ],
+            "pay": 130
+          },
+          {
+            "nums": [
+              5,
+              12
+            ],
+            "pay": 620
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              10,
+              5
+            ],
+            "pay": 2930
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              5,
+              10,
+              12
+            ],
+            "pay": 940
+          }
+        ]
+      },
+      "resultStatus": "💤 AI未到達見送り (事前候補:S)"
     },
     {
       "raceId": "202644122410",
@@ -1080,7 +1420,7 @@
         "s2": 35,
         "s3": 15
       },
-      "lastLiveOddsAt": "2026-12-24 00:47:50",
+      "lastLiveOddsAt": "2026-12-24 19:47:08",
       "horses": [
         {
           "mark": "◎",
@@ -1088,14 +1428,14 @@
           "num": 8,
           "name": "グリューヴルム",
           "style": "先",
-          "weight": "3.02",
-          "f": 28.2,
-          "fFund": 14.2,
-          "q": 27.5,
+          "weight": "502(-17)2.71",
+          "f": 31.2,
+          "fFund": 14.7,
+          "q": 30.3,
           "wUsed": 0.66,
-          "top2": 58.8,
-          "top3": 88.2,
-          "odds": 3.0,
+          "top2": 65.1,
+          "top3": 96.0,
+          "odds": 2.7,
           "comment": "F:矢野貴之騎手(H:Top騎手) / F:父:キズナ/母父:リ(H:血統適性)",
           "morningOdds": 3.0
         },
@@ -1105,14 +1445,14 @@
           "num": 3,
           "name": "マルカンラニ",
           "style": "追",
-          "weight": "2.11",
-          "f": 29.0,
-          "fFund": 9.9,
-          "q": 40.4,
+          "weight": "548(+3)3.12",
+          "f": 22.6,
+          "fFund": 10.3,
+          "q": 26.1,
           "wUsed": 0.66,
-          "top2": 55.5,
-          "top3": 83.3,
-          "odds": 2.1,
+          "top2": 43.2,
+          "top3": 64.8,
+          "odds": 3.1,
           "comment": "F:3枠・近走平均7.5着",
           "morningOdds": 2.1
         },
@@ -1122,101 +1462,103 @@
           "num": 9,
           "name": "マウンテンローレル",
           "style": "先",
-          "weight": "8.54",
-          "f": 13.4,
-          "fFund": 14.2,
-          "q": 8.9,
+          "weight": "493(+7)7.35",
+          "f": 15.4,
+          "fFund": 14.7,
+          "q": 10.3,
           "wUsed": 0.66,
-          "top2": 28.0,
-          "top3": 42.0,
-          "odds": 8.5,
+          "top2": 32.0,
+          "top3": 48.1,
+          "odds": 7.3,
           "comment": "F:笹川翼騎手(H:Top騎手) / F:父:ヘニーヒューズ/(H:血統適性)",
           "morningOdds": 8.5
         },
         {
-          "mark": "☆",
-          "role": "展開・連勝特注穴",
+          "mark": "消",
+          "role": "過剰人気ハザード",
           "num": 1,
           "name": "サラトガチップス",
           "style": "差",
-          "weight": "12.65",
-          "f": 10.0,
-          "fFund": 12.4,
-          "q": 5.8,
+          "weight": "454(+10)5.23",
+          "f": 11.0,
+          "fFund": 11.1,
+          "q": 14.9,
           "wUsed": 0.2,
-          "top2": 21.2,
-          "top3": 31.8,
-          "odds": 12.6,
-          "comment": "F:ダ1枠(H:砂被り警戒) / F:0.2s差実績(H:巻き返し) / F:御神本訓騎手(",
-          "morningOdds": 12.6
-        },
-        {
-          "mark": "△",
-          "role": "3列目連下",
-          "num": 2,
-          "name": "グロリアムンディ",
-          "style": "先",
-          "weight": "7.03",
-          "f": 5.4,
-          "fFund": 7.5,
-          "q": 11.0,
-          "wUsed": 0.2,
-          "top2": 9.8,
-          "top3": 14.8,
-          "odds": 7.0,
-          "comment": "F:ダ2枠(H:砂被り警戒)",
-          "morningOdds": 7.0
+          "top2": 22.4,
+          "top3": 33.7,
+          "odds": 5.2,
+          "comment": "F:ダ1枠(H:砂被り警戒) / F:馬体+10kg(H:TypeII警戒) / F:0.2",
+          "morningOdds": 12.6,
+          "oddsDropPct": 58.7
         },
         {
           "mark": "☆",
           "role": "展開・連勝特注穴",
-          "num": 5,
-          "name": "ミヤギザオウ",
-          "style": "差",
-          "weight": "28.26",
-          "f": 4.9,
-          "fFund": 11.0,
-          "q": 2.4,
+          "num": 7,
+          "name": "フロインフォッサル",
+          "style": "追",
+          "weight": "487(+3)24.06",
+          "f": 5.6,
+          "fFund": 11.3,
+          "q": 2.9,
           "wUsed": 0.66,
-          "top2": 9.3,
-          "top3": 13.9,
-          "odds": 28.2,
-          "comment": "F:父:パイロ/母父:シ(H:血統適性)",
-          "morningOdds": 28.2
+          "top2": 10.7,
+          "top3": 16.0,
+          "odds": 24.0,
+          "comment": "F:父:ドレフォン/母父(H:血統適性)",
+          "morningOdds": 52.5,
+          "oddsDropPct": 54.3
         },
         {
-          "mark": "△",
-          "role": "3列目連下",
+          "mark": "☆",
+          "role": "展開・連勝特注穴",
           "num": 4,
           "name": "オメガタキシード",
           "style": "追",
-          "weight": "47.17",
-          "f": 3.2,
-          "fFund": 9.9,
-          "q": 1.4,
+          "weight": "467(-9)35.57",
+          "f": 4.0,
+          "fFund": 10.3,
+          "q": 1.9,
           "wUsed": 0.66,
-          "top2": 6.0,
-          "top3": 9.1,
-          "odds": 47.1,
+          "top2": 7.6,
+          "top3": 11.4,
+          "odds": 35.5,
           "comment": "F:4枠・近走平均7.5着",
           "morningOdds": 47.1
         },
         {
-          "mark": "無",
-          "role": "超穴抑え上限",
-          "num": 7,
-          "name": "フロインフォッサル",
-          "style": "追",
-          "weight": "52.58",
-          "f": 3.1,
-          "fFund": 11.0,
-          "q": 1.2,
+          "mark": "△",
+          "role": "3列目連下",
+          "num": 5,
+          "name": "ミヤギザオウ",
+          "style": "差",
+          "weight": "524(+8)49.18",
+          "f": 3.4,
+          "fFund": 11.3,
+          "q": 1.3,
           "wUsed": 0.66,
-          "top2": 6.0,
-          "top3": 8.9,
-          "odds": 52.5,
-          "comment": "F:父:ドレフォン/母父(H:血統適性)",
-          "morningOdds": 52.5
+          "top2": 6.4,
+          "top3": 9.6,
+          "odds": 49.1,
+          "comment": "F:父:パイロ/母父:シ(H:血統適性)",
+          "morningOdds": 28.2
+        },
+        {
+          "mark": "消",
+          "role": "時計・展開劣勢",
+          "num": 2,
+          "name": "グロリアムンディ",
+          "style": "先",
+          "weight": "514(+13)6.74",
+          "f": 4.3,
+          "fFund": 6.1,
+          "q": 11.3,
+          "wUsed": 0.2,
+          "top2": 7.3,
+          "top3": 11.0,
+          "odds": 6.7,
+          "comment": "F:ダ2枠(H:砂被り警戒) / F:1800m+馬体+13kg(H:TypeII減点)",
+          "morningOdds": 7.0
         },
         {
           "mark": "無",
@@ -1224,21 +1566,21 @@
           "num": 6,
           "name": "セイカメテオポリス",
           "style": "追",
-          "weight": "55.19",
-          "f": 2.8,
-          "fFund": 9.9,
-          "q": 1.2,
+          "weight": "543(-16)59.89",
+          "f": 2.7,
+          "fFund": 10.3,
+          "q": 1.1,
           "wUsed": 0.66,
-          "top2": 5.4,
-          "top3": 8.1,
-          "odds": 55.1,
+          "top2": 5.2,
+          "top3": 7.9,
+          "odds": 59.8,
           "comment": "F:6枠・近走平均7.5着",
           "morningOdds": 55.1
         }
       ],
       "wR": 0.66,
       "hasLiveOdds": true,
-      "m3": 70.6,
+      "m3": 69.2,
       "coreConnections": [
         [
           8,
@@ -1246,7 +1588,7 @@
         ],
         [
           8,
-          1
+          9
         ]
       ],
       "portfolioRules": {
@@ -1255,13 +1597,13 @@
         "coreLineCap": 2,
         "singleLongshotCapPct": 0.25
       },
-      "counterfactualAudit": "NAR◎8軸から◯▲☆へのワイド＆馬連3点流しで◎-☆ワンツーを二重捕捉。",
+      "counterfactualAudit": "NAR◎8軸から◯▲☆へのワイド＆馬連3点流しで◎-☆ワンツーを二重捕捉。 危険視1番は単騎楽逃げ時のみ警戒。",
       "strategyProfile": "v12.6_nar_axis_split",
       "scenario": "大井10R(ダ2600m・良) 実測N_lead=2頭 / 3シナリオ混合(S1:50% / S3:15%)・NAR◎軸Core60/馬連◎流し40編成。",
-      "maxEv": 1.26,
-      "maxOverlayRatio": 1.72,
-      "coreSyntheticOdds": 1.19,
-      "avgCoreWide": 3.1,
+      "maxEv": 1.12,
+      "maxOverlayRatio": 1.5,
+      "coreSyntheticOdds": 1.12,
+      "avgCoreWide": 2.4,
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
@@ -1269,7 +1611,8 @@
       "hitTickets": [],
       "evalDone": false,
       "pivotType": "Pending",
-      "passReason": "AI本推論待機中（事前候補:S・AI完了後にS/A確定）"
+      "passReason": "AI本推論待機中（事前候補:S・AI完了後にS/A確定）",
+      "weightsAnnounced": true
     },
     {
       "raceId": "202644122411",
@@ -1282,11 +1625,11 @@
       "postTime": "20:50",
       "isNew": false,
       "isGraded": false,
-      "rank": "Pending",
-      "preRank": "S",
+      "rank": "A",
+      "preRank": "A",
       "skill": "app-bayesian-nar",
       "predicted": true,
-      "aiPredicted": false,
+      "aiPredicted": true,
       "nLead": 1,
       "trackCond": "良",
       "scenarioWeights": {
@@ -1294,245 +1637,247 @@
         "s2": 35,
         "s3": 15
       },
-      "lastLiveOddsAt": "2026-12-24 00:47:50",
+      "lastLiveOddsAt": "2026-12-24 19:47:08",
       "horses": [
         {
           "mark": "◎",
           "role": "最安定Top-3軸",
-          "num": 11,
-          "name": "ゴーゴーイーグルス",
+          "num": 2,
+          "name": "オメガドライヴ",
           "style": "差",
-          "weight": "4.02",
-          "f": 18.3,
-          "fFund": 8.8,
-          "q": 20.7,
-          "wUsed": 0.66,
-          "top2": 37.7,
-          "top3": 56.5,
-          "odds": 4.0,
-          "comment": "F:0.2s差実績(H:巻き返し)",
-          "morningOdds": 4.0
+          "weight": "2.81",
+          "f": 28.0,
+          "fFund": 30.5,
+          "q": 30.0,
+          "wUsed": 0.58,
+          "top2": 55.4,
+          "top3": 79.1,
+          "odds": 2.8,
+          "comment": "大井1650m連続好走の堅実差し馬。矢野替わりで軸不動",
+          "morningOdds": 3.4
         },
         {
           "mark": "◯",
           "role": "融合上位強制結線",
-          "num": 2,
-          "name": "オメガドライヴ",
-          "style": "差",
-          "weight": "3.41",
-          "f": 17.6,
-          "fFund": 8.5,
-          "q": 24.7,
-          "wUsed": 0.59,
-          "top2": 36.0,
-          "top3": 54.1,
-          "odds": 3.4,
-          "comment": "F:ダ2枠上位/芝発(H:減点ソフト上限) / F:矢野貴之騎手(H:Top騎手) / F:",
-          "morningOdds": 3.4
+          "num": 7,
+          "name": "ジャズスマイル",
+          "style": "先",
+          "weight": "3.82",
+          "f": 21.2,
+          "fFund": 23.5,
+          "q": 21.6,
+          "wUsed": 0.58,
+          "top2": 43.0,
+          "top3": 62.7,
+          "odds": 3.8,
+          "comment": "オッズ急落29.6%減。1650m先行粘りで連対有力",
+          "morningOdds": 5.4,
+          "oddsDropPct": 29.6
         },
         {
           "mark": "▲",
           "role": "安定Connector",
           "num": 9,
           "name": "ダイヤノエース",
-          "style": "先",
-          "weight": "4.73",
-          "f": 16.9,
-          "fFund": 9.4,
-          "q": 17.4,
-          "wUsed": 0.66,
-          "top2": 35.6,
-          "top3": 53.5,
-          "odds": 4.7,
-          "comment": "F:笹川翼騎手(H:Top騎手)",
+          "style": "逃",
+          "weight": "6.03",
+          "f": 13.2,
+          "fFund": 13.5,
+          "q": 13.2,
+          "wUsed": 0.53,
+          "top2": 27.1,
+          "top3": 41.0,
+          "odds": 6.0,
+          "comment": "8月以来の休み明けも1650m実績上位。笹川で先行残り",
           "morningOdds": 4.7
         },
         {
           "mark": "☆",
-          "role": "展開・連勝特注穴",
-          "num": 7,
-          "name": "ジャズスマイル",
-          "style": "先",
-          "weight": "5.44",
-          "f": 13.7,
-          "fFund": 7.9,
-          "q": 15.0,
-          "wUsed": 0.66,
-          "top2": 26.5,
-          "top3": 39.8,
-          "odds": 5.4,
-          "comment": "F:5枠・近走平均7.5着",
-          "morningOdds": 5.4
-        },
-        {
-          "mark": "△",
-          "role": "3列目連下",
-          "num": 8,
-          "name": "ローズプリンセス",
+          "role": "特注Connector",
+          "num": 11,
+          "name": "ゴーゴーイーグルス",
           "style": "差",
-          "weight": "14.15",
-          "f": 6.6,
-          "fFund": 7.2,
-          "q": 5.3,
-          "wUsed": 0.66,
-          "top2": 12.7,
-          "top3": 19.0,
-          "odds": 14.1,
-          "comment": "F:6枠・近走平均7.5着",
-          "morningOdds": 14.1
+          "weight": "7.04",
+          "f": 10.6,
+          "fFund": 9.5,
+          "q": 11.1,
+          "wUsed": 0.52,
+          "top2": 21.7,
+          "top3": 33.3,
+          "odds": 7.0,
+          "comment": "B3好走の地力上位も半年ぶり＆1650m初で4番手評価",
+          "morningOdds": 4.0
         },
         {
           "mark": "△",
-          "role": "3列目連下",
-          "num": 6,
-          "name": "ジーティーグラン",
-          "style": "差",
-          "weight": "15.96",
-          "f": 6.0,
-          "fFund": 7.2,
-          "q": 4.7,
-          "wUsed": 0.66,
-          "top2": 11.6,
-          "top3": 17.5,
-          "odds": 15.9,
-          "comment": "F:5枠・近走平均7.5着",
-          "morningOdds": 15.9
-        },
-        {
-          "mark": "△",
-          "role": "3列目連下",
+          "role": "連下抑え",
           "num": 10,
           "name": "マイネルイージス",
-          "style": "追",
-          "weight": "16.57",
-          "f": 5.9,
-          "fFund": 7.2,
-          "q": 4.5,
-          "wUsed": 0.66,
-          "top2": 11.3,
-          "top3": 17.0,
-          "odds": 16.5,
-          "comment": "F:7枠・近走平均7.5着",
+          "style": "差",
+          "weight": "13.45",
+          "f": 6.6,
+          "fFund": 7.0,
+          "q": 5.5,
+          "wUsed": 0.53,
+          "top2": 13.6,
+          "top3": 21.6,
+          "odds": 13.4,
+          "comment": "近走1600m級で3〜5着と堅実。展開嵌れば3着圏内",
           "morningOdds": 16.5
         },
         {
-          "mark": "無",
-          "role": "強調材料乏しい",
+          "mark": "△",
+          "role": "連下抑え",
           "num": 5,
           "name": "ハボタン",
-          "style": "追",
-          "weight": "16.78",
-          "f": 5.8,
-          "fFund": 7.2,
-          "q": 4.4,
-          "wUsed": 0.66,
-          "top2": 11.2,
-          "top3": 16.9,
-          "odds": 16.7,
-          "comment": "F:4枠・近走平均7.5着",
+          "style": "差",
+          "weight": "13.86",
+          "f": 5.9,
+          "fFund": 5.5,
+          "q": 5.4,
+          "wUsed": 0.53,
+          "top2": 12.1,
+          "top3": 19.3,
+          "odds": 13.8,
+          "comment": "1650mで0.秒差4着の実績あり。軽斤量活かし末脚注意",
           "morningOdds": 16.7
         },
         {
-          "mark": "無",
-          "role": "強調材料乏しい",
-          "num": 4,
-          "name": "アンモニャイト",
+          "mark": "△",
+          "role": "連下抑え",
+          "num": 8,
+          "name": "ローズプリンセス",
           "style": "差",
-          "weight": "43.49",
-          "f": 3.0,
-          "fFund": 7.2,
-          "q": 1.6,
-          "wUsed": 0.66,
-          "top2": 5.7,
-          "top3": 8.5,
-          "odds": 43.4,
-          "comment": "F:4枠・近走平均7.5着",
-          "morningOdds": 43.4
+          "weight": "14.47",
+          "f": 5.1,
+          "fFund": 4.0,
+          "q": 5.1,
+          "wUsed": 0.51,
+          "top2": 10.3,
+          "top3": 16.5,
+          "odds": 14.4,
+          "comment": "前走2400m好走も1600m近走大敗続きで大幅短縮が鍵",
+          "morningOdds": 14.1
         },
         {
           "mark": "無",
-          "role": "超穴抑え上限",
+          "role": "穴抑え",
+          "num": 4,
+          "name": "アンモニャイト",
+          "style": "差",
+          "weight": "23.48",
+          "f": 3.3,
+          "fFund": 2.5,
+          "q": 3.0,
+          "wUsed": 0.56,
+          "top2": 6.3,
+          "top3": 10.1,
+          "odds": 23.4,
+          "comment": "オッズ46.1%急落も1200m専からの距離延長で抑え迄",
+          "morningOdds": 43.4,
+          "oddsDropPct": 46.1
+        },
+        {
+          "mark": "無",
+          "role": "下位評価",
+          "num": 6,
+          "name": "ジーティーグラン",
+          "style": "差",
+          "weight": "45.59",
+          "f": 1.7,
+          "fFund": 1.2,
+          "q": 1.5,
+          "wUsed": 0.5,
+          "top2": 3.2,
+          "top3": 5.0,
+          "odds": 45.5,
+          "comment": "近走1200-1400mで大敗。1650m延長では厳しい",
+          "morningOdds": 15.9
+        },
+        {
+          "mark": "無",
+          "role": "下位評価",
           "num": 1,
           "name": "ドリームパンサー",
-          "style": "追",
-          "weight": "116.911",
-          "f": 2.5,
-          "fFund": 6.2,
-          "q": 0.5,
-          "wUsed": 0.2,
-          "top2": 4.6,
-          "top3": 6.9,
-          "odds": 116.9,
-          "comment": "F:ダ1枠(H:砂被り警戒)",
+          "style": "差",
+          "weight": "57.710",
+          "f": 1.4,
+          "fFund": 0.9,
+          "q": 1.1,
+          "wUsed": 0.5,
+          "top2": 2.4,
+          "top3": 3.8,
+          "odds": 57.7,
+          "comment": "C2戦で連続二桁着順。C1C2混合のここは力不足",
           "morningOdds": 116.9
         },
         {
           "mark": "無",
-          "role": "超穴抑え上限",
-          "num": 12,
-          "name": "エイシンネクタル",
-          "style": "差",
-          "weight": "115.510",
-          "f": 1.5,
-          "fFund": 7.2,
-          "q": 0.5,
-          "wUsed": 0.66,
-          "top2": 2.8,
-          "top3": 4.3,
-          "odds": 115.5,
-          "comment": "F:8枠・近走平均7.5着",
-          "morningOdds": 115.5
+          "role": "下位評価",
+          "num": 13,
+          "name": "フォルストランキル",
+          "style": "先",
+          "weight": "68.911",
+          "f": 1.2,
+          "fFund": 0.8,
+          "q": 0.9,
+          "wUsed": 0.5,
+          "top2": 1.9,
+          "top3": 3.0,
+          "odds": 68.9,
+          "comment": "大井C2短距離で2秒以上負け。1650mでは見送り",
+          "morningOdds": 288.4
         },
         {
           "mark": "無",
-          "role": "超穴抑え上限",
+          "role": "下位評価",
           "num": 3,
           "name": "ハイアップグレード",
           "style": "差",
-          "weight": "145.312",
-          "f": 1.2,
-          "fFund": 7.2,
-          "q": 0.4,
-          "wUsed": 0.66,
-          "top2": 2.4,
-          "top3": 3.6,
-          "odds": 145.3,
-          "comment": "F:3枠・近走平均7.5着",
+          "weight": "74.512",
+          "f": 1.0,
+          "fFund": 0.6,
+          "q": 0.9,
+          "wUsed": 0.5,
+          "top2": 1.6,
+          "top3": 2.5,
+          "odds": 74.5,
+          "comment": "C1下位で末脚見られず。上位勢との差は大きい",
           "morningOdds": 145.3
         },
         {
           "mark": "無",
-          "role": "超穴抑え上限",
-          "num": 13,
-          "name": "フォルストランキル",
-          "style": "先",
-          "weight": "288.413",
-          "f": 0.9,
-          "fFund": 8.7,
-          "q": 0.2,
-          "wUsed": 0.66,
-          "top2": 1.7,
-          "top3": 2.5,
-          "odds": 288.4,
-          "comment": "F:父:キタサンブラック(H:血統適性)",
-          "morningOdds": 288.4
+          "role": "下位評価",
+          "num": 12,
+          "name": "エイシンネクタル",
+          "style": "差",
+          "weight": "94.213",
+          "f": 0.8,
+          "fFund": 0.5,
+          "q": 0.7,
+          "wUsed": 0.5,
+          "top2": 1.3,
+          "top3": 2.1,
+          "odds": 94.2,
+          "comment": "1200m中心で時計不足。1650mへの距離延長も割引",
+          "morningOdds": 115.5
         }
       ],
-      "wR": 0.66,
+      "wR": 0.55,
       "hasLiveOdds": true,
-      "m3": 52.8,
+      "m3": 62.4,
       "coreConnections": [
         [
-          11,
-          2
+          2,
+          7
         ],
         [
-          11,
+          2,
           9
         ],
         [
-          11,
-          7
+          2,
+          11
         ]
       ],
       "portfolioRules": {
@@ -1541,21 +1886,25 @@
         "coreLineCap": 3,
         "singleLongshotCapPct": 0.25
       },
-      "counterfactualAudit": "NAR◎11軸から◯▲☆へのワイド＆馬連3点流しで◎-☆ワンツーを二重捕捉。",
+      "counterfactualAudit": "NAR◎2軸から◯7▲9☆11へのワイド＆馬連3点流し＋◎+◯単勝分割と3連複で堅実決着と☆絡みを捕捉",
       "strategyProfile": "v12.6_nar_axis_split",
-      "scenario": "大井11R(ダ1650m・良) 実測N_lead=1頭 / 3シナリオ混合(S1:50% / S3:15%)・NAR◎軸Core60/馬連◎流し40編成。",
-      "maxEv": 0.79,
-      "maxOverlayRatio": 0.97,
-      "coreSyntheticOdds": 0.94,
-      "avgCoreWide": 2.9,
+      "scenario": "5R一致内外フラット馬場。7番先行・9番逃げで平均ペース想定。馬体重未発表のため2番軸の安定差し信頼(A評価)。",
+      "maxEv": 0.81,
+      "maxOverlayRatio": 1.0,
+      "coreSyntheticOdds": 0.86,
+      "avgCoreWide": 2.7,
       "investedYen": 0,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "pivotType": "Pending",
-      "passReason": "AI本推論待機中（事前候補:S・AI完了後にS/A確定）"
+      "pivotType": "Single-Pivot",
+      "usedModel": "gemini-4-hydrogen(MEDIUM)",
+      "hitRate": 54.2,
+      "breakEvenRate": 48.5,
+      "expectedRoi": 106.4,
+      "intradayBiasConsistentR": 5
     },
     {
       "raceId": "202650122411",
@@ -1568,7 +1917,7 @@
       "postTime": "16:15",
       "isNew": false,
       "isGraded": true,
-      "rank": "Pending",
+      "rank": "Pass",
       "preRank": "A",
       "skill": "app-bayesian-nar",
       "predicted": true,
@@ -1806,11 +2155,145 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "pivotType": "Pending",
-      "passReason": "AI本推論待機中（事前候補:A・AI完了後にS/A確定）"
+      "pivotType": "Pass",
+      "passReason": "AI未到達のため見送り（事前候補:A）",
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 1,
+          "num": 1,
+          "name": "ベルジュロネット",
+          "odds": "2.7"
+        },
+        {
+          "rank": "2",
+          "waku": 6,
+          "num": 7,
+          "name": "タガノミスト",
+          "odds": "2.0"
+        },
+        {
+          "rank": "3",
+          "waku": 6,
+          "num": 6,
+          "name": "ケイズレーヴ",
+          "odds": "17.1"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              1
+            ],
+            "pay": 270
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              1,
+              7
+            ],
+            "pay": 290
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              1,
+              7
+            ],
+            "pay": 160
+          },
+          {
+            "nums": [
+              1,
+              6
+            ],
+            "pay": 400
+          },
+          {
+            "nums": [
+              6,
+              7
+            ],
+            "pay": 380
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              1,
+              7
+            ],
+            "pay": 620
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              1,
+              6,
+              7
+            ],
+            "pay": 810
+          }
+        ]
+      },
+      "resultStatus": "💤 AI未到達見送り (事前候補:A)"
     }
   ],
-  "narEarlyResults": {},
+  "narEarlyResults": {
+    "202642122401": {
+      "venue": "浦和",
+      "r": 1,
+      "waku": 6,
+      "num": 7
+    },
+    "202644122401": {
+      "venue": "大井",
+      "r": 1,
+      "waku": 5,
+      "num": 8
+    },
+    "202642122402": {
+      "venue": "浦和",
+      "r": 2,
+      "waku": 7,
+      "num": 10
+    },
+    "202644122402": {
+      "venue": "大井",
+      "r": 2,
+      "waku": 8,
+      "num": 8
+    },
+    "202642122403": {
+      "venue": "浦和",
+      "r": 3,
+      "waku": 6,
+      "num": 7
+    },
+    "202644122403": {
+      "venue": "大井",
+      "r": 3,
+      "waku": 3,
+      "num": 3
+    },
+    "202642122404": {
+      "venue": "浦和",
+      "r": 4,
+      "waku": 6,
+      "num": 8
+    },
+    "202644122404": {
+      "venue": "大井",
+      "r": 4,
+      "waku": 2,
+      "num": 2
+    }
+  },
   "multiLeg": {
     "predicted": true,
     "aiPredicted": false,
@@ -1894,7 +2377,37 @@
             "odds": 18.6,
             "note": "F:ダ2枠(H:砂被り警戒) / F:父:ヘニーヒューズ/(H:血統"
           }
-        ]
+        ],
+        "actualTop3": [
+          {
+            "rank": "1",
+            "waku": 4,
+            "num": 4,
+            "name": "アラビアンレイン",
+            "odds": "1.1"
+          },
+          {
+            "rank": "2",
+            "waku": 8,
+            "num": 9,
+            "name": "ボディコンシャス",
+            "odds": "47.2"
+          },
+          {
+            "rank": "3",
+            "waku": 5,
+            "num": 5,
+            "name": "オルタスグロウ",
+            "odds": "11.4"
+          }
+        ],
+        "actualWinner": {
+          "rank": "1",
+          "waku": 4,
+          "num": 4,
+          "name": "アラビアンレイン",
+          "odds": "1.1"
+        }
       },
       {
         "leg": 2,
@@ -1970,7 +2483,37 @@
             "odds": 11.5,
             "note": "F:ダ2枠(H:砂被り警戒) / F:0.2s差実績(H:巻き返し)"
           }
-        ]
+        ],
+        "actualTop3": [
+          {
+            "rank": "1",
+            "waku": 8,
+            "num": 13,
+            "name": "サンズ",
+            "odds": "4.9"
+          },
+          {
+            "rank": "2",
+            "waku": 6,
+            "num": 8,
+            "name": "ドレッド",
+            "odds": "10.8"
+          },
+          {
+            "rank": "3",
+            "waku": 5,
+            "num": 7,
+            "name": "ランニングビーチ",
+            "odds": "3.5"
+          }
+        ],
+        "actualWinner": {
+          "rank": "1",
+          "waku": 8,
+          "num": 13,
+          "name": "サンズ",
+          "odds": "4.9"
+        }
       },
       {
         "leg": 3,
@@ -2046,7 +2589,37 @@
             "odds": 22.7,
             "note": "F:ダ1枠(H:砂被り警戒)"
           }
-        ]
+        ],
+        "actualTop3": [
+          {
+            "rank": "1",
+            "waku": 7,
+            "num": 9,
+            "name": "ハイテイラオユエ",
+            "odds": "7.0"
+          },
+          {
+            "rank": "2",
+            "waku": 6,
+            "num": 8,
+            "name": "ラッキースウィッチ",
+            "odds": "3.8"
+          },
+          {
+            "rank": "3",
+            "waku": 8,
+            "num": 11,
+            "name": "ゴールドアムレット",
+            "odds": "13.5"
+          }
+        ],
+        "actualWinner": {
+          "rank": "1",
+          "waku": 7,
+          "num": 9,
+          "name": "ハイテイラオユエ",
+          "odds": "7.0"
+        }
       }
     ],
     "hedges": [
@@ -2065,29 +2638,29 @@
         "hedge100k": 16400
       }
     ],
-    "finishedLegs": 0
+    "finishedLegs": 3
   },
   "trackBiases": [
     {
       "venue": "園田",
       "surf": "v12.6 (NAR:free)",
-      "trend": "園田[ダ]: 前半確定なし（標準バイアス・±5%上限）",
-      "consistentR": 0
+      "trend": "園田[ダ](1R参考・3R未満±5%上限): 内1/外0",
+      "consistentR": 1
     },
     {
       "venue": "大井",
       "surf": "v12.6 (NAR:free)",
-      "trend": "大井[ダ]: 前半確定なし（標準バイアス・±5%上限）",
-      "consistentR": 0
+      "trend": "大井[ダ](5R一致検証済): 1着内2/外2 → 【内外フラット】",
+      "consistentR": 5
     },
     {
       "venue": "浦和",
       "surf": "v12.6 (NAR:free)",
-      "trend": "浦和[ダ]: 前半確定なし（標準バイアス・±5%上限）",
-      "consistentR": 0
+      "trend": "浦和[ダ](7R一致検証済): 1着内0/外6 → 【外枠(6〜8枠)優勢】",
+      "consistentR": 7
     }
   ],
   "engineVer": "v12.6-neon",
   "aiPlan": "JRA:v12.6 Neon統一 ／ NAR:無料枠稼働",
-  "updatedAt": "2026-12-24 01:06 JST"
+  "updatedAt": "2026-12-24 19:47 JST"
 }
