@@ -1408,7 +1408,7 @@
       "postTime": "20:10",
       "isNew": false,
       "isGraded": false,
-      "rank": "Pending",
+      "rank": "Pass",
       "preRank": "S",
       "skill": "app-bayesian-nar",
       "predicted": true,
@@ -1610,9 +1610,94 @@
       "isHit": false,
       "hitTickets": [],
       "evalDone": false,
-      "pivotType": "Pending",
-      "passReason": "AI本推論待機中（事前候補:S・AI完了後にS/A確定）",
-      "weightsAnnounced": true
+      "pivotType": "Pass",
+      "passReason": "AI未到達のため見送り（事前候補:S）",
+      "weightsAnnounced": true,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 3,
+          "num": 3,
+          "name": "マルカンラニ",
+          "odds": "3.0"
+        },
+        {
+          "rank": "2",
+          "waku": 8,
+          "num": 8,
+          "name": "グリューヴルム",
+          "odds": "2.7"
+        },
+        {
+          "rank": "3",
+          "waku": 1,
+          "num": 1,
+          "name": "サラトガチップス",
+          "odds": "4.6"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              3
+            ],
+            "pay": 300
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              3,
+              8
+            ],
+            "pay": 350
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              3,
+              8
+            ],
+            "pay": 190
+          },
+          {
+            "nums": [
+              1,
+              3
+            ],
+            "pay": 380
+          },
+          {
+            "nums": [
+              1,
+              8
+            ],
+            "pay": 330
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              3,
+              8
+            ],
+            "pay": 860
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              1,
+              3,
+              8
+            ],
+            "pay": 910
+          }
+        ]
+      },
+      "resultStatus": "💤 AI未到達見送り (事前候補:S)"
     },
     {
       "raceId": "202644122411",
@@ -1893,18 +1978,103 @@
       "maxOverlayRatio": 1.0,
       "coreSyntheticOdds": 0.86,
       "avgCoreWide": 2.7,
-      "investedYen": 0,
+      "investedYen": 10000,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
-      "evalDone": false,
+      "evalDone": true,
       "pivotType": "Single-Pivot",
       "usedModel": "gemini-4-hydrogen(MEDIUM)",
       "hitRate": 54.2,
       "breakEvenRate": 48.5,
       "expectedRoi": 106.4,
-      "intradayBiasConsistentR": 5
+      "intradayBiasConsistentR": 5,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 7,
+          "num": 11,
+          "name": "ゴーゴーイーグルス",
+          "odds": "5.0"
+        },
+        {
+          "rank": "2",
+          "waku": 7,
+          "num": 10,
+          "name": "マイネルイージス",
+          "odds": "23.0"
+        },
+        {
+          "rank": "3",
+          "waku": 4,
+          "num": 5,
+          "name": "ハボタン",
+          "odds": "12.7"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              11
+            ],
+            "pay": 500
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              10,
+              11
+            ],
+            "pay": 3590
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              10,
+              11
+            ],
+            "pay": 1200
+          },
+          {
+            "nums": [
+              5,
+              11
+            ],
+            "pay": 760
+          },
+          {
+            "nums": [
+              5,
+              10
+            ],
+            "pay": 1130
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              11,
+              10
+            ],
+            "pay": 6460
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              5,
+              10,
+              11
+            ],
+            "pay": 6430
+          }
+        ]
+      },
+      "resultStatus": "❌ 不的中 回収率0.0%"
     },
     {
       "raceId": "202650122411",
@@ -2650,8 +2820,8 @@
     {
       "venue": "大井",
       "surf": "v12.6 (NAR:free)",
-      "trend": "大井[ダ](5R一致検証済): 1着内2/外2 → 【内外フラット】",
-      "consistentR": 5
+      "trend": "大井[ダ](7R一致検証済): 1着内3/外3 → 【内外フラット】",
+      "consistentR": 7
     },
     {
       "venue": "浦和",
@@ -2662,5 +2832,5 @@
   ],
   "engineVer": "v12.6-neon",
   "aiPlan": "JRA:v12.6 Neon統一 ／ NAR:無料枠稼働",
-  "updatedAt": "2026-12-24 19:47 JST"
+  "updatedAt": "2026-12-24 21:15 JST"
 }

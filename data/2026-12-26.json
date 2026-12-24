@@ -646,7 +646,7 @@
       "raceNumber": 8,
       "venueLabel": "阪神8R",
       "name": "3歳以上2勝クラス",
-      "surfaceDist": "ダ1400m",
+      "surfaceDist": "芝1400m",
       "postTime": "13:35",
       "isNew": false,
       "isGraded": false,
@@ -663,7 +663,7 @@
       "raceNumber": 9,
       "venueLabel": "阪神9R",
       "name": "万両賞",
-      "surfaceDist": "芝1400m",
+      "surfaceDist": "ダ1400m",
       "postTime": "14:05",
       "isNew": false,
       "isGraded": false,
@@ -738,5 +738,5 @@
   ],
   "engineVer": "v12.6-neon",
   "aiPlan": "JRA:v12.6 Neon統一 ／ NAR:無料枠稼働",
-  "updatedAt": "2026-12-24 19:47 JST"
+  "updatedAt": "2026-12-24 21:15 JST"
 }

@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-24 19:47 JST",
+  "updatedAt": "2026-12-24 21:15 JST",
   "aiPlan": "JRA:v12.6 Neon統一 ／ NAR:無料枠稼働",
   "narFreeKeyActive": true,
   "all": {
-    "races": 51,
+    "races": 52,
     "hits": 38,
-    "invest": 510000,
+    "invest": 520000,
     "ret": 361110,
-    "passCount": 546,
-    "passSaved": 5460000,
-    "pendingCount": 39,
+    "passCount": 547,
+    "passSaved": 5470000,
+    "pendingCount": 38,
     "byRank": {
       "S": {
         "races": 27,
@@ -18,9 +18,9 @@
         "ret": 240010
       },
       "A": {
-        "races": 22,
+        "races": 23,
         "hits": 16,
-        "invest": 220000,
+        "invest": 230000,
         "ret": 111990
       },
       "New": {
@@ -38,9 +38,9 @@
     },
     "bySource": {
       "ai": {
-        "races": 51,
+        "races": 52,
         "hits": 38,
-        "invest": 510000,
+        "invest": 520000,
         "ret": 361110
       },
       "baseline": {
@@ -101,13 +101,13 @@
     }
   },
   "nar": {
-    "races": 29,
+    "races": 30,
     "hits": 19,
-    "invest": 290000,
+    "invest": 300000,
     "ret": 124980,
-    "passCount": 199,
-    "passSaved": 1990000,
-    "pendingCount": 14,
+    "passCount": 200,
+    "passSaved": 2000000,
+    "pendingCount": 13,
     "byRank": {
       "S": {
         "races": 9,
@@ -116,9 +116,9 @@
         "ret": 34150
       },
       "A": {
-        "races": 20,
+        "races": 21,
         "hits": 14,
-        "invest": 200000,
+        "invest": 210000,
         "ret": 90830
       },
       "New": {
@@ -136,9 +136,9 @@
     },
     "bySource": {
       "ai": {
-        "races": 29,
+        "races": 30,
         "hits": 19,
-        "invest": 290000,
+        "invest": 300000,
         "ret": 124980
       },
       "baseline": {
@@ -150,6 +150,15 @@
     }
   },
   "dailyTrend": [
+    {
+      "date": "2026-12-24",
+      "mode": "nar",
+      "races": 1,
+      "hits": 0,
+      "invest": 10000,
+      "ret": 0,
+      "roi": 0.0
+    },
     {
       "date": "2026-12-23",
       "mode": "nar",
@@ -284,18 +293,23 @@
       "invest": 10000,
       "ret": 16750,
       "roi": 167.5
-    },
-    {
-      "date": "2026-11-29",
-      "mode": "jra",
-      "races": 6,
-      "hits": 6,
-      "invest": 60000,
-      "ret": 77970,
-      "roi": 129.9
     }
   ],
   "recentResults": [
+    {
+      "date": "2026-12-24",
+      "mode": "nar",
+      "rank": "A",
+      "isGraded": false,
+      "ai": true,
+      "race": "大井11R ノエル特別(C1C2)",
+      "status": "❌ 不的中 回収率0.0%",
+      "roi": 0.0,
+      "returnYen": 0,
+      "investedYen": 10000,
+      "isHit": false,
+      "hits": []
+    },
     {
       "date": "2026-12-23",
       "mode": "nar",
