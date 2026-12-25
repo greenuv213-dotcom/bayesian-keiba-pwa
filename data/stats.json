@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 01:00 JST",
+  "updatedAt": "2026-12-25 19:56 JST",
   "aiPlan": "JRA:v12.6 Neon統一 ／ NAR:無料枠稼働",
   "narFreeKeyActive": true,
   "all": {
@@ -7,9 +7,9 @@
     "hits": 38,
     "invest": 520000,
     "ret": 361110,
-    "passCount": 547,
-    "passSaved": 5470000,
-    "pendingCount": 45,
+    "passCount": 548,
+    "passSaved": 5480000,
+    "pendingCount": 47,
     "byRank": {
       "S": {
         "races": 27,
@@ -56,9 +56,9 @@
     "hits": 19,
     "invest": 220000,
     "ret": 236130,
-    "passCount": 347,
-    "passSaved": 3470000,
-    "pendingCount": 25,
+    "passCount": 343,
+    "passSaved": 3430000,
+    "pendingCount": 33,
     "byRank": {
       "S": {
         "races": 18,
@@ -105,9 +105,9 @@
     "hits": 19,
     "invest": 300000,
     "ret": 124980,
-    "passCount": 200,
-    "passSaved": 2000000,
-    "pendingCount": 20,
+    "passCount": 205,
+    "passSaved": 2050000,
+    "pendingCount": 14,
     "byRank": {
       "S": {
         "races": 9,
