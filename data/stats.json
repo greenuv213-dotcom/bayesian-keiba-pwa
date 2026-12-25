@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-25 19:56 JST",
+  "updatedAt": "2026-12-25 21:00 JST",
   "aiPlan": "JRA:v12.6 Neon統一 ／ NAR:無料枠稼働",
   "narFreeKeyActive": true,
   "all": {
-    "races": 52,
+    "races": 53,
     "hits": 38,
-    "invest": 520000,
+    "invest": 530000,
     "ret": 361110,
-    "passCount": 548,
-    "passSaved": 5480000,
-    "pendingCount": 47,
+    "passCount": 549,
+    "passSaved": 5490000,
+    "pendingCount": 46,
     "byRank": {
       "S": {
         "races": 27,
@@ -18,9 +18,9 @@
         "ret": 240010
       },
       "A": {
-        "races": 23,
+        "races": 24,
         "hits": 16,
-        "invest": 230000,
+        "invest": 240000,
         "ret": 111990
       },
       "New": {
@@ -38,9 +38,9 @@
     },
     "bySource": {
       "ai": {
-        "races": 52,
+        "races": 53,
         "hits": 38,
-        "invest": 520000,
+        "invest": 530000,
         "ret": 361110
       },
       "baseline": {
@@ -101,13 +101,13 @@
     }
   },
   "nar": {
-    "races": 30,
+    "races": 31,
     "hits": 19,
-    "invest": 300000,
+    "invest": 310000,
     "ret": 124980,
-    "passCount": 205,
-    "passSaved": 2050000,
-    "pendingCount": 14,
+    "passCount": 206,
+    "passSaved": 2060000,
+    "pendingCount": 13,
     "byRank": {
       "S": {
         "races": 9,
@@ -116,9 +116,9 @@
         "ret": 34150
       },
       "A": {
-        "races": 21,
+        "races": 22,
         "hits": 14,
-        "invest": 210000,
+        "invest": 220000,
         "ret": 90830
       },
       "New": {
@@ -136,9 +136,9 @@
     },
     "bySource": {
       "ai": {
-        "races": 30,
+        "races": 31,
         "hits": 19,
-        "invest": 300000,
+        "invest": 310000,
         "ret": 124980
       },
       "baseline": {
@@ -150,6 +150,15 @@
     }
   },
   "dailyTrend": [
+    {
+      "date": "2026-12-25",
+      "mode": "nar",
+      "races": 1,
+      "hits": 0,
+      "invest": 10000,
+      "ret": 0,
+      "roi": 0.0
+    },
     {
       "date": "2026-12-24",
       "mode": "nar",
@@ -284,18 +293,23 @@
       "invest": 30000,
       "ret": 4440,
       "roi": 14.8
-    },
-    {
-      "date": "2026-11-30",
-      "mode": "jra",
-      "races": 1,
-      "hits": 1,
-      "invest": 10000,
-      "ret": 16750,
-      "roi": 167.5
     }
   ],
   "recentResults": [
+    {
+      "date": "2026-12-25",
+      "mode": "nar",
+      "rank": "A",
+      "isGraded": false,
+      "ai": true,
+      "race": "大井11R 桧坂賞(B3)",
+      "status": "❌ 不的中 回収率0.0%",
+      "roi": 0.0,
+      "returnYen": 0,
+      "investedYen": 10000,
+      "isHit": false,
+      "hits": []
+    },
     {
       "date": "2026-12-24",
       "mode": "nar",
