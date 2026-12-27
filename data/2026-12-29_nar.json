@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-29",
+  "mode": "nar",
+  "races": [
+    {
+      "raceId": "202644122909",
+      "mode": "nar",
+      "venue": "大井",
+      "raceNumber": 9,
+      "venueLabel": "大井9R",
+      "name": "東京大賞典(3上)",
+      "surfaceDist": "ダ2000m",
+      "postTime": "15:40",
+      "isNew": false,
+      "isGraded": true,
+      "rank": "Pending",
+      "preRank": "Pass",
+      "skill": "app-bayesian-nar",
+      "predicted": false,
+      "aiPredicted": false
+    },
+    {
+      "raceId": "202644122910",
+      "mode": "nar",
+      "venue": "大井",
+      "raceNumber": 10,
+      "venueLabel": "大井10R",
+      "name": "乃木坂賞(B3)",
+      "surfaceDist": "ダ1200m",
+      "postTime": "16:25",
+      "isNew": false,
+      "isGraded": false,
+      "rank": "Pending",
+      "preRank": "Pass",
+      "skill": "app-bayesian-nar",
+      "predicted": false,
+      "aiPredicted": false
+    },
+    {
+      "raceId": "202644122911",
+      "mode": "nar",
+      "venue": "大井",
+      "raceNumber": 11,
+      "venueLabel": "大井11R",
+      "name": "八潮橋賞(C2十)",
+      "surfaceDist": "ダ1200m",
+      "postTime": "17:05",
+      "isNew": false,
+      "isGraded": false,
+      "rank": "Pending",
+      "preRank": "Pass",
+      "skill": "app-bayesian-nar",
+      "predicted": false,
+      "aiPredicted": false
+    },
+    {
+      "raceId": "202644122912",
+      "mode": "nar",
+      "venue": "大井",
+      "raceNumber": 12,
+      "venueLabel": "大井12R",
+      "name": "ウインターテール賞(B2)",
+      "surfaceDist": "ダ1600m",
+      "postTime": "17:45",
+      "isNew": false,
+      "isGraded": false,
+      "rank": "Pending",
+      "preRank": "Pass",
+      "skill": "app-bayesian-nar",
+      "predicted": false,
+      "aiPredicted": false
+    },
+    {
+      "raceId": "202650122910",
+      "mode": "nar",
+      "venue": "園田",
+      "raceNumber": 10,
+      "venueLabel": "園田10R",
+      "name": "丘みどり☆来場記念...(C1)",
+      "surfaceDist": "ダ1700m",
+      "postTime": "15:20",
+      "isNew": false,
+      "isGraded": true,
+      "rank": "Pending",
+      "preRank": "Pass",
+      "skill": "app-bayesian-nar",
+      "predicted": false,
+      "aiPredicted": false
+    }
+  ],
+  "trackBiases": [
+    {
+      "venue": "園田",
+      "surf": "v12.6 (NAR:free)",
+      "trend": "園田[ダ]: 前半確定なし（標準バイアス・±5%上限）",
+      "consistentR": 0
+    },
+    {
+      "venue": "大井",
+      "surf": "v12.6 (NAR:free)",
+      "trend": "大井[ダ]: 前半確定なし（標準バイアス・±5%上限）",
+      "consistentR": 0
+    }
+  ],
+  "engineVer": "v12.6-neon",
+  "aiPlan": "JRA:v12.6 Neon統一 ／ NAR:無料枠稼働",
+  "updatedAt": "2026-12-28 00:21 JST"
+}
