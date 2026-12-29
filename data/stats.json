@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-29 04:36 JST",
+  "updatedAt": "2026-12-29 20:27 JST",
   "aiPlan": "JRA:v12.6 Neon統一 ／ NAR:無料枠稼働",
   "narFreeKeyActive": true,
   "all": {
-    "races": 53,
-    "hits": 38,
-    "invest": 530000,
-    "ret": 361110,
+    "races": 58,
+    "hits": 41,
+    "invest": 580000,
+    "ret": 383510,
     "passCount": 588,
     "passSaved": 5880000,
     "pendingCount": 13,
     "byRank": {
       "S": {
-        "races": 27,
+        "races": 28,
         "hits": 21,
-        "invest": 270000,
+        "invest": 280000,
         "ret": 240010
       },
       "A": {
-        "races": 24,
-        "hits": 16,
-        "invest": 240000,
-        "ret": 111990
+        "races": 28,
+        "hits": 19,
+        "invest": 280000,
+        "ret": 134390
       },
       "New": {
         "races": 2,
@@ -38,10 +38,10 @@
     },
     "bySource": {
       "ai": {
-        "races": 53,
-        "hits": 38,
-        "invest": 530000,
-        "ret": 361110
+        "races": 58,
+        "hits": 41,
+        "invest": 580000,
+        "ret": 383510
       },
       "baseline": {
         "races": 0,
@@ -101,25 +101,25 @@
     }
   },
   "nar": {
-    "races": 31,
-    "hits": 19,
-    "invest": 310000,
-    "ret": 124980,
+    "races": 36,
+    "hits": 22,
+    "invest": 360000,
+    "ret": 147380,
     "passCount": 208,
     "passSaved": 2080000,
     "pendingCount": 13,
     "byRank": {
       "S": {
-        "races": 9,
+        "races": 10,
         "hits": 5,
-        "invest": 90000,
+        "invest": 100000,
         "ret": 34150
       },
       "A": {
-        "races": 22,
-        "hits": 14,
-        "invest": 220000,
-        "ret": 90830
+        "races": 26,
+        "hits": 17,
+        "invest": 260000,
+        "ret": 113230
       },
       "New": {
         "races": 0,
@@ -136,10 +136,10 @@
     },
     "bySource": {
       "ai": {
-        "races": 31,
-        "hits": 19,
-        "invest": 310000,
-        "ret": 124980
+        "races": 36,
+        "hits": 22,
+        "invest": 360000,
+        "ret": 147380
       },
       "baseline": {
         "races": 0,
@@ -150,6 +150,15 @@
     }
   },
   "dailyTrend": [
+    {
+      "date": "2026-12-29",
+      "mode": "nar",
+      "races": 5,
+      "hits": 3,
+      "invest": 50000,
+      "ret": 22400,
+      "roi": 44.8
+    },
     {
       "date": "2026-12-25",
       "mode": "nar",
@@ -284,18 +293,87 @@
       "invest": 10000,
       "ret": 10180,
       "roi": 101.8
-    },
-    {
-      "date": "2026-12-05",
-      "mode": "jra",
-      "races": 3,
-      "hits": 2,
-      "invest": 30000,
-      "ret": 4440,
-      "roi": 14.8
     }
   ],
   "recentResults": [
+    {
+      "date": "2026-12-29",
+      "mode": "nar",
+      "rank": "A",
+      "isGraded": true,
+      "ai": true,
+      "race": "大井9R 東京大賞典(3上)",
+      "status": "❌ 不的中 回収率0.0%",
+      "roi": 0.0,
+      "returnYen": 0,
+      "investedYen": 10000,
+      "isHit": false,
+      "hits": []
+    },
+    {
+      "date": "2026-12-29",
+      "mode": "nar",
+      "rank": "A",
+      "isGraded": false,
+      "ai": true,
+      "race": "大井10R 乃木坂賞(B3)",
+      "status": "🎯 的中 払戻3,240円 (回収率32.4% / -6,760円)",
+      "roi": 32.4,
+      "returnYen": 3240,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "単勝 13 (◯ ビッグロイヤル 分割 EV 0.94) (3,240円)"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "mode": "nar",
+      "rank": "S",
+      "isGraded": false,
+      "ai": true,
+      "race": "大井11R 八潮橋賞(C2十)",
+      "status": "❌ 不的中 回収率0.0%",
+      "roi": 0.0,
+      "returnYen": 0,
+      "investedYen": 10000,
+      "isHit": false,
+      "hits": []
+    },
+    {
+      "date": "2026-12-29",
+      "mode": "nar",
+      "rank": "A",
+      "isGraded": false,
+      "ai": true,
+      "race": "大井12R ウインターテール賞(B2)",
+      "status": "🎯 的中 払戻1,280円 (回収率12.8% / -8,720円)",
+      "roi": 12.8,
+      "returnYen": 1280,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "単勝 9 (◎ ヴュルディヒ 分割 EV 0.83) (1,280円)"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "mode": "nar",
+      "rank": "A",
+      "isGraded": true,
+      "ai": true,
+      "race": "園田10R 丘みどり☆来場記念...(C1)",
+      "status": "🎯 的中 払戻17,880円 (回収率178.8% / +7,880円)",
+      "roi": 178.8,
+      "returnYen": 17880,
+      "investedYen": 10000,
+      "isHit": true,
+      "hits": [
+        "ワイド 11-8 (◎-☆ NAR軸Core) (7,560円)",
+        "単勝 11 (◎ ホウオウファラオ 分割 EV 0.74) (1,320円)",
+        "馬連 11-8 (◎-☆ NAR軸流し) (9,000円)"
+      ]
+    },
     {
       "date": "2026-12-25",
       "mode": "nar",

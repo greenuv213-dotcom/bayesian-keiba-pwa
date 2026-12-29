@@ -309,18 +309,103 @@
       "maxOverlayRatio": 1.38,
       "coreSyntheticOdds": 0.94,
       "avgCoreWide": 1.9,
-      "investedYen": 0,
+      "investedYen": 10000,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
-      "evalDone": false,
+      "evalDone": true,
       "pivotType": "Single-Pivot",
       "usedModel": "gemini-4-hydrogen(HIGH)",
       "hitRate": 64.5,
       "breakEvenRate": 53.2,
       "expectedRoi": 112.4,
-      "intradayBiasConsistentR": 0
+      "intradayBiasConsistentR": 0,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 4,
+          "num": 6,
+          "name": "フィンガー",
+          "odds": "24.2"
+        },
+        {
+          "rank": "2",
+          "waku": 4,
+          "num": 7,
+          "name": "セラフィックコール",
+          "odds": "27.6"
+        },
+        {
+          "rank": "3",
+          "waku": 8,
+          "num": 14,
+          "name": "メルカントゥール",
+          "odds": "8.1"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              6
+            ],
+            "pay": 2420
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              6,
+              7
+            ],
+            "pay": 21490
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              6,
+              7
+            ],
+            "pay": 4240
+          },
+          {
+            "nums": [
+              6,
+              14
+            ],
+            "pay": 1700
+          },
+          {
+            "nums": [
+              7,
+              14
+            ],
+            "pay": 1450
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              6,
+              7
+            ],
+            "pay": 49350
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              6,
+              7,
+              14
+            ],
+            "pay": 38390
+          }
+        ]
+      },
+      "resultStatus": "❌ 不的中 回収率0.0%"
     },
     {
       "raceId": "202644122910",
@@ -650,18 +735,105 @@
       "maxOverlayRatio": 1.16,
       "coreSyntheticOdds": 0.82,
       "avgCoreWide": 2.5,
-      "investedYen": 0,
-      "returnYen": 0,
-      "actualRoi": 0.0,
-      "isHit": false,
-      "hitTickets": [],
-      "evalDone": false,
+      "investedYen": 10000,
+      "returnYen": 3240,
+      "actualRoi": 32.4,
+      "isHit": true,
+      "hitTickets": [
+        "単勝 13 (◯ ビッグロイヤル 分割 EV 0.94) (3,240円)"
+      ],
+      "evalDone": true,
       "pivotType": "Single-Pivot",
       "usedModel": "gemini-3.8-flash(MEDIUM)",
       "hitRate": 55.6,
       "breakEvenRate": 48.0,
       "expectedRoi": 113.8,
-      "intradayBiasConsistentR": 0
+      "intradayBiasConsistentR": 0,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 7,
+          "num": 13,
+          "name": "ビッグロイヤル",
+          "odds": "8.1"
+        },
+        {
+          "rank": "2",
+          "waku": 4,
+          "num": 8,
+          "name": "フェスティヴルディ",
+          "odds": "69.4"
+        },
+        {
+          "rank": "3",
+          "waku": 7,
+          "num": 14,
+          "name": "グルナルーフス",
+          "odds": "8.6"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              13
+            ],
+            "pay": 810
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              8,
+              13
+            ],
+            "pay": 27610
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              8,
+              13
+            ],
+            "pay": 5330
+          },
+          {
+            "nums": [
+              13,
+              14
+            ],
+            "pay": 810
+          },
+          {
+            "nums": [
+              8,
+              14
+            ],
+            "pay": 3850
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              13,
+              8
+            ],
+            "pay": 38130
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              8,
+              13,
+              14
+            ],
+            "pay": 35770
+          }
+        ]
+      },
+      "resultStatus": "🎯 的中 払戻3,240円 (回収率32.4% / -6,760円)"
     },
     {
       "raceId": "202644122911",
@@ -992,17 +1164,102 @@
       "coreSyntheticOdds": 1.02,
       "avgCoreWide": 3.17,
       "pivotType": "Single-Pivot",
-      "investedYen": 0,
+      "investedYen": 10000,
       "returnYen": 0,
       "actualRoi": 0.0,
       "isHit": false,
       "hitTickets": [],
-      "evalDone": false,
+      "evalDone": true,
       "usedModel": "gemini-4-hydrogen(MEDIUM)",
       "hitRate": 49.6,
       "breakEvenRate": 46.5,
       "expectedRoi": 106.4,
-      "intradayBiasConsistentR": 0
+      "intradayBiasConsistentR": 0,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 3,
+          "num": 6,
+          "name": "エレパイオ",
+          "odds": "5.3"
+        },
+        {
+          "rank": "2",
+          "waku": 2,
+          "num": 3,
+          "name": "マスターキー",
+          "odds": "7.7"
+        },
+        {
+          "rank": "3",
+          "waku": 7,
+          "num": 14,
+          "name": "クリムゾンバースト",
+          "odds": "6.9"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              6
+            ],
+            "pay": 530
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              3,
+              6
+            ],
+            "pay": 1950
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              3,
+              6
+            ],
+            "pay": 810
+          },
+          {
+            "nums": [
+              6,
+              14
+            ],
+            "pay": 790
+          },
+          {
+            "nums": [
+              3,
+              14
+            ],
+            "pay": 1460
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              6,
+              3
+            ],
+            "pay": 4550
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              3,
+              6,
+              14
+            ],
+            "pay": 7890
+          }
+        ]
+      },
+      "resultStatus": "❌ 不的中 回収率0.0%"
     },
     {
       "raceId": "202644122912",
@@ -1264,18 +1521,105 @@
       "maxOverlayRatio": 1.21,
       "coreSyntheticOdds": 0.79,
       "avgCoreWide": 2.6,
-      "investedYen": 0,
-      "returnYen": 0,
-      "actualRoi": 0.0,
-      "isHit": false,
-      "hitTickets": [],
-      "evalDone": false,
+      "investedYen": 10000,
+      "returnYen": 1280,
+      "actualRoi": 12.8,
+      "isHit": true,
+      "hitTickets": [
+        "単勝 9 (◎ ヴュルディヒ 分割 EV 0.83) (1,280円)"
+      ],
+      "evalDone": true,
       "pivotType": "Single-Pivot",
       "usedModel": "gemini-4-hydrogen(MEDIUM)",
       "hitRate": 54.6,
       "breakEvenRate": 50.0,
       "expectedRoi": 108.5,
-      "intradayBiasConsistentR": 0
+      "intradayBiasConsistentR": 0,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 7,
+          "num": 9,
+          "name": "ヴュルディヒ",
+          "odds": "3.2"
+        },
+        {
+          "rank": "2",
+          "waku": 8,
+          "num": 11,
+          "name": "エルツ",
+          "odds": "7.8"
+        },
+        {
+          "rank": "3",
+          "waku": 2,
+          "num": 2,
+          "name": "メイショウタビズキ",
+          "odds": "8.2"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              9
+            ],
+            "pay": 320
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              9,
+              11
+            ],
+            "pay": 1310
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              9,
+              11
+            ],
+            "pay": 460
+          },
+          {
+            "nums": [
+              2,
+              9
+            ],
+            "pay": 470
+          },
+          {
+            "nums": [
+              2,
+              11
+            ],
+            "pay": 910
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              9,
+              11
+            ],
+            "pay": 2320
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              2,
+              9,
+              11
+            ],
+            "pay": 3520
+          }
+        ]
+      },
+      "resultStatus": "🎯 的中 払戻1,280円 (回収率12.8% / -8,720円)"
     },
     {
       "raceId": "202650122910",
@@ -1520,37 +1864,126 @@
       "maxOverlayRatio": 1.25,
       "coreSyntheticOdds": 0.84,
       "avgCoreWide": 2.8,
-      "investedYen": 0,
-      "returnYen": 0,
-      "actualRoi": 0.0,
-      "isHit": false,
-      "hitTickets": [],
-      "evalDone": false,
+      "investedYen": 10000,
+      "returnYen": 17880,
+      "actualRoi": 178.8,
+      "isHit": true,
+      "hitTickets": [
+        "ワイド 11-8 (◎-☆ NAR軸Core) (7,560円)",
+        "単勝 11 (◎ ホウオウファラオ 分割 EV 0.74) (1,320円)",
+        "馬連 11-8 (◎-☆ NAR軸流し) (9,000円)"
+      ],
+      "evalDone": true,
       "pivotType": "Single-Pivot",
       "usedModel": "gemini-4-hydrogen(HIGH)",
       "hitRate": 68.5,
       "breakEvenRate": 62.0,
       "expectedRoi": 108.5,
-      "intradayBiasConsistentR": 0
+      "intradayBiasConsistentR": 0,
+      "actualTop3": [
+        {
+          "rank": "1",
+          "waku": 8,
+          "num": 11,
+          "name": "ホウオウファラオ",
+          "odds": "3.3"
+        },
+        {
+          "rank": "2",
+          "waku": 7,
+          "num": 8,
+          "name": "サンオブザサン",
+          "odds": "10.1"
+        },
+        {
+          "rank": "3",
+          "waku": 2,
+          "num": 2,
+          "name": "ボンヌーヴェル",
+          "odds": "4.4"
+        }
+      ],
+      "payouts": {
+        "win": [
+          {
+            "nums": [
+              11
+            ],
+            "pay": 330
+          }
+        ],
+        "umaren": [
+          {
+            "nums": [
+              8,
+              11
+            ],
+            "pay": 1500
+          }
+        ],
+        "wide": [
+          {
+            "nums": [
+              8,
+              11
+            ],
+            "pay": 540
+          },
+          {
+            "nums": [
+              2,
+              11
+            ],
+            "pay": 310
+          },
+          {
+            "nums": [
+              2,
+              8
+            ],
+            "pay": 640
+          }
+        ],
+        "umatan": [
+          {
+            "nums": [
+              11,
+              8
+            ],
+            "pay": 2280
+          }
+        ],
+        "sanrenpuku": [
+          {
+            "nums": [
+              2,
+              8,
+              11
+            ],
+            "pay": 2390
+          }
+        ]
+      },
+      "resultStatus": "🎯 的中 払戻17,880円 (回収率178.8% / +7,880円)"
     }
   ],
   "trackBiases": [
     {
       "venue": "園田",
       "surf": "v12.6 (NAR:free)",
-      "trend": "園田[ダ]: 前半確定なし（標準バイアス・±5%上限）",
-      "consistentR": 0
+      "trend": "園田[ダ](1R参考・3R未満±5%上限): 内0/外1",
+      "consistentR": 1
     },
     {
       "venue": "大井",
       "surf": "v12.6 (NAR:free)",
-      "trend": "大井[ダ]: 前半確定なし（標準バイアス・±5%上限）",
-      "consistentR": 0
+      "trend": "大井[ダ](12R一致検証済): 1着内4/外5 → 【内外フラット】",
+      "consistentR": 12
     }
   ],
   "engineVer": "v12.6-neon",
   "aiPlan": "JRA:v12.6 Neon統一 ／ NAR:無料枠稼働",
-  "updatedAt": "2026-12-29 04:36 JST",
+  "updatedAt": "2026-12-29 20:27 JST",
   "multiLeg": {
     "predicted": true,
     "aiPredicted": true,
@@ -1634,7 +2067,37 @@
             "odds": 24.6,
             "note": "内枠で砂を被るリスク大。道中包まれて進路確保難しく消し。"
           }
-        ]
+        ],
+        "actualTop3": [
+          {
+            "rank": "1",
+            "waku": 7,
+            "num": 13,
+            "name": "ビッグロイヤル",
+            "odds": "8.1"
+          },
+          {
+            "rank": "2",
+            "waku": 4,
+            "num": 8,
+            "name": "フェスティヴルディ",
+            "odds": "69.4"
+          },
+          {
+            "rank": "3",
+            "waku": 7,
+            "num": 14,
+            "name": "グルナルーフス",
+            "odds": "8.6"
+          }
+        ],
+        "actualWinner": {
+          "rank": "1",
+          "waku": 7,
+          "num": 13,
+          "name": "ビッグロイヤル",
+          "odds": "8.1"
+        }
       },
       {
         "leg": 2,
@@ -1710,7 +2173,37 @@
             "odds": 25.8,
             "note": "0.2s差実績ある逃げ馬で単穴警戒"
           }
-        ]
+        ],
+        "actualTop3": [
+          {
+            "rank": "1",
+            "waku": 3,
+            "num": 6,
+            "name": "エレパイオ",
+            "odds": "5.3"
+          },
+          {
+            "rank": "2",
+            "waku": 2,
+            "num": 3,
+            "name": "マスターキー",
+            "odds": "7.7"
+          },
+          {
+            "rank": "3",
+            "waku": 7,
+            "num": 14,
+            "name": "クリムゾンバースト",
+            "odds": "6.9"
+          }
+        ],
+        "actualWinner": {
+          "rank": "1",
+          "waku": 3,
+          "num": 6,
+          "name": "エレパイオ",
+          "odds": "5.3"
+        }
       },
       {
         "leg": 3,
@@ -1786,7 +2279,37 @@
             "odds": 43.6,
             "note": "御神本騎手の立ち回り次第で3着浮上の余地。"
           }
-        ]
+        ],
+        "actualTop3": [
+          {
+            "rank": "1",
+            "waku": 7,
+            "num": 9,
+            "name": "ヴュルディヒ",
+            "odds": "3.2"
+          },
+          {
+            "rank": "2",
+            "waku": 8,
+            "num": 11,
+            "name": "エルツ",
+            "odds": "7.8"
+          },
+          {
+            "rank": "3",
+            "waku": 2,
+            "num": 2,
+            "name": "メイショウタビズキ",
+            "odds": "8.2"
+          }
+        ],
+        "actualWinner": {
+          "rank": "1",
+          "waku": 7,
+          "num": 9,
+          "name": "ヴュルディヒ",
+          "odds": "3.2"
+        }
       }
     ],
     "hedges": [
@@ -1805,7 +2328,56 @@
         "hedge100k": 12900
       }
     ],
-    "finishedLegs": 0
+    "finishedLegs": 3
   },
-  "narEarlyResults": {}
+  "narEarlyResults": {
+    "202644122901": {
+      "venue": "大井",
+      "r": 1,
+      "waku": 2,
+      "num": 2
+    },
+    "202644122902": {
+      "venue": "大井",
+      "r": 2,
+      "waku": 2,
+      "num": 2
+    },
+    "202644122903": {
+      "venue": "大井",
+      "r": 3,
+      "waku": 8,
+      "num": 11
+    },
+    "202644122904": {
+      "venue": "大井",
+      "r": 4,
+      "waku": 4,
+      "num": 4
+    },
+    "202644122905": {
+      "venue": "大井",
+      "r": 5,
+      "waku": 6,
+      "num": 6
+    },
+    "202644122906": {
+      "venue": "大井",
+      "r": 6,
+      "waku": 7,
+      "num": 11
+    },
+    "202644122907": {
+      "venue": "大井",
+      "r": 7,
+      "waku": 2,
+      "num": 3
+    },
+    "202644122908": {
+      "venue": "大井",
+      "r": 8,
+      "waku": 5,
+      "num": 6
+    }
+  }
 }
